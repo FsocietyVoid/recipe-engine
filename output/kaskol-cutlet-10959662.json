@@ -1,0 +1,123 @@
+{
+  "id": "kaskol-cutlet-10959662",
+  "title": "Kaskol Cutlet",
+  "url": "https://www.sanjeevkapoor.com/Recipe/kaskol-cutlet-10959662",
+  "description": "This Assamese delicacy, 'Kaskol Cutlet,' made from raw banana and potatoes,  shaped into cutlets and shallow-fried to golden perfection, each bite offers a crispy texture followed by a soft, flavourful centre.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "05 Jan 2026",
+  "cuisine": "Assamese",
+  "course": "Snacks and starters",
+  "prep_time": "30-35 minutes",
+  "cook_time": "10-15 minutes",
+  "servings": "4",
+  "taste": "Spicy",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Raw bananas",
+    "Potato",
+    "Ginger",
+    "Garam masala powder",
+    "Cumin powder",
+    "Green chillies",
+    "Onion",
+    "Bhoot jolokia powder",
+    "Dried breadcrumbs",
+    "Oil",
+    "Tomato ketchup"
+  ],
+  "ingredients": [
+    {
+      "raw": "2 medium raw bananas boiled, peeled and mashed",
+      "quantity": "2",
+      "unit": "",
+      "name": "medium raw bananas boiled, peeled and mashed"
+    },
+    {
+      "raw": "1 large potato, boiled, peeled and mashed",
+      "quantity": "1",
+      "unit": "",
+      "name": "large potato, boiled, peeled and mashed"
+    },
+    {
+      "raw": "2 teaspoons finely chopped ginger",
+      "quantity": "2",
+      "unit": "teaspoons",
+      "name": "finely chopped ginger"
+    },
+    {
+      "raw": "1½ teaspoons garam masala powder",
+      "quantity": "1½",
+      "unit": "teaspoons",
+      "name": "garam masala powder"
+    },
+    {
+      "raw": "1½ teaspoons cumin powder",
+      "quantity": "1½",
+      "unit": "teaspoons",
+      "name": "cumin powder"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "2 green chillies, chopped",
+      "quantity": "2",
+      "unit": "",
+      "name": "green chillies, chopped"
+    },
+    {
+      "raw": "1 medium onion, chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium onion, chopped"
+    },
+    {
+      "raw": "½ teaspoon bhoot jolokia chilli powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon bhoot jolokia chilli powder"
+    },
+    {
+      "raw": "¼ cup dried breadcrumbs",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ cup dried breadcrumbs"
+    },
+    {
+      "raw": "Oil for shallow frying",
+      "quantity": "",
+      "unit": "",
+      "name": "Oil for shallow frying"
+    },
+    {
+      "raw": "Tomato ketchup to serve",
+      "quantity": "",
+      "unit": "",
+      "name": "Tomato ketchup to serve"
+    }
+  ],
+  "steps": [
+    "Take raw bananas in a bowl, add potato, ginger, garam masala powder, cumin powder, salt, green chillies, onion, bhoot jolokia chilli powder and breadcrumbs and mix well.",
+    "Divide the mixture into equal portions and shape each into a round tikki and place them on a plate.",
+    "Heat sufficient oil in a non-stick pan, place the tikkis in the pan and shallow-fry on medium heat, turning sides, till evenly golden brown on both sides. Drain on absorbent paper.",
+    "Transfer the cutlets onto a serving platter and serve hot with tomato ketchup."
+  ],
+  "tags": [
+    "Cumin powder",
+    "Garam masala powder",
+    "Ginger",
+    "Green chillies",
+    "Oil",
+    "Onion",
+    "Potato",
+    "Raw bananas",
+    "Tomato ketchup",
+    "Dried breadcrumbs"
+  ],
+  "scraped_at": "2026-04-22T20:10:06.5820955+05:30"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "gud-ke-rasgulle-10899386",
+  "title": "Gud Ke Rasgulle",
+  "url": "https://www.sanjeevkapoor.com/Recipe/gud-ke-rasgulle-10899386",
+  "description": "Gud ke rasgulle is a traditional Indian dessert from Bengal. They are soft, spongy cottage cheese balls soaked in a flavourful jaggery syrup.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "20 Dec 2025",
+  "cuisine": "Bengali",
+  "course": "Mithais",
+  "prep_time": "8-9 hours",
+  "cook_time": "55-50 minutes",
+  "servings": "",
+  "taste": "Sweet",
+  "cooking_level": "Moderate",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Jaggery",
+    "Cow milk",
+    "White vinegar",
+    "Brown sugar",
+    "Cornflour",
+    "Pistachios"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 cup chopped jaggery (gud)",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "chopped jaggery"
+    },
+    {
+      "raw": "1 litre + 2 tablespoons cow’s milk",
+      "quantity": "1",
+      "unit": "litre",
+      "name": "+ 2 tablespoons cow’s milk"
+    },
+    {
+      "raw": "¼ cup white vinegar",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ cup white vinegar"
+    },
+    {
+      "raw": "1 cup brown sugar",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "brown sugar"
+    },
+    {
+      "raw": "2 teaspoons cornflour",
+      "quantity": "2",
+      "unit": "teaspoons",
+      "name": "cornflour"
+    },
+    {
+      "raw": "Blanched, peeled and slivered pistachios for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Blanched, peeled and slivered pistachios for garnish"
+    }
+  ],
+  "steps": [
+    "Boil 1 litre milk in a deep non-stick pan.",
+    "Take vinegar in a bowl, add 1 cup water and mix well.",
+    "Add vinegar mixture to hot milk and mix till milk curdles. Switch the heat off and strain the mixture through a muslin cloth and add cold water to avoid excess cooking. Place in a strainer, keep weight on top and set aside for 30 minutes.",
+    "Heat a kadai, add brown sugar, jaggery and 5 cups water, mix and bring it to a boil.",
+    "Add 2 tablespoons milk and when the scrum rises to the top collect and discard it.",
+    "Transfer the curdled milk on a plate and mash well. Add cornflour and mix well. Divide the mixture into equal portions and roll into balls.",
+    "Slide the balls into the syrup and cook for 5 minutes.",
+    "Cover, lower the heat and cook for 10 minutes. Add ½ cup hot water, cover and cook for 10 minutes more.",
+    "Add ½ cup hot water and continue to cook for 10-15 minutes.",
+    "Add a ladleful of syrup to cold water and add prepared rasgullas. Allow rasgullas and syrup to cool completely.",
+    "Once cooled, squeeze excess water from the rasgullas and add to the remaining syrup and set aside for 6-8 hours.",
+    "Transfer into serving bowl, sprinkle pistachios on top and serve."
+  ],
+  "tags": [
+    "Cow?s milk",
+    "Pistachios",
+    "White vinegar",
+    "Brown sugar",
+    "Jaggery",
+    "Cornflour"
+  ],
+  "scraped_at": "2026-04-22T20:08:41.1397593+05:30"
+}

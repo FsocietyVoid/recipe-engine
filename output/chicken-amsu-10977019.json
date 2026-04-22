@@ -1,0 +1,108 @@
+{
+  "id": "chicken-amsu-10977019",
+  "title": "Chicken Amsu",
+  "url": "https://www.sanjeevkapoor.com/Recipe/chicken-amsu-10977019",
+  "description": "This dish also has bamboo shoot, which adds a natural tanginess that blends beautifully with tender chicken and simple aromatic spices. Unlike other curries, this offers a more balanced, earthy flavour that truly represents the essence of Nagaland.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "18 Jan 2026",
+  "cuisine": "Nagaland",
+  "course": "Main course chicken",
+  "prep_time": "5-6 hours",
+  "cook_time": "30-35 minutes",
+  "servings": "4",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Non vegetarian",
+  "main_ingredients": [
+    "Chicken on the bone",
+    "Ginger",
+    "Garlic",
+    "Green chillies",
+    "Fermented bamboo shoots",
+    "Sticky rice",
+    "Oyster mushrooms",
+    "Michinga leaves",
+    "Sichuan peppercorns"
+  ],
+  "ingredients": [
+    {
+      "raw": "750 grams chicken on the bone with skin",
+      "quantity": "750",
+      "unit": "grams",
+      "name": "chicken on the bone with skin"
+    },
+    {
+      "raw": "1 inch ginger",
+      "quantity": "1",
+      "unit": "",
+      "name": "inch ginger"
+    },
+    {
+      "raw": "8-10 garlic cloves",
+      "quantity": "8",
+      "unit": "",
+      "name": "-10 garlic cloves"
+    },
+    {
+      "raw": "4-5 green chillies",
+      "quantity": "4",
+      "unit": "",
+      "name": "-5 green chillies"
+    },
+    {
+      "raw": "2–3-inch fermented bamboo shoots, sliced",
+      "quantity": "2",
+      "unit": "",
+      "name": "–3-inch fermented bamboo shoots, sliced"
+    },
+    {
+      "raw": "½ cup sticky rice, soaked for 6 hours and drained",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup sticky rice, soaked for 6 hours and drained"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "3-4 oyster mushrooms, sliced",
+      "quantity": "3",
+      "unit": "",
+      "name": "-4 oyster mushrooms, sliced"
+    },
+    {
+      "raw": "5-6 michinga leaves",
+      "quantity": "5",
+      "unit": "",
+      "name": "-6 michinga leaves"
+    },
+    {
+      "raw": "6-7 Sichuan peppercorns (timur)",
+      "quantity": "6",
+      "unit": "",
+      "name": "-7 Sichuan peppercorns"
+    }
+  ],
+  "steps": [
+    "Roast the chicken on direct heat till charred. Cut into 8-10 pieces.",
+    "Put ginger, garlic and green chillies in a mortar and crush coarsely with a pestle.",
+    "Heat a kadai, add chicken, bamboo shoots and the crushed mixture and mix well. Add 3 cups water and mix well. Cook for 8-10 minutes.",
+    "Meanwhile put the drained sticky rice into a grinder jar, add 1 cup water and grind to fine paste.",
+    "Add salt and oyster mushrooms to the chicken and mix well. Chop michinga leaves roughly and add. Crush Sichuan peppercorns and add. Mix well.",
+    "Add the ground rice paste and mix well and cook for 6-8 minutes.",
+    "Transfer into a serving bowl and serve hot."
+  ],
+  "tags": [
+    "Bamboo shoots",
+    "Chicken on the bone",
+    "Garlic",
+    "Ginger",
+    "Green chillies",
+    "Oyster mushrooms"
+  ],
+  "scraped_at": "2026-04-22T20:13:31.5634989+05:30"
+}

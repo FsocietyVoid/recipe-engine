@@ -1,0 +1,79 @@
+{
+  "id": "moong-rava-idli-10998900",
+  "title": "Moong Rava Idli",
+  "url": "https://www.sanjeevkapoor.com/Recipe/moong-rava-idli-10998900",
+  "description": "These idlis bring together the gentle nuttiness of moong dal and the soft, fluffy texture of rava, creating a combination that feels light yet deeply satisfying.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "15 Jan 2026",
+  "cuisine": "South Indian",
+  "course": "Snack",
+  "prep_time": "11-12 hours",
+  "cook_time": "25-30 minutes",
+  "servings": "4",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Sprouted geen gram (ankurit moong)",
+    "Idli rava",
+    "Split skinless black gram (dhuli urad dal)",
+    "Salt",
+    "Gun powder",
+    "Coconut chutney"
+  ],
+  "ingredients": [
+    {
+      "raw": "Spouted green gram (ankurit moong) to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Spouted green gram  to sprinkle"
+    },
+    {
+      "raw": "1 cup idli rava, soaked for 2-3 hours and drained",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "idli rava, soaked for 2-3 hours and drained"
+    },
+    {
+      "raw": "½ cup split skinless black gram (dhuli urad dal), soaked for 2-3 hours and drained",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup split skinless black gram , soaked for 2-3 hours and drained"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "Gun powder to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Gun powder to sprinkle"
+    },
+    {
+      "raw": "Coconut chutney to serve",
+      "quantity": "",
+      "unit": "",
+      "name": "Coconut chutney to serve"
+    }
+  ],
+  "steps": [
+    "Transfer split skinless black gram into a grinder jar, add 1 cup water and grind to fine paste.",
+    "Add idli rava and grind coarsely. Transfer into a bowl and set aside to ferment for 6-8 hours.",
+    "Add salt and mix well.",
+    "Heat sufficient water in a steamer. Pour the batter into idli moulds, sprinkle sprouted green gram and gun powder on top and steam for 10-15 minutes.",
+    "Demould and serve hot with coconut chutney."
+  ],
+  "tags": [
+    "Molagapodi (gun powder)",
+    "Rice rawa (idli rawa)",
+    "Salt",
+    "Sprouted Green gram",
+    "Split skinless black grams (dhuli urad dal)",
+    "Coconut chutney"
+  ],
+  "scraped_at": "2026-04-22T20:13:35.444728+05:30"
+}

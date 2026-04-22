@@ -1,0 +1,73 @@
+{
+  "id": "anjeer-kulfi-10885588",
+  "title": "Anjeer Kulfi",
+  "url": "https://www.sanjeevkapoor.com/Recipe/anjeer-kulfi-10885588",
+  "description": "Enjoy the rich and creamy goodness of our 'Anjeer Kulfi', a delightful dessert crafted with care with figs that'll leave you craving for more.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "21 Dec 2025",
+  "cuisine": "Indian",
+  "course": "Mithai",
+  "prep_time": "12-14 hours",
+  "cook_time": "5-10 minutes",
+  "servings": "",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Pro V Select Figs (anjeer)",
+    "Pro V Select California Whole Natural Almonds",
+    "Reduced milk",
+    "Sugar",
+    "Green cardamom powder"
+  ],
+  "ingredients": [
+    {
+      "raw": "8-10 Pro V Select Figs (anjeer)",
+      "quantity": "8",
+      "unit": "",
+      "name": "-10 Pro V Select Figs"
+    },
+    {
+      "raw": "10-15 Pro V Select California Whole Natural Almonds",
+      "quantity": "10",
+      "unit": "",
+      "name": "-15 Pro V Select California Whole Natural Almonds"
+    },
+    {
+      "raw": "2½ cups reduced milk",
+      "quantity": "2½",
+      "unit": "cups",
+      "name": "reduced milk"
+    },
+    {
+      "raw": "½ cup sugar",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup sugar"
+    },
+    {
+      "raw": "1 teaspoon green cardamom powder",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "green cardamom powder"
+    }
+  ],
+  "steps": [
+    "Take Pro V Select Figs in a bowl, add sufficient water and soak for 4-5 hours.",
+    "Drain and transfer into a grinder jar, add ½ cup of the soaking water and grind to fine paste.",
+    "Sliver Pro V Select California Whole Natural Almonds.",
+    "Pour reduced milk in a deep non-stick pan, add sugar and green cardamom powder and cook, stirring, till sugar dissolves.",
+    "Switch off the heat, add ground figs. Reserve some almond slivers for garnish and add remaining and mix well. Set aside to cool down completely.",
+    "Pour the mixture individual kulfi moulds and freeze for 6-8 hours.",
+    "Demould and place the kulfis on a bed of crushed rice. Sprinkle reserved Pro V Select California Whole Natural Almond slivers and serve chilled."
+  ],
+  "tags": [
+    "Almonds",
+    "Figs",
+    "Green cardamom powder",
+    "Reduced milk",
+    "Sugar"
+  ],
+  "scraped_at": "2026-04-22T20:10:25.4389707+05:30"
+}

@@ -1,0 +1,258 @@
+{
+  "id": "afghani-keema-11248400",
+  "title": "Afghani Keema",
+  "url": "https://www.sanjeevkapoor.com/Recipe/afghani-keema-11248400",
+  "description": "This mildly spiced Afghani-style mutton keema is soft, aromatic and deeply comforting. It is\nall about balance of rich yet light, flavourful yet gentle, with yogurt and fresh cream adding\na smooth, luxurious finish.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "21 Mar 2026",
+  "cuisine": "Afghanistan",
+  "course": "Main course mutton",
+  "prep_time": "25-30 minutes",
+  "cook_time": "1.5-2 hours",
+  "servings": "4",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Non vegetarian",
+  "main_ingredients": [
+    "Mutton mince",
+    "Green cardamoms",
+    "Cloves",
+    "Black peppercorns",
+    "Bay leaf",
+    "Cinnamon",
+    "Onions",
+    "Green chillies",
+    "Garlic",
+    "Ginger",
+    "Cashewnuts",
+    "Ghee",
+    "Cumin seeds",
+    "Dried red chillies",
+    "Yogurt",
+    "Garam masala powder",
+    "Dried fenugreek leaf powder",
+    "Fresh cream",
+    "Butter",
+    "Fresh coriander leaves"
+  ],
+  "ingredients": [
+    {
+      "raw": "400 grams mutton mince (keema)",
+      "quantity": "400",
+      "unit": "grams",
+      "name": "mutton mince"
+    },
+    {
+      "raw": "Paste",
+      "quantity": "",
+      "unit": "",
+      "name": "Paste"
+    },
+    {
+      "raw": "3 tablespoons oi",
+      "quantity": "3",
+      "unit": "tablespoons",
+      "name": "oi"
+    },
+    {
+      "raw": "3-4 green cardamoms",
+      "quantity": "3",
+      "unit": "",
+      "name": "-4 green cardamoms"
+    },
+    {
+      "raw": "2-3 cloves",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 cloves"
+    },
+    {
+      "raw": "4-5 black peppercorns",
+      "quantity": "4",
+      "unit": "",
+      "name": "-5 black peppercorns"
+    },
+    {
+      "raw": "1 bay leaf",
+      "quantity": "1",
+      "unit": "",
+      "name": "bay leaf"
+    },
+    {
+      "raw": "½ inch cinnamon",
+      "quantity": "",
+      "unit": "",
+      "name": "½ inch cinnamon"
+    },
+    {
+      "raw": "3 medium onions, sliced",
+      "quantity": "3",
+      "unit": "",
+      "name": "medium onions, sliced"
+    },
+    {
+      "raw": "2 green chillies, slit",
+      "quantity": "2",
+      "unit": "",
+      "name": "green chillies, slit"
+    },
+    {
+      "raw": "6-8 garlic cloves",
+      "quantity": "6",
+      "unit": "",
+      "name": "-8 garlic cloves"
+    },
+    {
+      "raw": "1 inch ginger, roughly chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "inch ginger, roughly chopped"
+    },
+    {
+      "raw": "4-5 cashewnuts, halved",
+      "quantity": "4",
+      "unit": "",
+      "name": "-5 cashewnuts, halved"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "Tempering",
+      "quantity": "",
+      "unit": "",
+      "name": "Tempering"
+    },
+    {
+      "raw": "3 tablespoons ghee",
+      "quantity": "3",
+      "unit": "tablespoons",
+      "name": "ghee"
+    },
+    {
+      "raw": "1½ teaspoons cumin seeds",
+      "quantity": "1½",
+      "unit": "teaspoons",
+      "name": "cumin seeds"
+    },
+    {
+      "raw": "2 dried red chillies, broken",
+      "quantity": "2",
+      "unit": "",
+      "name": "dried red chillies, broken"
+    },
+    {
+      "raw": "1½ tablespoons chopped garlic",
+      "quantity": "1½",
+      "unit": "tablespoons",
+      "name": "chopped garlic"
+    },
+    {
+      "raw": "2 medium onions, chopped",
+      "quantity": "2",
+      "unit": "",
+      "name": "medium onions, chopped"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "½ cup yogurt",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup yogurt"
+    },
+    {
+      "raw": "¼ teaspoon garam masala powder",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon garam masala powder"
+    },
+    {
+      "raw": "¼ teaspoon dried fenugreek leaves (kasuri methi) powder",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon dried fenugreek leaves  powder"
+    },
+    {
+      "raw": "2 tablespoons fresh cream",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "fresh cream"
+    },
+    {
+      "raw": "1 tablespoon butter",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "butter"
+    },
+    {
+      "raw": "Garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Garnish"
+    },
+    {
+      "raw": "Fried dried red chillies",
+      "quantity": "",
+      "unit": "",
+      "name": "Fried dried red chillies"
+    },
+    {
+      "raw": "Fresh coriander leaves",
+      "quantity": "",
+      "unit": "",
+      "name": "Fresh coriander leaves"
+    },
+    {
+      "raw": "Fresh cream",
+      "quantity": "",
+      "unit": "",
+      "name": "Fresh cream"
+    }
+  ],
+  "steps": [
+    "Heat oil in a kadai, add green cardamoms, cloves, black peppercorns, bay leaf and cinnamon, mix and saute till fragrant.",
+    "Add onions, green chillies, garlic and ginger and mix well.",
+    "Add cashewnuts and salt, mix and sauté for 2-3 minutes.",
+    "Add 2 cups water and mix well. Once the mixture comes to a boil, cover and cook for 15-20 minutes.",
+    "Discard bay leaf and cinnamon and allow the mixture to cool. Transfer into a grinder jar and grind to a coarse paste. Add ½ cup water and grind to a fine paste.",
+    "Heat ghee in a non-stick kadai, add cumin seeds and once they start to change colour, add dried red chillies, mix and sauté for a few seconds.",
+    "Add garlic, mix and sauté till golden brown. Add chopped onions, mix and sauté till translucent.",
+    "Add mutton mince and salt, mix well and sauté for 2-3 minutes.",
+    "Add yogurt, mix well, cover and cook on medium heat for 15-20 minutes.",
+    "Add ground paste and mix well. Add 1 cup water, mix well, cover and cook for 10-15 minutes more.",
+    "Add garam masala powder, kasuri methi powder, fresh cream and butter and mix well.",
+    "Transfer into a serving bowl, garnish with fried red chillies and fresh coriander sprig. Drizzle fresh cream and serve hot."
+  ],
+  "tags": [
+    "Bay leaf",
+    "Black peppercorns",
+    "Butter",
+    "Cashewnuts",
+    "Cinnamon",
+    "Cloves",
+    "Cumin seeds",
+    "Dried red chillies",
+    "Fresh coriander sprigs",
+    "Fresh cream",
+    "Garam masala powder",
+    "Garlic",
+    "Ghee",
+    "Ginger",
+    "Green cardamoms",
+    "Green chillies",
+    "Mutton mince (keema)",
+    "Onions",
+    "Yogurt",
+    "Dried fenugreek leaves (kasuri methi) powder"
+  ],
+  "scraped_at": "2026-04-22T20:15:44.5194633+05:30"
+}

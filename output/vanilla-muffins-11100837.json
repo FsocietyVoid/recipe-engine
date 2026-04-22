@@ -1,0 +1,88 @@
+{
+  "id": "vanilla-muffins-11100837",
+  "title": "Vanilla Muffins",
+  "url": "https://www.sanjeevkapoor.com/Recipe/vanilla-muffins-11100837",
+  "description": "Baking perfect eggless Vanilla Muffin has never been easier! With a soft, fluffy texture and the rich aroma of vanilla, these muffins are perfect for any occasion.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "16 Feb 2026",
+  "cuisine": "Fusion",
+  "course": "Snack",
+  "prep_time": "10-15 minutes",
+  "cook_time": "10-15 minutes",
+  "servings": "4",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Refined flour (maida)",
+    "Vanilla essence",
+    "Butter",
+    "Condensed milk",
+    "Baking powder",
+    "Baking soda",
+    "Milk"
+  ],
+  "ingredients": [
+    {
+      "raw": "⅔ cup refined flour (maida)",
+      "quantity": "",
+      "unit": "",
+      "name": "⅔ cup refined flour"
+    },
+    {
+      "raw": "½ teaspoon vanilla essence",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon vanilla essence"
+    },
+    {
+      "raw": "½ cup butter",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup butter"
+    },
+    {
+      "raw": "⅔ cup condensed milk",
+      "quantity": "",
+      "unit": "",
+      "name": "⅔ cup condensed milk"
+    },
+    {
+      "raw": "¼ teaspoon baking powder",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon baking powder"
+    },
+    {
+      "raw": "¼ teaspoon baking soda",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon baking soda"
+    },
+    {
+      "raw": "6 tablespoons milk",
+      "quantity": "6",
+      "unit": "tablespoons",
+      "name": "milk"
+    }
+  ],
+  "steps": [
+    "Preheat air fryer to 180° C.",
+    "Take butter in a bowl, add condensed milk and beat with an electric beater till light and fluffy.",
+    "Sift refined flour, baking powder and baking soda directly into condensed milk mixture and mix with light hands.",
+    "Add vanilla essence and milk and mix well. Transfer the mixture into a piping bag and pipe into individual silicone muffin moulds.",
+    "Arrange the moulds in the air fryer basket, fit the basket into the fryer and air fry for 8 minutes.",
+    "Bring the basket out, allow to cool, demould and arrange on a serving plate. Serve."
+  ],
+  "tags": [
+    "Baking powder",
+    "Baking soda",
+    "Butter",
+    "Condensed milk",
+    "Milk",
+    "Refined flour (maida)",
+    "Vanilla essence"
+  ],
+  "scraped_at": "2026-04-22T20:10:36.5883929+05:30"
+}

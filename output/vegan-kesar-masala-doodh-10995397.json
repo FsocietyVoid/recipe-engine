@@ -1,0 +1,87 @@
+{
+  "id": "vegan-kesar-masala-doodh-10995397",
+  "title": "Vegan Kesar Masala Doodh",
+  "url": "https://www.sanjeevkapoor.com/Recipe/vegan-kesar-masala-doodh-10995397",
+  "description": "If you think of a beverage that defines comfort, it has to be a glass of warm 'Masala Doodh'. This timeless classic, kissed with the golden touch of saffron, turns every sip into a soul-soothing, indulgent experience.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "16 Jan 2026",
+  "cuisine": "Indian",
+  "course": "Beverages",
+  "prep_time": "10-15 minutes",
+  "cook_time": "15-20 minutes",
+  "servings": "4",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Almond milk",
+    "Saffron",
+    "Almonds",
+    "Cashewnuts",
+    "Pistachios",
+    "Green cardamoms",
+    "Sugar"
+  ],
+  "ingredients": [
+    {
+      "raw": "5 cups almond milk",
+      "quantity": "5",
+      "unit": "cups",
+      "name": "almond milk"
+    },
+    {
+      "raw": "A generous pinch of saffron + for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "A generous pinch of saffron + for garnish"
+    },
+    {
+      "raw": "12-15 almonds",
+      "quantity": "12",
+      "unit": "",
+      "name": "-15 almonds"
+    },
+    {
+      "raw": "12-15 cashewnuts",
+      "quantity": "12",
+      "unit": "",
+      "name": "-15 cashewnuts"
+    },
+    {
+      "raw": "12-15 pistachios",
+      "quantity": "12",
+      "unit": "",
+      "name": "-15 pistachios"
+    },
+    {
+      "raw": "4-5 green cardamoms",
+      "quantity": "4",
+      "unit": "",
+      "name": "-5 green cardamoms"
+    },
+    {
+      "raw": "½ cup sugar",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup sugar"
+    }
+  ],
+  "steps": [
+    "Heat a pan, add almonds, cashewnuts, pistachios and green cardamoms, mix and roast on medium heat for 4-5 minutes.",
+    "Add saffron, mix and roast for 1 minute on low heat. Transfer the mixture onto a plate and let it cool completely.",
+    "Transfer into a grinder jar, add 1 cup almond milk and grind to a fine mixture.",
+    "Heat a pan and transfer the ground mixture into it. Add 4 cups almond milk and sugar, stir continuously and let the mixture come to a boil.",
+    "Transfer the mixture into a jug and then pour into individual serving glasses, sprinkle saffron strands and serve hot/warm."
+  ],
+  "tags": [
+    "Almonds",
+    "Cashewnuts",
+    "Green cardamoms",
+    "Pistachios",
+    "Sugar",
+    "Saffron",
+    "Almond milk"
+  ],
+  "scraped_at": "2026-04-22T20:16:06.4181376+05:30"
+}

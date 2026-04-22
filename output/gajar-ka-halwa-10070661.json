@@ -1,0 +1,102 @@
+{
+  "id": "gajar-ka-halwa-10070661",
+  "title": "Gajar Ka Halwa",
+  "url": "https://www.sanjeevkapoor.com/Recipe/gajar-ka-halwa-10070661",
+  "description": "Gajar ka halwa is a popular sweet dish and a winter favourite in India made with freshly grated red and juicy carrots, ghee, milk, sugar, khoya and dried fruits. Popularly served as a dessert during festivals and special occasion.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "04 Dec 2025",
+  "cuisine": "Indian",
+  "course": "Mithais",
+  "prep_time": "15-20 minutes",
+  "cook_time": "30-35 minutes",
+  "servings": "",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Red carrots",
+    "Ghee",
+    "Green cardamom powder",
+    "Milk",
+    "Almonds",
+    "Cashewnuts",
+    "Sugar",
+    "Khoya"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 kilogram red carrots, peeled and grated",
+      "quantity": "1",
+      "unit": "kilogram",
+      "name": "red carrots, peeled and grated"
+    },
+    {
+      "raw": "2-3 tablespoons ghee",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons ghee"
+    },
+    {
+      "raw": "4 pinches of green cardamom powder",
+      "quantity": "4",
+      "unit": "",
+      "name": "pinches of green cardamom powder"
+    },
+    {
+      "raw": "½ litre milk",
+      "quantity": "",
+      "unit": "",
+      "name": "½ litre milk"
+    },
+    {
+      "raw": "2 tablespoons almonds",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "almonds"
+    },
+    {
+      "raw": "2 tablespoons cashewnuts",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "cashewnuts"
+    },
+    {
+      "raw": "1 cup sugar",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "sugar"
+    },
+    {
+      "raw": "2 tablespoons grated khoya (mawa)",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "grated khoya"
+    },
+    {
+      "raw": "Slivered almonds for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Slivered almonds for garnish"
+    }
+  ],
+  "steps": [
+    "Heat ghee in a wide non-stick pan, add 2 pinches of green cardamom powder and grated carrots, mix well and sauté on medium heat for 4-5 minutes.",
+    "Add milk, mix, cover and cook on medium heat, stirring in between till most of the milk evaporates.",
+    "Meanwhile, put almonds and cashewnuts in a mixer jar and grind coarsely.",
+    "Add sugar to the carrot mixture, mix well and cook till it dissolves completely. Cover  and cook, stirring in between, till most of the moisture evaporates.",
+    "Add remaining green cardamom powder and mix well.  Add khoya and ground nuts and mix well.",
+    "Transfer the halwa into a serving bowl, garnish with slivered almonds. Serve warm."
+  ],
+  "tags": [
+    "Almonds",
+    "Carrots",
+    "Cashewnuts",
+    "Ghee",
+    "Green cardamom powder",
+    "Khoya/mawa",
+    "Milk",
+    "Sugar"
+  ],
+  "scraped_at": "2026-04-22T20:09:30.0368535+05:30"
+}

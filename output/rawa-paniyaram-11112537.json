@@ -1,0 +1,71 @@
+{
+  "id": "rawa-paniyaram-11112537",
+  "title": "Rawa Paniyaram",
+  "url": "https://www.sanjeevkapoor.com/Recipe/rawa-paniyaram-11112537",
+  "description": "Rawa Paniyaram is a delicious, crispy and soft South Indian snack made with split black gram and idli rawa, perfect for breakfast or an evening snack. Serve them hot with tomato chutney or any other chutney of your choice.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "07 Mar 2026",
+  "cuisine": "South Indian",
+  "course": "Snack",
+  "prep_time": "12-14 hours",
+  "cook_time": "15-20 minutes",
+  "servings": "",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Idli rawa",
+    "Split skinless black gram (dhuli urad dal)",
+    "Salt",
+    "Ghee",
+    "Tomato chutney"
+  ],
+  "ingredients": [
+    {
+      "raw": "1½ cups idli rawa, soaked for 2-3 hours and drained",
+      "quantity": "1½",
+      "unit": "cups",
+      "name": "idli rawa, soaked for 2-3 hours and drained"
+    },
+    {
+      "raw": "½ cup split skinless black gram (dhuli urad dal), soaked for 2-3 hours and drained",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup split skinless black gram , soaked for 2-3 hours and drained"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "Ghee for cooking",
+      "quantity": "",
+      "unit": "",
+      "name": "Ghee for cooking"
+    },
+    {
+      "raw": "Tomato chutney for serving",
+      "quantity": "",
+      "unit": "",
+      "name": "Tomato chutney for serving"
+    }
+  ],
+  "steps": [
+    "Put split skinless black gram in a grinder jar, add 1 cup water and grind to fine paste. Add idli rawa and ½ cup water and grind coarsely.",
+    "Transfer into a bowl, cover and set aside to ferment for 8-10 hours.",
+    "Add salt and mix well.",
+    "Heat a paniyaram pan and add ghee in each dent. Pour a small spoonful of batter in each dent, cover and cook on medium heat for 3-4 minutes. Flip and cook for 3-4 minutes more.",
+    "Make more paniyarams with the remaining batter.",
+    "Arrange them in a serving platter and serve hot with tomato chutney."
+  ],
+  "tags": [
+    "Ghee",
+    "Idli rawa",
+    "Salt",
+    "Split skinless black grams (dhuli urad dal)"
+  ],
+  "scraped_at": "2026-04-22T20:08:44.2724464+05:30"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "granola-bar-10789920",
+  "title": "Granola Bar",
+  "url": "https://www.sanjeevkapoor.com/Recipe/granola-bar-10789920",
+  "description": "Fuel your day with our delicious Granola Bar, packed with the goodness of @ProV Fusion Antioxidant Power Trail mix! Whether you need a quick snack or an energy boost, this bar is the perfect on-the-go treat.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "21 Nov 2025",
+  "cuisine": "Fusion",
+  "course": "Snack",
+  "prep_time": "2-3 hours",
+  "cook_time": "25-30 minutes",
+  "servings": "",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Oats",
+    "1 cup Pro V Fusion Antioxidant Power Trail mix",
+    "Butter",
+    "Honey",
+    "Vanilla essence",
+    "Brown sugar"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 cup oats",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "oats"
+    },
+    {
+      "raw": "1 cup Pro V Fusion Antioxidant Power Trail mix",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "Pro V Fusion Antioxidant Power Trail mix"
+    },
+    {
+      "raw": "2 tablespoons butter",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "butter"
+    },
+    {
+      "raw": "½ cup honey",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup honey"
+    },
+    {
+      "raw": "1 teaspoon vanilla essence",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "vanilla essence"
+    },
+    {
+      "raw": "½ cup brown sugar",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup brown sugar"
+    }
+  ],
+  "steps": [
+    "Preheat oven to 180º C. Grease a burfi tray and line it with butter paper.",
+    "Spread oats on a baking tray, keep it in the preheated oven and roast for 8-10 minutes. Bring the tray out of the oven and set aside to cool.",
+    "Chop Pro V Fusion Antioxidant Power Trail mix and transfer into a bowl. Add roasted oats and mix well.",
+    "Heat butter in a non-stick pan, add honey and mix well.",
+    "Add vanilla essence and brown sugar, mix and cook for 4-5 minutes.",
+    "Add this to oats mixture and mix well.",
+    "Transfer this mixture into the burfi tray and spread it evenly. Set aside for 2-3 hours.",
+    "Cut into bars, arrange them on a serving platter and serve."
+  ],
+  "tags": [
+    "Butter",
+    "Honey",
+    "Oats",
+    "Vanilla essence",
+    "Brown sugar"
+  ],
+  "scraped_at": "2026-04-22T20:14:42.0744739+05:30"
+}

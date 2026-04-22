@@ -1,0 +1,94 @@
+{
+  "id": "pecan-anjeer-modak-11090544",
+  "title": "Pecan Anjeer Modak",
+  "url": "https://www.sanjeevkapoor.com/Recipe/pecan-anjeer-modak-11090544",
+  "description": "These modaks combine the natural sweetness of dried figs with the buttery crunch of pecans and a gentle touch of cardamom, coming together in a flavour that is as rich in devotion as it is in taste.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "09 Mar 2026",
+  "cuisine": "Maharashtrian",
+  "course": "Mithai",
+  "prep_time": "8-9 hours",
+  "cook_time": "15-20 minutes",
+  "servings": "",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Pecan nuts",
+    "Dried figs",
+    "Ghee",
+    "Mawa/khoya",
+    "Powdered sugar",
+    "Green cardamom powder",
+    "Silver warq"
+  ],
+  "ingredients": [
+    {
+      "raw": "3 tablespoons chopped pecan nuts",
+      "quantity": "3",
+      "unit": "tablespoons",
+      "name": "chopped pecan nuts"
+    },
+    {
+      "raw": "8-10 dried figs (anjeer), soaked for 6-8 hours",
+      "quantity": "8",
+      "unit": "",
+      "name": "-10 dried figs , soaked for 6-8 hours"
+    },
+    {
+      "raw": "3 tablespoons chopped dried figs (anjeer)",
+      "quantity": "3",
+      "unit": "tablespoons",
+      "name": "chopped dried figs"
+    },
+    {
+      "raw": "1 tablespoon ghee + for greasing",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "ghee + for greasing"
+    },
+    {
+      "raw": "2 cups grated mawa / khoya",
+      "quantity": "2",
+      "unit": "cups",
+      "name": "grated mawa / khoya"
+    },
+    {
+      "raw": "⅓ cup powdered sugar",
+      "quantity": "",
+      "unit": "",
+      "name": "⅓ cup powdered sugar"
+    },
+    {
+      "raw": "½ teaspoon green cardamom powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon green cardamom powder"
+    },
+    {
+      "raw": "Silver varq for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Silver varq for garnish"
+    }
+  ],
+  "steps": [
+    "Drain the soaked figs and transfer into a grinder jar, add ¼ cup water and grind to a fine paste.",
+    "Heat ghee in a non-stick kadai, add mawa and sauté on medium heat till golden brown.",
+    "Add ground fig paste, mix and cook on medium heat for 6-8 minutes.",
+    "Add powdered sugar, pecan nuts and chopped dried figs and mix well. Add green cardamom powder and mix well.",
+    "Transfer the mixture into a bowl and allow to cool completely.",
+    "Grease a modak mould with ghee, place a portion of the mixture in it and press well.",
+    "Demould and place the modak on a serving plate. Make more modaks with the remaining mixture.  Garnish with silver varq and serve."
+  ],
+  "tags": [
+    "Dried figs",
+    "Ghee",
+    "Green cardamom powder",
+    "Mawa (khoya)",
+    "Powdered sugar",
+    "Silver warq"
+  ],
+  "scraped_at": "2026-04-22T20:09:15.5675409+05:30"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "berry-blast-9673818",
+  "title": "Berry Blast",
+  "url": "https://www.sanjeevkapoor.com/Recipe/berry-blast-9673818",
+  "description": "This berries-filled blend is perfect for mocktails. With its vibrant colour and explosive taste, our Berry Blast is sure to satisfy your cravings. Try it out today and you are sure to make it often.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "10 Dec 2025",
+  "cuisine": "Fusion",
+  "course": "Beverages",
+  "prep_time": "5-10 minutes",
+  "cook_time": "0 minute",
+  "servings": "1",
+  "taste": "Sweet",
+  "cooking_level": "",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Fresh strawberries",
+    "Fresh mulberries",
+    "Lemon juice",
+    "Sugar syrup",
+    "Crushed ice",
+    "Tonic water",
+    "Fresh mint sprigs"
+  ],
+  "ingredients": [
+    {
+      "raw": "5-6 fresh strawberries",
+      "quantity": "5",
+      "unit": "",
+      "name": "-6 fresh strawberries"
+    },
+    {
+      "raw": "5-6 fresh mulberries",
+      "quantity": "5",
+      "unit": "",
+      "name": "-6 fresh mulberries"
+    },
+    {
+      "raw": "2 tablespoons lemon juice",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "lemon juice"
+    },
+    {
+      "raw": "4 tablespoons sugar syrup",
+      "quantity": "4",
+      "unit": "tablespoons",
+      "name": "sugar syrup"
+    },
+    {
+      "raw": "Crushed ice as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Crushed ice as required"
+    },
+    {
+      "raw": "Tonic water as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Tonic water as required"
+    },
+    {
+      "raw": "Fresh mint sprigs for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Fresh mint sprigs for garnish"
+    }
+  ],
+  "steps": [
+    "Chop ¾ of the strawberries and thinly slice the remaining.",
+    "Put the mulberries in a glass, add 1 tablespoon lemon juice and 2 tablespoons simple syrup and muddle well.",
+    "Transfer the chopped strawberries into a serving glass. Add 2 tablespoons sugar syrup and 1 tablespoon lemon juice and muddle well. Add crushed ice, arrange strawberry slices along the sides and add tonic water. Strain the mulberry mixture into the glass, garnish with mint sprig and serve immediately."
+  ],
+  "tags": [
+    "Crushed ice",
+    "Fresh strawberries",
+    "Lemon juice",
+    "Mulberry",
+    "Sugar syrup",
+    "Fresh mint sprig"
+  ],
+  "scraped_at": "2026-04-22T20:11:01.3630796+05:30"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "smashed-potatoes-11123862",
+  "title": "Smashed Potatoes",
+  "url": "https://www.sanjeevkapoor.com/Recipe/smashed-potatoes-11123862",
+  "description": "Crispy outside, fluffy inside - that’s the magic of making this Smashed Potatoes in an Air Fryer! Enjoy these potatoes without guilt because they are not deep-fried.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "20 Feb 2026",
+  "cuisine": "Fusion",
+  "course": "Snacks and starters",
+  "prep_time": "5-10 minutes",
+  "cook_time": "30-35 minutes",
+  "servings": "4",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Baby potatoes",
+    "Salt",
+    "Black pepper powder",
+    "Garlic powder",
+    "Olive oil"
+  ],
+  "ingredients": [
+    {
+      "raw": "250 grams baby potatoes, scrubbed and washed",
+      "quantity": "250",
+      "unit": "grams",
+      "name": "baby potatoes, scrubbed and washed"
+    },
+    {
+      "raw": "¼ teaspoon salt",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon salt"
+    },
+    {
+      "raw": "¼ teaspoon black pepper powder",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon black pepper powder"
+    },
+    {
+      "raw": "¼ teaspoon garlic powder",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon garlic powder"
+    },
+    {
+      "raw": "1 tablespoon olive oil",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "olive oil"
+    }
+  ],
+  "steps": [
+    "Preheat the air fryer to 170° C for 2 minutes.",
+    "Take potatoes in a bowl, add salt, black pepper powder, garlic powder and olive oil and mix well.",
+    "Arrange the potatoes in the air fryer basket in a single layer, fit it into the fryer and air fry for 17 minutes.",
+    "Remove, smash with a masher, arrange in air fryer basket again, fit it into the fryer and air fry at 200° C for 15 minutes.",
+    "Bring the basket out, transfer the potatoes into a serving bowl and serve hot with tomato ketchup."
+  ],
+  "tags": [
+    "Baby potatoes",
+    "Black pepper powder",
+    "Garlic Powder",
+    "Olive oil",
+    "Salt"
+  ],
+  "scraped_at": "2026-04-22T20:11:40.0675902+05:30"
+}

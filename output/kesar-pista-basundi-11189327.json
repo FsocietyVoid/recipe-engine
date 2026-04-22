@@ -1,0 +1,75 @@
+{
+  "id": "kesar-pista-basundi-11189327",
+  "title": "Kesar Pista Basundi",
+  "url": "https://www.sanjeevkapoor.com/Recipe/kesar-pista-basundi-11189327",
+  "description": "This is a creamy, thickened milk that is infused with aromatic saffron and topped with crunchy pistachios for the perfect finishing touch. You can enjoy it chilled or slightly warm, as it is perfect for both celebrations and as a special treat at home.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "17 Mar 2026",
+  "cuisine": "Maharashtrian",
+  "course": "Mithai",
+  "prep_time": "1-2 hours",
+  "cook_time": "25-30 minutes",
+  "servings": "",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Saffron",
+    "Pistachios",
+    "Full fat milk",
+    "Sugar",
+    "Green cardamom powder"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 litre full fat milk",
+      "quantity": "1",
+      "unit": "litre",
+      "name": "full fat milk"
+    },
+    {
+      "raw": "A generous pinch of saffron + to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "A generous pinch of saffron + to sprinkle"
+    },
+    {
+      "raw": "½ cup chopped pistachios",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup chopped pistachios"
+    },
+    {
+      "raw": "½ cup sugar",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup sugar"
+    },
+    {
+      "raw": "½ teaspoon green cardamom powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon green cardamom powder"
+    },
+    {
+      "raw": "Blanched and slivered pistachios to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Blanched and slivered pistachios to sprinkle"
+    }
+  ],
+  "steps": [
+    "Heat milk in a non-stick kadai, add saffron, mix and cook on low heat for 15-20 minutes or till the mixture reduces to ¾ of its original volume.",
+    "Add pistachios, sugar and green cardamom powder, mix and cook till sugar dissolves. Allow to cool completely.",
+    "Transfer into a serving bowl, sprinkle saffron strands and blanched pistachios and serve."
+  ],
+  "tags": [
+    "Green cardamom powder",
+    "Pistachios",
+    "Sugar",
+    "Full fat milk",
+    "Saffron"
+  ],
+  "scraped_at": "2026-04-22T20:10:43.3136771+05:30"
+}

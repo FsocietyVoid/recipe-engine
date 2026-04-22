@@ -1,0 +1,101 @@
+{
+  "id": "pumpkin-soup-with-coconut-milk-11159078",
+  "title": "Pumpkin Soup With Coconut Milk",
+  "url": "https://www.sanjeevkapoor.com/Recipe/pumpkin-soup-with-coconut-milk-11159078",
+  "description": "Ideal for vegans but can be enjoyed by anyone this pumpkin soup with coconut milk is healthy, hearty and full of flavour. Comfort food at its best.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "02 Mar 2026",
+  "cuisine": "Fusion",
+  "course": "Soups",
+  "prep_time": "10-15 minutes",
+  "cook_time": "25-30 minutes",
+  "servings": "4",
+  "taste": "Mild",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Red pumpkin",
+    "Coconut milk",
+    "Oil",
+    "Black peppercorns",
+    "Bay leaf",
+    "Garlic",
+    "Onion"
+  ],
+  "ingredients": [
+    {
+      "raw": "300 grams red pumpkin, peeled and sliced",
+      "quantity": "300",
+      "unit": "grams",
+      "name": "red pumpkin, peeled and sliced"
+    },
+    {
+      "raw": "¼ cup coconut milk + to drizzle",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ cup coconut milk + to drizzle"
+    },
+    {
+      "raw": "1 tablespoon oil",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "oil"
+    },
+    {
+      "raw": "6-8 black peppercorns",
+      "quantity": "6",
+      "unit": "",
+      "name": "-8 black peppercorns"
+    },
+    {
+      "raw": "1 bay leaf",
+      "quantity": "1",
+      "unit": "",
+      "name": "bay leaf"
+    },
+    {
+      "raw": "10-12 garlic cloves",
+      "quantity": "10",
+      "unit": "",
+      "name": "-12 garlic cloves"
+    },
+    {
+      "raw": "1 medium onion, roughly chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium onion, roughly chopped"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "Crushed black peppercorns to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Crushed black peppercorns to sprinkle"
+    }
+  ],
+  "steps": [
+    "Heat oil in a non-stick kadai, add black peppercorns and bay leaf, mix and sauté till fragrant.",
+    "Add garlic and onion, mix and sauté till onion turns translucent.",
+    "Add pumpkin and salt, mix and sauté for 2-3 minutes.",
+    "Add 3 cups water and mix well. Lower the heat and cook for 10-15 minutes or till the pumpkin is tender.",
+    "Discard bay leaf and grind to a fine mixture with an electric hand blender.",
+    "Add coconut milk, mix and let the mixture come to a boil.",
+    "Transfer the soup into a serving bowl, drizzle some coconut milk, sprinkle crushed black peppercorns and serve hot with breadsticks."
+  ],
+  "tags": [
+    "Bay leaf",
+    "Black peppercorns",
+    "Coconut milk",
+    "Garlic",
+    "Oil",
+    "Onion",
+    "Red pumpkin"
+  ],
+  "scraped_at": "2026-04-22T20:10:18.9991886+05:30"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "mint-makhana-11123647",
+  "title": "Mint Makhana",
+  "url": "https://www.sanjeevkapoor.com/Recipe/mint-makhana-11123647",
+  "description": "Snacking has become smarter! Just toss some makhanas with mint masala \u0026 let the Air Fryer do its magic. Result? Crispy, minty and totally binge-worthy!  No deep frying, no guilt, only super flavour!",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "07 Mar 2026",
+  "cuisine": "Indian",
+  "course": "Snacks and starters",
+  "prep_time": "0 minute",
+  "cook_time": "20-25 minutes",
+  "servings": "",
+  "taste": "Tangy",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Puffed lotus seeds (makhana)",
+    "Ghee",
+    "Salt",
+    "Dried mint powder",
+    "Chaat masala"
+  ],
+  "ingredients": [
+    {
+      "raw": "100 grams puffed lotus seeds (makhana)",
+      "quantity": "100",
+      "unit": "grams",
+      "name": "puffed lotus seeds"
+    },
+    {
+      "raw": "4 teaspoons ghee",
+      "quantity": "4",
+      "unit": "teaspoons",
+      "name": "ghee"
+    },
+    {
+      "raw": "1½ teaspoons salt",
+      "quantity": "1½",
+      "unit": "teaspoons",
+      "name": "salt"
+    },
+    {
+      "raw": "tablespoons dried mint powder",
+      "quantity": "",
+      "unit": "tablespoons",
+      "name": "dried mint powder"
+    },
+    {
+      "raw": "1 teaspoon chaat masala",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "chaat masala"
+    }
+  ],
+  "steps": [
+    "Preheat air fryer to 150° C for 2-3 minutes.",
+    "Take lotus seeds in a bowl, add ghee, salt, dried mint powder and chaat masala and mix well.",
+    "Spread half makhana in a single layer in air fryer basket, fit it into the fryer and air fry for 7-8 minutes.",
+    "Similarly, air fry the remaining makhanas.",
+    "Bring the basket out and allow to cool. Transfer into a serving bowl and serve."
+  ],
+  "tags": [
+    "Chaat masala",
+    "Dried mint powder",
+    "Ghee",
+    "Salt",
+    "Puffed lotus seeds (makhana)"
+  ],
+  "scraped_at": "2026-04-22T20:10:54.0344498+05:30"
+}

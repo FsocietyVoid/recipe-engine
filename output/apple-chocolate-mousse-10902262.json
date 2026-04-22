@@ -1,0 +1,78 @@
+{
+  "id": "apple-chocolate-mousse-10902262",
+  "title": "Apple Chocolate Mousse",
+  "url": "https://www.sanjeevkapoor.com/Recipe/apple-chocolate-mousse-10902262",
+  "description": "Apple chocolate mousse is a healthy and easy-to-make where cooked apples are used as the base instead of cream or eggs to get that light, airy texture. This delicious mousse has apples, dark chocolate and maple syrup.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Neena Murdeshwar",
+  "published_at": "19 Dec 2025",
+  "cuisine": "Fusion",
+  "course": "Desserts",
+  "prep_time": "2-3 hours",
+  "cook_time": "15-20 minutes",
+  "servings": "2",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Red apples",
+    "Dark chocolate",
+    "Maple syrup",
+    "Cocoa powder",
+    "Fresh raspberries"
+  ],
+  "ingredients": [
+    {
+      "raw": "2 red apples",
+      "quantity": "2",
+      "unit": "",
+      "name": "red apples"
+    },
+    {
+      "raw": "1 cup chopped dark chocolate",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "chopped dark chocolate"
+    },
+    {
+      "raw": "1 tablespoon maple syrup",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "maple syrup"
+    },
+    {
+      "raw": "Cocoa powder to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Cocoa powder to sprinkle"
+    },
+    {
+      "raw": "Dark chocolate garnish as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Dark chocolate garnish as required"
+    },
+    {
+      "raw": "Fresh raspberries for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Fresh raspberries for garnish"
+    }
+  ],
+  "steps": [
+    "Peel, core and chop apples.",
+    "Heat a non-stick pan, add apples and ¾ cup water and cook on medium heat for 10-15 minutes or till apples soften. Take the pan off the heat and allow to cool.",
+    "Melt dark chocolate either on double boiler or in microwave.",
+    "Transfer apples into a grinder jar, add maple syrup and melted chocolate and grind to fine mixture.",
+    "Transfer into individual transparent small cups and refrigerate for 2 hours.",
+    "Bring them out of the freezer, sprinkle cocoa powder and place dark chocolate garnish on top. Garnish with raspberries and serve."
+  ],
+  "tags": [
+    "Cocoa powder",
+    "Dark chocolate",
+    "Maple syrup",
+    "Red apples",
+    "Fresh raspberries"
+  ],
+  "scraped_at": "2026-04-22T20:15:02.1442546+05:30"
+}

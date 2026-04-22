@@ -1,0 +1,105 @@
+{
+  "id": "chickpea-pumpkin-dip-11225677",
+  "title": "Chickpea Pumpkin Dip",
+  "url": "https://www.sanjeevkapoor.com/Recipe/chickpea-pumpkin-dip-11225677",
+  "description": "This dip is a delicious combination of chickpeas and pumpkin, offering smooth, creamy, and lightly spiced flavours. It can be enjoyed with crackers, fresh veggies, toasted bread or lavash.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "21 Mar 2026",
+  "cuisine": "Fusion",
+  "course": "Dips",
+  "prep_time": "7-8 hours",
+  "cook_time": "0 minute",
+  "servings": "",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Boiled chickpeas",
+    "Red pumpkin",
+    "Cottage cheese",
+    "Extra virgin olive oil",
+    "Paprika powder",
+    "Fried garlic",
+    "Cooking liquour",
+    "Toasted pumpkin seeds",
+    "Lavash"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 cup boiled chickpeas",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "boiled chickpeas"
+    },
+    {
+      "raw": "100 grams red pumpkin, boiled",
+      "quantity": "100",
+      "unit": "grams",
+      "name": "red pumpkin, boiled"
+    },
+    {
+      "raw": "100 grams cottage cheese, cut into ½ inch pieces",
+      "quantity": "100",
+      "unit": "grams",
+      "name": "cottage cheese, cut into ½ inch pieces"
+    },
+    {
+      "raw": "1 tablespoon extra virgin olive oil",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "extra virgin olive oil"
+    },
+    {
+      "raw": "½ teaspoon paprika powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon paprika powder"
+    },
+    {
+      "raw": "½ teaspoon fried garlic",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon fried garlic"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "¾ cup cooking liquor",
+      "quantity": "",
+      "unit": "",
+      "name": "¾ cup cooking liquor"
+    },
+    {
+      "raw": "Toasted pumpkin seeds to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Toasted pumpkin seeds to sprinkle"
+    },
+    {
+      "raw": "Lavash for serving",
+      "quantity": "",
+      "unit": "",
+      "name": "Lavash for serving"
+    }
+  ],
+  "steps": [
+    "Put boiled chickpeas into a grinder jar, add cottage cheese, red pumpkin, extra virgin olive oil, paprika powder, fried garlic, salt and cooking liquor and grind to fine mixture.",
+    "Transfer into a serving bowl, sprinkle pumpkin seeds on top and serve with lavash."
+  ],
+  "tags": [
+    "Extra virgin olive oil",
+    "Garlic",
+    "Lavash",
+    "Paprika powder",
+    "Pumpkin seeds",
+    "Cottage cheese",
+    "Red pumpkin",
+    "Boiled chickpeas"
+  ],
+  "scraped_at": "2026-04-22T20:12:58.9278663+05:30"
+}

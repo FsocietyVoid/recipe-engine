@@ -1,0 +1,72 @@
+{
+  "id": "kaju-katli-10885220",
+  "title": "Kaju Katli",
+  "url": "https://www.sanjeevkapoor.com/Recipe/kaju-katli-10885220",
+  "description": "The sweet, nutty taste of the quintessential barfi - Kaju Katli - makes everyone go weak in the knees. Enjoy this loved mithai made with cashewnuts at home today!",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "21 Dec 2025",
+  "cuisine": "Indian",
+  "course": "Mithais",
+  "prep_time": "45-50 minutes",
+  "cook_time": "10-15 minutes",
+  "servings": "",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Pro V Select Whole Natural Cashew",
+    "Sugar",
+    "Milk",
+    "Liquid glucose",
+    "Silver warq"
+  ],
+  "ingredients": [
+    {
+      "raw": "2 cups Pro V Select Whole Natural Cashew",
+      "quantity": "2",
+      "unit": "cups",
+      "name": "Pro V Select Whole Natural Cashew"
+    },
+    {
+      "raw": "1 cup sugar",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "sugar"
+    },
+    {
+      "raw": "1 tablespoon milk",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "milk"
+    },
+    {
+      "raw": "1 tablespoon liquid glucose",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "liquid glucose"
+    },
+    {
+      "raw": "Silver varq for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Silver varq for garnish"
+    }
+  ],
+  "steps": [
+    "Put Pro V Select Whole Natural Cashew in a grinder jar and grind to a fine powder.",
+    "Heat a non-stick pan, add sugar and ½ cup water and mix till sugar dissolves. Add milk and cook. Discard the scum and continue to cook till the syrup reaches multistring consistency.",
+    "Add liquid glucose and mix well. Add cashew powder and mix well.",
+    "Transfer the mixture into a parat and knead into a soft dough.",
+    "Transfer the mixture into greased mithai tray. Flatten with a rolling pin. Garnish with silver varq and set aside for 30-40 minutes.",
+    "Cut into diamonds, arrange them on a serving platter and serve."
+  ],
+  "tags": [
+    "Cashewnuts",
+    "Liquid glucose",
+    "Milk",
+    "Silver warq",
+    "Sugar"
+  ],
+  "scraped_at": "2026-04-22T20:13:09.8418543+05:30"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "banana-nut-smoothie-10956092",
+  "title": "Banana Nut Smoothie",
+  "url": "https://www.sanjeevkapoor.com/Recipe/banana-nut-smoothie-10956092",
+  "description": "Craving a smoothie that hits all the right notes? Then you must try the 'Banana Nut Smoothie'! It’s not only tasty but also nutritiously rich.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "30 Dec 2025",
+  "cuisine": "Fusion",
+  "course": "Beverage",
+  "prep_time": "10-15 minutes",
+  "cook_time": "0 minute",
+  "servings": "4",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Ripe bananas",
+    "Walnuts",
+    "Almonds",
+    "Ice cubes",
+    "Cocoa powder",
+    "Milk"
+  ],
+  "ingredients": [
+    {
+      "raw": "8 medium ripe bananas",
+      "quantity": "8",
+      "unit": "",
+      "name": "medium ripe bananas"
+    },
+    {
+      "raw": "24-32 walnuts",
+      "quantity": "24",
+      "unit": "",
+      "name": "-32 walnuts"
+    },
+    {
+      "raw": "32-40 almonds",
+      "quantity": "32",
+      "unit": "",
+      "name": "-40 almonds"
+    },
+    {
+      "raw": "12-16 ice cubes",
+      "quantity": "12",
+      "unit": "",
+      "name": "-16 ice cubes"
+    },
+    {
+      "raw": "4 tablespoons cocoa powder + to sprinkle",
+      "quantity": "4",
+      "unit": "tablespoons",
+      "name": "cocoa powder + to sprinkle"
+    },
+    {
+      "raw": "5 cups milk",
+      "quantity": "5",
+      "unit": "cups",
+      "name": "milk"
+    }
+  ],
+  "steps": [
+    "Chop walnuts. Peel and slice bananas.",
+    "Put almonds, bananas, ice cubes, cocoa powder and milk into a blender jar and blend to a fine mixture.",
+    "Pour into 4 serving glasses, sprinkle cocoa powder, garnish with 6-8 walnuts and serve chilled."
+  ],
+  "tags": [
+    "Almonds",
+    "Cocoa powder",
+    "Ice cubes",
+    "Milk",
+    "Ripe bananas",
+    "Walnuts"
+  ],
+  "scraped_at": "2026-04-22T20:08:51.1893868+05:30"
+}

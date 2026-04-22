@@ -1,0 +1,88 @@
+{
+  "id": "coconut-modak-11083369",
+  "title": "Coconut Modak",
+  "url": "https://www.sanjeevkapoor.com/Recipe/coconut-modak-11083369",
+  "description": "These soft, delicate modaks made of a rich and fragrant mixture of desiccated coconut, mixed nuts and condensed milk, lightly flavoured with green cardamom powder.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "09 Mar 2026",
+  "cuisine": "Maharashtrian",
+  "course": "Mithai",
+  "prep_time": "15-20 minutes",
+  "cook_time": "5-10 minutes",
+  "servings": "",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Desiccated coconut",
+    "Ghee",
+    "Cashewnuts",
+    "Almonds",
+    "Pistachios",
+    "Green cardamom powder",
+    "Condensed milk"
+  ],
+  "ingredients": [
+    {
+      "raw": "2 cups desiccated coconut",
+      "quantity": "2",
+      "unit": "cups",
+      "name": "desiccated coconut"
+    },
+    {
+      "raw": "1 tablespoon ghee + for greasing",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "ghee + for greasing"
+    },
+    {
+      "raw": "2 tablespoons chopped cashewnuts",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "chopped cashewnuts"
+    },
+    {
+      "raw": "2 tablespoons chopped almonds",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "chopped almonds"
+    },
+    {
+      "raw": "2 tablespoons chopped pistachios",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "chopped pistachios"
+    },
+    {
+      "raw": "½ teaspoon green cardamom powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon green cardamom powder"
+    },
+    {
+      "raw": "½ cup condensed milk",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup condensed milk"
+    }
+  ],
+  "steps": [
+    "Heat ghee in a non-stick kadai, add cashew nuts, almonds and pistachios, mix and sauté till golden brown. Transfer onto a plate and set aside.",
+    "Add desiccated coconut to the same pan and sauté on medium heat for 2-3 minutes.",
+    "Transfer into a bowl, add all the nuts and green cardamom powder and mix well.",
+    "Add condensed milk and mix well.",
+    "Grease modak mould with some ghee. Put some coconut mixture into the mould and press well.",
+    "Demould, place the modaks on a serving plate and serve."
+  ],
+  "tags": [
+    "Almonds",
+    "Cashewnuts",
+    "Condensed milk",
+    "Desiccated coconut",
+    "Ghee",
+    "Green cardamom powder",
+    "Pistachios"
+  ],
+  "scraped_at": "2026-04-22T20:07:51.2105682+05:30"
+}

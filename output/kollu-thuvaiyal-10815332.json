@@ -1,0 +1,100 @@
+{
+  "id": "kollu-thuvaiyal-10815332",
+  "title": "Kollu Thuvaiyal",
+  "url": "https://www.sanjeevkapoor.com/Recipe/kollu-thuvaiyal-10815332",
+  "description": "We rediscovered this classic and delicious chutney made with horse gram - Kollu Thuvaiyal. Pair it with dosa or idli for a delightful breakfast twist or serve it with hot steamed rice and plenty of ghee for a satisfying meal.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "27 Nov 2025",
+  "cuisine": "South Indian",
+  "course": "Chutney",
+  "prep_time": "20-25 minutes",
+  "cook_time": "10-15 minutes",
+  "servings": "4",
+  "taste": "Tangy",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Horse gram (kulith)",
+    "Coconut oil",
+    "Dried red chillies",
+    "Garlic",
+    "Scraped fresh coconut",
+    "Salt",
+    "Tamarind"
+  ],
+  "ingredients": [
+    {
+      "raw": "½ cup horse gram (kulith)",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup horse gram"
+    },
+    {
+      "raw": "1 tablespoon coconut oil",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "coconut oil"
+    },
+    {
+      "raw": "5 dried red chillies",
+      "quantity": "5",
+      "unit": "",
+      "name": "dried red chillies"
+    },
+    {
+      "raw": "6-8 garlic cloves",
+      "quantity": "6",
+      "unit": "",
+      "name": "-8 garlic cloves"
+    },
+    {
+      "raw": "1 cup scraped fresh coconut",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "scraped fresh coconut"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "1 lemon sized tamarind ball",
+      "quantity": "1",
+      "unit": "",
+      "name": "lemon sized tamarind ball"
+    },
+    {
+      "raw": "Steamed rice for serving",
+      "quantity": "",
+      "unit": "",
+      "name": "Steamed rice for serving"
+    },
+    {
+      "raw": "Ghee for serving",
+      "quantity": "",
+      "unit": "",
+      "name": "Ghee for serving"
+    }
+  ],
+  "steps": [
+    "Heat a non-stick pan, add horse gram and roast till fragrant. Transfer onto a plate and set aside to cool down.",
+    "Heat coconut oil in the same pan, add dried red chillies and garlic and sauté for 2-3 minutes. Transfer into the same plate and set aside to cool down.",
+    "Add coconut to the same pan and sauté for 2-3 minutes. Transfer into the same pan and let all of it to cool down.",
+    "Add salt and mix well.",
+    "Transfer into a grinder jar, add ½ cup water and tamarind and grind to a fine paste.",
+    "Transfer into a serving bowl and serve with hot steamed rice and ghee."
+  ],
+  "tags": [
+    "Coconut oil",
+    "Dried red chillies",
+    "Garlic",
+    "Salt",
+    "Tamarind",
+    "Scraped fresh coconut",
+    "Horse grams (kulith)"
+  ],
+  "scraped_at": "2026-04-22T20:07:36.0356106+05:30"
+}

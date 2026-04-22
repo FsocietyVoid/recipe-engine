@@ -1,0 +1,89 @@
+{
+  "id": "thekua-11147861",
+  "title": "Thekua",
+  "url": "https://www.sanjeevkapoor.com/Recipe/thekua-11147861",
+  "description": "Thekua is a traditional sweet from Bihar. This sweet and crunchy delicacy completes the festive spirit. It is easy to make and can be made any time.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "06 Mar 2026",
+  "cuisine": "Bihari",
+  "course": "Mithais",
+  "prep_time": "25-30 minutes",
+  "cook_time": "15-20 minutes",
+  "servings": "",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Jaggery",
+    "Whole wheat flour",
+    "Fennel seeds",
+    "Dry coconut",
+    "Green cardamom powder",
+    "Ghee",
+    "Oil"
+  ],
+  "ingredients": [
+    {
+      "raw": "¾ cup grated jaggery",
+      "quantity": "",
+      "unit": "",
+      "name": "¾ cup grated jaggery"
+    },
+    {
+      "raw": "2 cups whole wheat flour",
+      "quantity": "2",
+      "unit": "cups",
+      "name": "whole wheat flour"
+    },
+    {
+      "raw": "1 teaspoon fennel seeds (saunf)",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "fennel seeds"
+    },
+    {
+      "raw": "½ cup grated dry coconut",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup grated dry coconut"
+    },
+    {
+      "raw": "¼ teaspoon green cardamom powder",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon green cardamom powder"
+    },
+    {
+      "raw": "2 tablespoons ghee",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "ghee"
+    },
+    {
+      "raw": "Oil for deep frying",
+      "quantity": "",
+      "unit": "",
+      "name": "Oil for deep frying"
+    }
+  ],
+  "steps": [
+    "Heat a deep pan, add jaggery and ½ cup water, mix well and cook till jaggery dissolves completely. Take the pan off the heat and allow to cool down to room temperature.",
+    "Take whole wheat flour in a bowl, add fennel seeds, dry coconut, green cardamom powder and ghee and mix well. Add the jaggery syrup and knead to a stiff dough. Cover and set aside for 5 minutes.",
+    "Heat sufficient oil in a kadai.",
+    "Divide the dough into equal portions and shape each portion into a tear drop.",
+    "Using back of a butter knife, make a line in the centre and make slanting lines on either side of the centre line to create leaves.",
+    "Slide in a few dough leaves at a time into hot oil and deep-fry on medium heat till golden brown and crisp. Drain on an absorbent paper. These are thekuas.",
+    "Allow to cool, arrange on a serving plate and serve."
+  ],
+  "tags": [
+    "Dry coconut (khopra)",
+    "Ghee",
+    "Green cardamom powder",
+    "Oil",
+    "Fennel seeds",
+    "Whole wheat flour",
+    "Jaggery"
+  ],
+  "scraped_at": "2026-04-22T20:14:39.7916536+05:30"
+}

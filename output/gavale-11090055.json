@@ -1,0 +1,53 @@
+{
+  "id": "gavale-11090055",
+  "title": "Gavale",
+  "url": "https://www.sanjeevkapoor.com/Recipe/gavale-11090055",
+  "description": "Gavale are made with a simple dough that is lovingly hand-rolled into tiny dumplings and air dried for a day. Then gently simmered in milk or coconut milk and sweetened with sugar or jaggery until everything comes together in the most comforting way.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "09 Mar 2026",
+  "cuisine": "",
+  "course": "Mithai",
+  "prep_time": "1-1.5 days",
+  "cook_time": "0 minutes",
+  "servings": "",
+  "taste": "Mild",
+  "cooking_level": "Moderate",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Fine semolina (barik rawa)",
+    "Salt",
+    "Milk"
+  ],
+  "ingredients": [
+    {
+      "raw": "½ cup fine semolina (barik sooji)",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup fine semolina"
+    },
+    {
+      "raw": "A pinch of salt",
+      "quantity": "",
+      "unit": "",
+      "name": "A pinch of salt"
+    },
+    {
+      "raw": "½ cup warm milk",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup warm milk"
+    }
+  ],
+  "steps": [
+    "Take semolina in a bowl, add salt and warm milk, mix well and knead into a soft dough. Cover with a damp muslin cloth and set aside for 10-15 minutes.",
+    "Divide the dough into equal portions and roll each portion into thin cylinders. Break small portions and shape them with your fingers into grains of wheat. Spread them out in a plate and air dry for 1 day.",
+    "Store in air tight container and use as required."
+  ],
+  "tags": [
+    "Fine semolina (barik rawa)",
+    "Milk",
+    "Salt"
+  ],
+  "scraped_at": "2026-04-22T20:16:38.991249+05:30"
+}

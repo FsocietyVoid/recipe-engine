@@ -1,0 +1,105 @@
+{
+  "id": "chicken-frankie-10919365",
+  "title": "Chicken Frankie",
+  "url": "https://www.sanjeevkapoor.com/Recipe/chicken-frankie-10919365",
+  "description": "When some chicken curry is left you need not serve it as such the next day. Transform it into this delicious 'Chicken Frankie'! This is Sanjeev Kapoor exclusive recipe.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "22 Dec 2025",
+  "cuisine": "Mumbai",
+  "course": "Snack",
+  "prep_time": "10-15 minutes",
+  "cook_time": "10-15 minutes",
+  "servings": "4",
+  "taste": "Spicy",
+  "cooking_level": "Easy",
+  "diet_type": "Non vegetarian",
+  "main_ingredients": [
+    "Chicken curry",
+    "Rotis",
+    "Eggs",
+    "Salt",
+    "Oil",
+    "Onion",
+    "Chilli vinegar",
+    "Chaat masala",
+    "Red chilli powder"
+  ],
+  "ingredients": [
+    {
+      "raw": "2 cups leftover chicken curry",
+      "quantity": "2",
+      "unit": "cups",
+      "name": "leftover chicken curry"
+    },
+    {
+      "raw": "4 readymade rotis",
+      "quantity": "4",
+      "unit": "",
+      "name": "readymade rotis"
+    },
+    {
+      "raw": "4 eggs",
+      "quantity": "4",
+      "unit": "",
+      "name": "eggs"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "4 teaspoons oil",
+      "quantity": "4",
+      "unit": "teaspoons",
+      "name": "oil"
+    },
+    {
+      "raw": "Sliced onions to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Sliced onions to sprinkle"
+    },
+    {
+      "raw": "Chilli vinegar to drizzle",
+      "quantity": "",
+      "unit": "",
+      "name": "Chilli vinegar to drizzle"
+    },
+    {
+      "raw": "Chaat masala to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Chaat masala to sprinkle"
+    },
+    {
+      "raw": "Red chilli powder to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Red chilli powder to sprinkle"
+    }
+  ],
+  "steps": [
+    "Take the chicken curry in a bowl, remove chicken pieces from the curry, shred and transfer into another bowl.",
+    "For each frankie, break an egg in a third bowl, add salt and whisk well.",
+    "Heat 1 teaspoon oil in a non-stick pan, spread the egg mixture and cook for 1 minute.",
+    "Place a roti on the egg and cook for 1 minute more. Flip the roti and cook for 30 seconds more. Similarly, cook remaining rotis with remaining oil and egg mixture.",
+    "Place these rotis on worktop and spread a spoonful of chicken curry evenly on each of them.",
+    "Place a portion of shredded chicken on one side, drizzle a spoonful of some chicken curry, sprinkle onions, drizzle chilli vinegar, sprinkle chaat masala and red chilli powder. Roll tightly and halve.",
+    "Place them serving platter and serve."
+  ],
+  "tags": [
+    "Chaat masala",
+    "Chicken",
+    "Chilli vinegar",
+    "Eggs",
+    "Oil",
+    "Onion",
+    "Red chilli powder",
+    "Rotis",
+    "Salt"
+  ],
+  "scraped_at": "2026-04-22T20:14:58.6565+05:30"
+}

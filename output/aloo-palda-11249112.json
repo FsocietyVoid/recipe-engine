@@ -1,0 +1,157 @@
+{
+  "id": "aloo-palda-11249112",
+  "title": "Aloo Palda",
+  "url": "https://www.sanjeevkapoor.com/Recipe/aloo-palda-11249112",
+  "description": "This potato dish is from the mountain region of Himachal Pradesh that is subtle in taste but the moment you taste it you get immense satisfaction. The magic is in cooking it in mustard oil.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "21 Mar 2026",
+  "cuisine": "Himachal Pradesh",
+  "course": "Main course vegetarian",
+  "prep_time": "15-20 minutes",
+  "cook_time": "25-30 minutes",
+  "servings": "4",
+  "taste": "Spicy",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Potatoes",
+    "Mustard oil",
+    "Asafoetida",
+    "Cumin seeds",
+    "Green chillies",
+    "Garlic",
+    "Coriander seeds",
+    "Dried red chillies",
+    "Onion",
+    "Red chilli powder",
+    "Turmeric powder",
+    "Fresh coriander leaves",
+    "Yogurt",
+    "Steamed rice"
+  ],
+  "ingredients": [
+    {
+      "raw": "3 medium potatoes (aloo), peeled and cut into wedges",
+      "quantity": "3",
+      "unit": "",
+      "name": "medium potatoes , peeled and cut into wedges"
+    },
+    {
+      "raw": "2-3 tablespoons mustard oil",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons mustard oil"
+    },
+    {
+      "raw": "¼ teaspoon asafoetida (hing)",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon asafoetida"
+    },
+    {
+      "raw": "1 teaspoon cumin seeds",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "cumin seeds"
+    },
+    {
+      "raw": "2 green chillies, chopped",
+      "quantity": "2",
+      "unit": "",
+      "name": "green chillies, chopped"
+    },
+    {
+      "raw": "1½ tablespoons chopped garlic",
+      "quantity": "1½",
+      "unit": "tablespoons",
+      "name": "chopped garlic"
+    },
+    {
+      "raw": "2 teaspoons roasted and crushed coriander seeds",
+      "quantity": "2",
+      "unit": "teaspoons",
+      "name": "roasted and crushed coriander seeds"
+    },
+    {
+      "raw": "2-3 dried red chillies",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 dried red chillies"
+    },
+    {
+      "raw": "1 medium onion, sliced",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium onion, sliced"
+    },
+    {
+      "raw": "1 teaspoon red chilli powder",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "red chilli powder"
+    },
+    {
+      "raw": "½ teaspoon turmeric powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon turmeric powder"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "2-3 tablespoons chopped fresh coriander leaves",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons chopped fresh coriander leaves"
+    },
+    {
+      "raw": "2 cups yogurt",
+      "quantity": "2",
+      "unit": "cups",
+      "name": "yogurt"
+    },
+    {
+      "raw": "Chopped fresh coriander sprig for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Chopped fresh coriander sprig for garnish"
+    },
+    {
+      "raw": "Steamed rice for serving",
+      "quantity": "",
+      "unit": "",
+      "name": "Steamed rice for serving"
+    }
+  ],
+  "steps": [
+    "Heat mustard oil in a non-stick kadai and once it starts to smoke, add asafoetdia and mix.",
+    "Add cumin seeds and once they begin to change colour, add green chillies and garlic, mix and sauté till garlic turns golden brown.",
+    "Add coriander seeds, dried red chillies and onion, mix and sauté till onion turns golden.",
+    "Add red chilli powder and turmeric powder and mix well.",
+    "Add potatoes and salt and mix well. Sprinkle ¼ cup water, mix well, cover and cook on medium heat for 6-8 minutes.",
+    "Add coriander leaves and yogurt, mix well and cook for 2-3 minutes.",
+    "Transfer into a serving bowl, garnish with coriander sprig and serve hot with steamed rice."
+  ],
+  "tags": [
+    "Asafoetida",
+    "Coriander seeds",
+    "Cumin seeds",
+    "Dried red chillies",
+    "Fresh coriander leaves",
+    "Garlic",
+    "Green chillies",
+    "Mustard oil",
+    "Onion",
+    "Potatoes",
+    "Red chilli powder",
+    "Steamed rice",
+    "Turmeric powder",
+    "Yogurt"
+  ],
+  "scraped_at": "2026-04-22T20:12:11.1083113+05:30"
+}

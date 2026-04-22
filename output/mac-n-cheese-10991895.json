@@ -1,0 +1,88 @@
+{
+  "id": "mac-n-cheese-10991895",
+  "title": "Mac N Cheese",
+  "url": "https://www.sanjeevkapoor.com/Recipe/mac-n-cheese-10991895",
+  "description": "Who needs a fancy restaurant reservation when you can enjoy this cheesy masterpiece at home? Cook up the popular pasta dish - Mac N cheese - in a mug and serve it with a flair.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "17 Jan 2026",
+  "cuisine": "Italian",
+  "course": "Noodles and pastas",
+  "prep_time": "15-20 minutes",
+  "cook_time": "10-15 minutes",
+  "servings": "4",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Macaroni",
+    "Chese slices",
+    "Milk",
+    "Red chilli flakes",
+    "Dried mixed herbs",
+    "Salt",
+    "Fresh parsley"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 cup macaroni",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "macaroni"
+    },
+    {
+      "raw": "4 cheese slice",
+      "quantity": "4",
+      "unit": "",
+      "name": "cheese slice"
+    },
+    {
+      "raw": "1 cup milk",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "milk"
+    },
+    {
+      "raw": "A pinch of red chilli flakes",
+      "quantity": "",
+      "unit": "",
+      "name": "A pinch of red chilli flakes"
+    },
+    {
+      "raw": "A pinch of dried mixed herbs",
+      "quantity": "",
+      "unit": "",
+      "name": "A pinch of dried mixed herbs"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "Fresh parsley sprigs as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Fresh parsley sprigs as required"
+    }
+  ],
+  "steps": [
+    "For each portion, take ¼ cup water in a mug, add ¼ cup milk and cook in a Microwave on HIGH heat for 1 minute.",
+    "Add ¼ cup macaroni and mix well. Cover and set aside for 3 minutes.",
+    "Add a pinch of red chilli flakes, a pinch of dried mixed herbs and salt to taste and mix well.",
+    "Place a cheese of slice and parsley sprig on top.",
+    "Cook in the Microwave on HIGH heat for 1½ minutes.",
+    "Mix well, sprinkle a little red chilli flakes, garnish with parsley sprig and serve."
+  ],
+  "tags": [
+    "Cheese slices",
+    "Dried mixed herbs",
+    "Fresh parsley",
+    "Macaroni",
+    "Milk",
+    "Red chilli flakes",
+    "Salt"
+  ],
+  "scraped_at": "2026-04-22T20:13:05.9385409+05:30"
+}

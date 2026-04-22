@@ -1,0 +1,104 @@
+{
+  "id": "broccoli-and-almond-soup-10892740",
+  "title": "Broccoli And Almond Soup",
+  "url": "https://www.sanjeevkapoor.com/Recipe/broccoli-and-almond-soup-10892740",
+  "description": "Experience the comforting flavours of our 'Broccoli and Almond Soup' recipe, enriched with the goodness of almonds. This creamy soup is not only a treat for the taste buds but also a nutritious choice packed with essential vitamins.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "21 Dec 2025",
+  "cuisine": "Fusion",
+  "course": "Soups",
+  "prep_time": "10-15 minutes",
+  "cook_time": "20-25 minutes",
+  "servings": "4",
+  "taste": "Mild",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Broccoli",
+    "Pro V Select California Whole Natural Almonds",
+    "Olive oil",
+    "Garlic",
+    "White onions",
+    "Crushed black peppercorns",
+    "Vegetable stock",
+    "Fresh cream"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 medium broccoli, separated into medium sized florets",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium broccoli, separated into medium sized florets"
+    },
+    {
+      "raw": "10-15 Pro V Select California Whole Natural Almonds",
+      "quantity": "10",
+      "unit": "",
+      "name": "-15 Pro V Select California Whole Natural Almonds"
+    },
+    {
+      "raw": "2 tablespoons olive oil",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "olive oil"
+    },
+    {
+      "raw": "1 tablespoon chopped garlic",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "chopped garlic"
+    },
+    {
+      "raw": "2 medium white onions, chopped",
+      "quantity": "2",
+      "unit": "",
+      "name": "medium white onions, chopped"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "Crushed black peppercorns to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Crushed black peppercorns to taste"
+    },
+    {
+      "raw": "2 cups vegetable stock",
+      "quantity": "2",
+      "unit": "cups",
+      "name": "vegetable stock"
+    },
+    {
+      "raw": "Fresh cream to drizzle",
+      "quantity": "",
+      "unit": "",
+      "name": "Fresh cream to drizzle"
+    }
+  ],
+  "steps": [
+    "Heat olive oil in a non-stick pan, add garlic and sauté for 30 seconds.",
+    "Add white onions, mix and sauté till onions are translucent.",
+    "Add Pro V Select California Whole Natural Almonds, mix and sauté for 2-3 minutes.",
+    "Add broccoli, salt and crushed black peppercorns, mix and sauté for 2-3 minutes.",
+    "Add vegetable stock, mix well, cover and cook for 6-8 minutes.",
+    "Transfer into a bowl and grind to fine mixture with a hand blender.",
+    "Strain through a fine strainer into the same pan and let the mixture come to a boil.",
+    "Transfer into a serving bowl, drizzle fresh cream, sprinkle crushed black peppercorns and serve hot."
+  ],
+  "tags": [
+    "Almonds",
+    "Broccoli",
+    "Crushed black peppercorns",
+    "Fresh cream",
+    "Garlic",
+    "Olive oil",
+    "Vegetable stock",
+    "White onion"
+  ],
+  "scraped_at": "2026-04-22T20:15:17.4163832+05:30"
+}

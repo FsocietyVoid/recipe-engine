@@ -1,0 +1,114 @@
+{
+  "id": "batata-toy-10834983",
+  "title": "Batata Toy",
+  "url": "https://www.sanjeevkapoor.com/Recipe/batata-toy-10834983",
+  "description": "Dive into the flavours of Goa with batata toy. This recipe of potatoes promises to tantalize your taste buds with its unique flavour of coconut oil and some simple spices.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "05 Dec 2025",
+  "cuisine": "Goan",
+  "course": "Main course vegetarian",
+  "prep_time": "25-30 minutes",
+  "cook_time": "10-15 minutes",
+  "servings": "4",
+  "taste": "Spicy",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Potatoes",
+    "Green chillies",
+    "Fresh coriander leaves",
+    "Scraped fresh coconut",
+    "Coconut oil",
+    "Mustard seeds",
+    "Asafoetida",
+    "Curry leaves",
+    "Dried red chillies"
+  ],
+  "ingredients": [
+    {
+      "raw": "4 medium potatoes, boiled, peeled and mashed",
+      "quantity": "4",
+      "unit": "",
+      "name": "medium potatoes, boiled, peeled and mashed"
+    },
+    {
+      "raw": "2-3 green chillies, broken into pieces",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 green chillies, broken into pieces"
+    },
+    {
+      "raw": "2-3 tablespoons chopped fresh coriander leaves",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons chopped fresh coriander leaves"
+    },
+    {
+      "raw": "¼ cup scraped fresh coconut",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ cup scraped fresh coconut"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "Tempering",
+      "quantity": "",
+      "unit": "",
+      "name": "Tempering"
+    },
+    {
+      "raw": "3 tablespoons coconut oil",
+      "quantity": "3",
+      "unit": "tablespoons",
+      "name": "coconut oil"
+    },
+    {
+      "raw": "¾ teaspoon mustard seeds",
+      "quantity": "",
+      "unit": "",
+      "name": "¾ teaspoon mustard seeds"
+    },
+    {
+      "raw": "¼ teaspoon asafoetida (hing)",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon asafoetida"
+    },
+    {
+      "raw": "10-15 curry leaves",
+      "quantity": "10",
+      "unit": "",
+      "name": "-15 curry leaves"
+    },
+    {
+      "raw": "3-4 dried red chillies, broken",
+      "quantity": "3",
+      "unit": "",
+      "name": "-4 dried red chillies, broken"
+    }
+  ],
+  "steps": [
+    "Heat a non-stick pan, add potatoes, 3 cups water, green chillies, coriander leaves and coconut, mix well and cook for 4-5 minutes.",
+    "Heat coconut oil in a small non-stick pan, add mustard seeds and once they start to splutter, add asafoetida, curry leaves and dried red chillies and mix well.",
+    "Add this tempering to potato mixture and mix well. Add salt and mix well and cook for 1-2 minutes.",
+    "Transfer into a serving bowl and serve hot."
+  ],
+  "tags": [
+    "Asafoetida",
+    "Coconut oil",
+    "Curry leaves",
+    "Dried red chillies",
+    "Fresh coriander leaves",
+    "Green chillies",
+    "Mustard seeds",
+    "Potatoes",
+    "Scraped fresh coconut"
+  ],
+  "scraped_at": "2026-04-22T20:12:25.1669636+05:30"
+}

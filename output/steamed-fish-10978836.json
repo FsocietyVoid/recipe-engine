@@ -1,0 +1,108 @@
+{
+  "id": "steamed-fish-10978836",
+  "title": "Steamed Fish",
+  "url": "https://www.sanjeevkapoor.com/Recipe/steamed-fish-10978836",
+  "description": "Fresh fish darnes are covered with a flavourful masala, wrapped in banana leaves and steamed gently to lock in all the natural juices, while local spices add the perfect touch of aroma and taste.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "18 Jan 2026",
+  "cuisine": "Arunachal Pradesh",
+  "course": "Main course seafood",
+  "prep_time": "10-15 minutes",
+  "cook_time": "15-20 minutes",
+  "servings": "4",
+  "taste": "Spicy",
+  "cooking_level": "Easy",
+  "diet_type": "Non vegetarian",
+  "main_ingredients": [
+    "Rohu fish",
+    "Garlic",
+    "Ginger",
+    "Green chillies",
+    "Fresh lemon pepper",
+    "Dried bamboo shoots",
+    "Bankoban leaves",
+    "Mustard oil",
+    "Banana leaves"
+  ],
+  "ingredients": [
+    {
+      "raw": "4-5 rohu fishdarnes",
+      "quantity": "4",
+      "unit": "",
+      "name": "-5 rohu fishdarnes"
+    },
+    {
+      "raw": "7-8 garlic cloves",
+      "quantity": "7",
+      "unit": "",
+      "name": "-8 garlic cloves"
+    },
+    {
+      "raw": "1 inch ginger, roughly chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "inch ginger, roughly chopped"
+    },
+    {
+      "raw": "4-5 green chillies",
+      "quantity": "4",
+      "unit": "",
+      "name": "-5 green chillies"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "10-12 fresh lemon pepper pieces",
+      "quantity": "10",
+      "unit": "",
+      "name": "-12 fresh lemon pepper pieces"
+    },
+    {
+      "raw": "20 grams dried bamboo shoots",
+      "quantity": "20",
+      "unit": "grams",
+      "name": "dried bamboo shoots"
+    },
+    {
+      "raw": "10-15 bankoban leaves",
+      "quantity": "10",
+      "unit": "",
+      "name": "-15 bankoban leaves"
+    },
+    {
+      "raw": "2 tablespoons mustard oil",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "mustard oil"
+    },
+    {
+      "raw": "Banana leaf pieces as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Banana leaf pieces as required"
+    }
+  ],
+  "steps": [
+    "Put garlic, ginger, green chillies, salt and lemon pepper pieces in a mortar and crush coarsely with a pestle.",
+    "Add dried bamboo shoots and bankoban leaves and continue to crush.",
+    "Take fish darnes in a plate and sprinkle salt over them. Drizzle mustard oil and mix well. Apply the crushed mixture on both the sides of the fish darnes.",
+    "Heat sufficient water in a steamer.",
+    "Wrap each fish piece in a piece of banana leaf and make a parcel. Arrange these parcels in the steamer basket and steam for 10-15 minutes.",
+    "Place them on a serving plate and serve hot."
+  ],
+  "tags": [
+    "Bamboo shoots",
+    "Banana leaves",
+    "Garlic",
+    "Ginger",
+    "Green chillies",
+    "Mustard oil",
+    "Rohu fish"
+  ],
+  "scraped_at": "2026-04-22T20:08:27.5566757+05:30"
+}

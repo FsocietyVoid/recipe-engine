@@ -1,0 +1,80 @@
+{
+  "id": "crispy-roasted-chana-11100537",
+  "title": "Crispy Roasted Chana",
+  "url": "https://www.sanjeevkapoor.com/Recipe/crispy-roasted-chana-11100537",
+  "description": "Using just a few ingredients and simple steps, learn how to roast chana to perfection, giving you a snack that everyone will love. Whether it’s for your mid-day cravings or a party snack, this recipe is easy, wholesome and totally addictive.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "16 Feb 2026",
+  "cuisine": "Indian",
+  "course": "Snacks and starters",
+  "prep_time": "8-10 hours",
+  "cook_time": "20-25 minutes",
+  "servings": "",
+  "taste": "Tangy",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Chickpeas (chana)",
+    "Oil",
+    "Salt",
+    "Red chilli powder",
+    "Chaat masala",
+    "Black salt"
+  ],
+  "ingredients": [
+    {
+      "raw": "½ cup chickpeas (chana), soaked overnight and boiled till soft",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup chickpeas , soaked overnight and boiled till soft"
+    },
+    {
+      "raw": "Oil for spraying",
+      "quantity": "",
+      "unit": "",
+      "name": "Oil for spraying"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "½ teaspoon red chilli powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon red chilli powder"
+    },
+    {
+      "raw": "1 teaspoon chaat masala",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "chaat masala"
+    },
+    {
+      "raw": "¼ teaspoon black salt",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon black salt"
+    }
+  ],
+  "steps": [
+    "Preheat air fryer to 180° C for 2-3 minutes.",
+    "Take chickpeas in a bowl, spray some oil and salt and mix well.",
+    "Spread the chickpeas in the air fryer basket in a single layer, fit it into the fryer and air fry for 15 minutes.",
+    "Bring the basket out, sprinkle red chilli powder, chaat masala and black salt over them. Spray some oil and mix well.",
+    "Put the basket back in air fryer and air fry for 5 minutes.",
+    "Bring the basket out and allow to cool. Transfer into a serving bowl and serve."
+  ],
+  "tags": [
+    "Black salt (kala namak)",
+    "Chaat masala",
+    "Chickpeas (kabuli chana)",
+    "Oil",
+    "Red chilli powder",
+    "Salt"
+  ],
+  "scraped_at": "2026-04-22T20:14:22.5438484+05:30"
+}

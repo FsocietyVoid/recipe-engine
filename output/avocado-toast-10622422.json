@@ -1,0 +1,124 @@
+{
+  "id": "avocado-toast-10622422",
+  "title": "Avocado Toast",
+  "url": "https://www.sanjeevkapoor.com/Recipe/avocado-toast-10622422",
+  "description": "Get ready to elevate your breakfast game with a dish that takes less than 10 minutes to spread the creamy goodness of avocado like never before! So, let's raise a toast to deliciousness and avo-mazing adventure!",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "24 Dec 2025",
+  "cuisine": "Fusion",
+  "course": "Snack",
+  "prep_time": "5-10 minutes",
+  "cook_time": "15-20 minutes",
+  "servings": "4",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Non vegetarian",
+  "main_ingredients": [
+    "Avocados",
+    "Eggs",
+    "Sourdough bread slices",
+    "Olive oil",
+    "Onions",
+    "Green chillies",
+    "Fresh coriander sprigs",
+    "Tomatoes",
+    "Lemons",
+    "Crushed black peppercorns",
+    "Pro V Fusion Berries and Nut Mix"
+  ],
+  "ingredients": [
+    {
+      "raw": "2 avocados",
+      "quantity": "2",
+      "unit": "",
+      "name": "avocados"
+    },
+    {
+      "raw": "4 eggs",
+      "quantity": "4",
+      "unit": "",
+      "name": "eggs"
+    },
+    {
+      "raw": "4 sourdough bread slices",
+      "quantity": "4",
+      "unit": "",
+      "name": "sourdough bread slices"
+    },
+    {
+      "raw": "8 teaspoons olive oil",
+      "quantity": "8",
+      "unit": "teaspoons",
+      "name": "olive oil"
+    },
+    {
+      "raw": "2 medium onions",
+      "quantity": "2",
+      "unit": "",
+      "name": "medium onions"
+    },
+    {
+      "raw": "2 green chillies, broken",
+      "quantity": "2",
+      "unit": "",
+      "name": "green chillies, broken"
+    },
+    {
+      "raw": "8-10 fresh coriander sprigs",
+      "quantity": "8",
+      "unit": "",
+      "name": "-10 fresh coriander sprigs"
+    },
+    {
+      "raw": "2 medium tomatoes",
+      "quantity": "2",
+      "unit": "",
+      "name": "medium tomatoes"
+    },
+    {
+      "raw": "2 lemons, halved",
+      "quantity": "2",
+      "unit": "",
+      "name": "lemons, halved"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "Crushed black peppercorns to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Crushed black peppercorns to taste"
+    },
+    {
+      "raw": "Pro V Fusion Berries and Nut Mix",
+      "quantity": "",
+      "unit": "",
+      "name": "Pro V Fusion Berries and Nut Mix"
+    }
+  ],
+  "steps": [
+    "Put the sourdough bread slices in a toaster and toast them till crisp. Keep them on a plate.",
+    "To cook each egg heat 2 teaspoons olive oil in a shallow non-stick pan. Break an egg into it and cook. Transfer them on individual plates.",
+    "Halve the avocados. For each portion scoop out the pulp of one half into a bowl and mash.",
+    "Transfer half onion into a chopper, add 1 green chilli, 2-3 coriander sprigs and ½ tomato and chop coarsely. Add this to avocados. Squeeze the juice of ½ lemon and mix well. Add salt and crushed black peppercorns and mix well.",
+    "In each portion serve 2 toasted bread slices with, avocado mixture, 1 fried egg and Pro V Fusion Berries and Nut Mix."
+  ],
+  "tags": [
+    "Avocados",
+    "Bread slices",
+    "Eggs",
+    "Fresh coriander sprigs",
+    "Green chillies",
+    "Lemons",
+    "Olive oil",
+    "Onions",
+    "Tomatoes",
+    "Crushed black pepercorns"
+  ],
+  "scraped_at": "2026-04-22T20:13:28.1881407+05:30"
+}

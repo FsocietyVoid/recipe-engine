@@ -1,0 +1,78 @@
+{
+  "id": "cherry-brie-puffs-11072575",
+  "title": "Cherry Brie Puffs",
+  "url": "https://www.sanjeevkapoor.com/Recipe/cherry-brie-puffs-11072575",
+  "description": "This recipe is one you’ll truly cherry-ish. These are delicious 'Cherry Brie Puffs', where every bite tastes like it came straight out of a fancy café.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "04 Feb 2026",
+  "cuisine": "Fusion",
+  "course": "Dessert / Snack",
+  "prep_time": "15-20 minutes",
+  "cook_time": "10-15 minutes",
+  "servings": "4",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Cherry compote",
+    "Brie cheese",
+    "Puff pastry sheets",
+    "Walnuts",
+    "Fresh thyme leaves",
+    "Honey"
+  ],
+  "ingredients": [
+    {
+      "raw": "Cherry compote as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Cherry compote as required"
+    },
+    {
+      "raw": "150 grams brie cheese, thinly sliced",
+      "quantity": "150",
+      "unit": "grams",
+      "name": "brie cheese, thinly sliced"
+    },
+    {
+      "raw": "3 puff pastry sheets",
+      "quantity": "3",
+      "unit": "",
+      "name": "puff pastry sheets"
+    },
+    {
+      "raw": "Chopped walnuts to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Chopped walnuts to sprinkle"
+    },
+    {
+      "raw": "Fresh thyme leaves to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Fresh thyme leaves to sprinkle"
+    },
+    {
+      "raw": "Honey to drizzle",
+      "quantity": "",
+      "unit": "",
+      "name": "Honey to drizzle"
+    }
+  ],
+  "steps": [
+    "Preheat oven to 180° C.",
+    "Cut each puff pastry sheet into 4 equal pieces and arrange them in the dents of a small cupcake mould.",
+    "Place brie cheese in each dent and drop a dollop of cherry compote on top.",
+    "Sprinkle walnuts and thyme leaves on top, place the mould in the preheated oven and bake for 10-12 minutes.",
+    "Bring the mould out of the oven, drizzle honey over each puff, sprinkle thyme leaves on top and arrange them on a serving plate. Serve."
+  ],
+  "tags": [
+    "Cherry jam",
+    "Fresh thyme",
+    "Honey",
+    "Walnuts",
+    "Puff pastry squares"
+  ],
+  "scraped_at": "2026-04-22T20:13:13.0809524+05:30"
+}

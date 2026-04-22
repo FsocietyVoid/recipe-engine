@@ -1,0 +1,93 @@
+{
+  "id": "korean-noodles-10625598",
+  "title": "Korean Noodles",
+  "url": "https://www.sanjeevkapoor.com/Recipe/korean-noodles-10625598",
+  "description": "Dive into a flavour-packed adventure with K-pop lovers' latest obsession - the deliciously slurpy 'Korean Noodles'! It has a medley of colourful veggies and chicken too.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "20 Nov 2025",
+  "cuisine": "Korean",
+  "course": "Noodles and pastas",
+  "prep_time": "15-20 minutes",
+  "cook_time": "10-15 minutes",
+  "servings": "4",
+  "taste": "Spicy",
+  "cooking_level": "Easy",
+  "diet_type": "Non vegetarian",
+  "main_ingredients": [
+    "Korean instant noodles",
+    "Carrots",
+    "Button mushrooms",
+    "Pak choy",
+    "Sporing onions greens",
+    "Boiled and shredded chicken",
+    "Bean sprouts",
+    "Boiled eggs"
+  ],
+  "ingredients": [
+    {
+      "raw": "4 packets of Instant Korean noodles with dehydrated vegetables and taste maker",
+      "quantity": "4",
+      "unit": "",
+      "name": "packets of Instant Korean noodles with dehydrated vegetables and taste maker"
+    },
+    {
+      "raw": "2 medium carrots, peeled and sliced",
+      "quantity": "2",
+      "unit": "",
+      "name": "medium carrots, peeled and sliced"
+    },
+    {
+      "raw": "8-12 button mushrooms, quartered",
+      "quantity": "8",
+      "unit": "",
+      "name": "-12 button mushrooms, quartered"
+    },
+    {
+      "raw": "8 pak choy, sliced",
+      "quantity": "8",
+      "unit": "",
+      "name": "pak choy, sliced"
+    },
+    {
+      "raw": "1 cup diagonally sliced spring onion greens",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "diagonally sliced spring onion greens"
+    },
+    {
+      "raw": "1 cup boiled and shredded chicken",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "boiled and shredded chicken"
+    },
+    {
+      "raw": "8-12 tablespoons bean sprouts",
+      "quantity": "8",
+      "unit": "",
+      "name": "-12 tablespoons bean sprouts"
+    },
+    {
+      "raw": "4 boiled eggs, peeled and halved",
+      "quantity": "4",
+      "unit": "",
+      "name": "boiled eggs, peeled and halved"
+    }
+  ],
+  "steps": [
+    "Boil 1½ cups water in a non-stick pan, add dehydrated vegetables and tastemaker and mix well.",
+    "Add carrots and mushrooms and mix. Once the mixture comes to a boil, add instant Korean noodles and mix well. Add pak choy and spring onion greens, mix well and cook for 5-6 minutes.",
+    "Transfer equally into 4 serving bowls. Top up each bowl with shredded chicken, bean sprouts and boiled egg halves and serve hot."
+  ],
+  "tags": [
+    "Bean sprouts",
+    "Button mushrooms",
+    "Carrots",
+    "Hard boiled eggs",
+    "Instant Noodles",
+    "Pak choy",
+    "Spring onion greens",
+    "Boiled and shredded chicken"
+  ],
+  "scraped_at": "2026-04-22T20:14:36.6030513+05:30"
+}

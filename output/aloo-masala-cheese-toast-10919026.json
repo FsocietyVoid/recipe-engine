@@ -1,0 +1,87 @@
+{
+  "id": "aloo-masala-cheese-toast-10919026",
+  "title": "Aloo Masala Cheese Toast",
+  "url": "https://www.sanjeevkapoor.com/Recipe/aloo-masala-cheese-toast-10919026",
+  "description": "We have given a delicious makeover to leftover aloo sabzi with 'Aloo Masala Cheese Toast.' So, follow our step-by-step guide to easily recreate it and enjoy a delightful toast at home!",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "22 Dec 2025",
+  "cuisine": "Fusion",
+  "course": "Snack",
+  "prep_time": "10-15 minutes",
+  "cook_time": "5-10 minutes",
+  "servings": "4",
+  "taste": "Mild",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Potatoes",
+    "Mixed cheese",
+    "White bread slices",
+    "Mayonnaise",
+    "Tomato ketchup",
+    "Fresh parsley leaves",
+    "Black sesame seeds"
+  ],
+  "ingredients": [
+    {
+      "raw": "1½ cups leftover aloo sabzi",
+      "quantity": "1½",
+      "unit": "cups",
+      "name": "leftover aloo sabzi"
+    },
+    {
+      "raw": "Grated mixed cheese to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Grated mixed cheese to sprinkle"
+    },
+    {
+      "raw": "4 white bread slices",
+      "quantity": "4",
+      "unit": "",
+      "name": "white bread slices"
+    },
+    {
+      "raw": "2 tablespoons mayonnaise",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "mayonnaise"
+    },
+    {
+      "raw": "1½ tablespoons tomato ketchup + to serve",
+      "quantity": "1½",
+      "unit": "tablespoons",
+      "name": "tomato ketchup + to serve"
+    },
+    {
+      "raw": "2 teaspoons chopped fresh parsley + to sprinkle",
+      "quantity": "2",
+      "unit": "teaspoons",
+      "name": "chopped fresh parsley + to sprinkle"
+    },
+    {
+      "raw": "Black sesame seeds to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Black sesame seeds to sprinkle"
+    }
+  ],
+  "steps": [
+    "Preheat oven to 180° C.",
+    "Take leftover aloo sabzi in a bowl, add mayonnaise, tomato ketchup and parsley and mix well.",
+    "Arrange the bread slices on baking tray and spread the potato mixture generously and evenly on all of them.",
+    "Sprinkle mixed cheese over the potato mixture. Keep the tray in the preheated oven and bake for 6-8 minutes.",
+    "Bring the tray out of the oven, sprinkle black sesame seeds and parsley. Halve the toasts.",
+    "Transfer the toasts on a serving platter and serve with tomato ketchup."
+  ],
+  "tags": [
+    "Cheese",
+    "Fresh parsley",
+    "Mayonnaise",
+    "Tomato ketchup",
+    "White bread slices",
+    "Black sesame seeds"
+  ],
+  "scraped_at": "2026-04-22T20:12:31.4095868+05:30"
+}

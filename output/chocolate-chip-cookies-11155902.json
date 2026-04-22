@@ -1,0 +1,97 @@
+{
+  "id": "chocolate-chip-cookies-11155902",
+  "title": "Chocolate Chip Cookies",
+  "url": "https://www.sanjeevkapoor.com/Recipe/chocolate-chip-cookies-11155902",
+  "description": "This quick and easy recipe is perfect for moments when sweet cravings strike and you are short on time. Each cookie is loaded with chocolate, lightly crisp on the outside and wonderfully soft on the inside.  The kids will simply love them.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "03 Mar 2026",
+  "cuisine": "Fusion",
+  "course": "Snack",
+  "prep_time": "20-25 minutes",
+  "cook_time": "20-25 minutes",
+  "servings": "",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Chocolate chips",
+    "Butter",
+    "Icing sugar",
+    "Brown sugar",
+    "Vanilla essence",
+    "Refined flour",
+    "Cocoa powder",
+    "Baking powder"
+  ],
+  "ingredients": [
+    {
+      "raw": "½ cup chocolate chips",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup chocolate chips"
+    },
+    {
+      "raw": "227 grams butter",
+      "quantity": "227",
+      "unit": "grams",
+      "name": "butter"
+    },
+    {
+      "raw": "80 grams icing sugar",
+      "quantity": "80",
+      "unit": "grams",
+      "name": "icing sugar"
+    },
+    {
+      "raw": "100 grams brown sugar",
+      "quantity": "100",
+      "unit": "grams",
+      "name": "brown sugar"
+    },
+    {
+      "raw": "1 teaspoon vanilla essence",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "vanilla essence"
+    },
+    {
+      "raw": "270 grams refined flour (maida)",
+      "quantity": "270",
+      "unit": "grams",
+      "name": "refined flour"
+    },
+    {
+      "raw": "2 tablespoons cocoa powder",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "cocoa powder"
+    },
+    {
+      "raw": "1 teaspoon baking soda",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "baking soda"
+    }
+  ],
+  "steps": [
+    "Take butter in a bowl, add icing sugar and brown sugar and beat with an electric beater till light and fluffy.",
+    "Add vanilla essence and mix well.",
+    "Sift refined flour, cocoa powder and baking soda directly in the bowl, add chocolate chips and mix with light hands. Divide the mixture into equal portions and roll into balls. Flatten slightly, arrange in a tray and refrigerate for 10-15 minutes.",
+    "Preheat the air fryer to 175° C for 2-3 minutes.",
+    "Line air fryer basket with parchment paper. Arrange the cookies over the paper. Fit the basket into the air fryer and air fry for 10-12 minutes.",
+    "Bring the basket out and allow the cookies to cool. Make more cookies with the remaining mixture.",
+    "Transfer into a serving plate and serve with cups of hot coffee."
+  ],
+  "tags": [
+    "Baking soda",
+    "Butter",
+    "Chocolate chips",
+    "Cocoa powder",
+    "Icing sugar",
+    "Vanilla essence",
+    "Brown sugar",
+    "Refined flour"
+  ],
+  "scraped_at": "2026-04-22T20:10:13.8740249+05:30"
+}

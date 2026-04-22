@@ -1,0 +1,122 @@
+{
+  "id": "long-island-iced-tea-9672773",
+  "title": "Long Island Iced Tea",
+  "url": "https://www.sanjeevkapoor.com/Recipe/long-island-iced-tea-9672773",
+  "description": "Don’t be tricked into thinking that its tea. This cocktail has top-of-the-line spirits and then cola that gives it a lovely golden honey colour which is perhaps why it got its name as Long Island Iced Tea. It’s heavy on alcohol content though.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "26 Dec 2025",
+  "cuisine": "Fusion",
+  "course": "Beverage",
+  "prep_time": "0-5 minutes",
+  "cook_time": "0 minute",
+  "servings": "1",
+  "taste": "Piquant",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "White rum",
+    "Orange Liqueur",
+    "Vodka",
+    "Gin",
+    "Tequila",
+    "Orange juice",
+    "Lemon juice",
+    "Sugar syrup",
+    "Ice cubes",
+    "Cola",
+    "Lemon",
+    "Fresh mint sprigs"
+  ],
+  "ingredients": [
+    {
+      "raw": "30 millilitre white rum",
+      "quantity": "30",
+      "unit": "millilitre",
+      "name": "white rum"
+    },
+    {
+      "raw": "30 millilitre orange liqueur",
+      "quantity": "30",
+      "unit": "millilitre",
+      "name": "orange liqueur"
+    },
+    {
+      "raw": "30 millilitre vodka",
+      "quantity": "30",
+      "unit": "millilitre",
+      "name": "vodka"
+    },
+    {
+      "raw": "30 millilitre gin",
+      "quantity": "30",
+      "unit": "millilitre",
+      "name": "gin"
+    },
+    {
+      "raw": "30 millilitre tequila",
+      "quantity": "30",
+      "unit": "millilitre",
+      "name": "tequila"
+    },
+    {
+      "raw": "30 millilitre orange juice (optional)",
+      "quantity": "30",
+      "unit": "millilitre",
+      "name": "orange juice"
+    },
+    {
+      "raw": "45 millilitre lemon juice",
+      "quantity": "45",
+      "unit": "millilitre",
+      "name": "lemon juice"
+    },
+    {
+      "raw": "15 millilitre sugar syrup",
+      "quantity": "15",
+      "unit": "millilitre",
+      "name": "sugar syrup"
+    },
+    {
+      "raw": "Ice cubes as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Ice cubes as required"
+    },
+    {
+      "raw": "Cola for topping",
+      "quantity": "",
+      "unit": "",
+      "name": "Cola for topping"
+    },
+    {
+      "raw": "Lemon slice for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Lemon slice for garnish"
+    },
+    {
+      "raw": "Fresh mint sprigs for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Fresh mint sprigs for garnish"
+    }
+  ],
+  "steps": [
+    "Fill a tall serving glass with ice cubes. Add white rum, orange liquor, vodka, gin, tequila, orange juice, lemon juice and sugar syrup and stir well.",
+    "Top it up with cola and garnish with lemon slices and mint sprigs. Serve immediately."
+  ],
+  "tags": [
+    "Cola",
+    "Fresh mint sprigs",
+    "Ice cubes",
+    "Lemon",
+    "Lemon juice",
+    "Orange juice",
+    "Orange liqueur",
+    "Rum",
+    "Sugar syrup",
+    "Vodka"
+  ],
+  "scraped_at": "2026-04-22T20:09:47.7161288+05:30"
+}

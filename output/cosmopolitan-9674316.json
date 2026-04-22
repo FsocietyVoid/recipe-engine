@@ -1,0 +1,75 @@
+{
+  "id": "cosmopolitan-9674316",
+  "title": "Cosmopolitan",
+  "url": "https://www.sanjeevkapoor.com/Recipe/cosmopolitan-9674316",
+  "description": "This classic cocktail made with a few ingredients is a divine drink.  This vodka and liqueur-based cocktail should of course be served chilled. A famous ladies’ drink in the ‘90s, thanks to a popular American TV series.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "25 Dec 2025",
+  "cuisine": "American",
+  "course": "Beverages",
+  "prep_time": "0-5 minutes",
+  "cook_time": "0 minutes",
+  "servings": "1",
+  "taste": "Piquant",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Vodka",
+    "Lemon juice",
+    "Cranberry juice",
+    "Triple sec",
+    "Ice cubes",
+    "Orange"
+  ],
+  "ingredients": [
+    {
+      "raw": "45 millilitre vodka",
+      "quantity": "45",
+      "unit": "millilitre",
+      "name": "vodka"
+    },
+    {
+      "raw": "20 millilitre lemon juice",
+      "quantity": "20",
+      "unit": "millilitre",
+      "name": "lemon juice"
+    },
+    {
+      "raw": "30 millilitre cranberry juice",
+      "quantity": "30",
+      "unit": "millilitre",
+      "name": "cranberry juice"
+    },
+    {
+      "raw": "20 millilitre triple sec",
+      "quantity": "20",
+      "unit": "millilitre",
+      "name": "triple sec"
+    },
+    {
+      "raw": "2-3 ice cubes",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 ice cubes"
+    },
+    {
+      "raw": "Orange garnish as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Orange garnish as required"
+    }
+  ],
+  "steps": [
+    "Pour vodka into a shaker, add lemon juice, cranberry juice, triple sec and ice cubes and shake it well.",
+    "Strain the drink into a frosted martini glass. Garnish with orange garnish and serve immediately."
+  ],
+  "tags": [
+    "Cranberry juice",
+    "Ice cubes",
+    "Lemon juice",
+    "Orange",
+    "Vodka"
+  ],
+  "scraped_at": "2026-04-22T20:16:20.1555239+05:30"
+}

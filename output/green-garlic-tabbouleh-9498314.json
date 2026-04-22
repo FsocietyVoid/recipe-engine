@@ -1,0 +1,92 @@
+{
+  "id": "green-garlic-tabbouleh-9498314",
+  "title": "Green Garlic Tabbouleh",
+  "url": "https://www.sanjeevkapoor.com/Recipe/green-garlic-tabbouleh-9498314",
+  "description": "A quick, flavourful salad with lapsi and fresh green garlic stalks and bulbs. It is not only healthy but also wholesome and ideal for weight watchers.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "01 Dec 2025",
+  "cuisine": "Fusion",
+  "course": "Salad",
+  "prep_time": "2-2.5 hours",
+  "cook_time": "0 minute",
+  "servings": "4",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Broken wheat (lapsi)",
+    "Tomatoes",
+    "Spring onion bulbs",
+    "Green garlic stalks",
+    "Exgtra virgin olive oil",
+    "Lemon juice",
+    "Salt",
+    "White pepper powder"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 cup broken wheat (lapsi), soaked for 2 hours and drained",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "broken wheat , soaked for 2 hours and drained"
+    },
+    {
+      "raw": "2-3 tablespoons chopped tomatoes",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons chopped tomatoes"
+    },
+    {
+      "raw": "2-3 tablespoons chopped spring onion bulbs",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons chopped spring onion bulbs"
+    },
+    {
+      "raw": "1 cup chopped green garlic stalks",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "chopped green garlic stalks"
+    },
+    {
+      "raw": "2 tablespoons extra virgin olive oil",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "extra virgin olive oil"
+    },
+    {
+      "raw": "2 tablespoons lemon juice",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "lemon juice"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "White pepper powder to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "White pepper powder to taste"
+    }
+  ],
+  "steps": [
+    "Take broken wheat in a large bowl, add tomatoes, spring onion bulbs, green garlic stalks, extra virgin olive, lemon juice, salt and white pepper powder and mix till well combined.",
+    "Transfer into a serving bowl and serve."
+  ],
+  "tags": [
+    "Broken wheat (dalia/lapsi)",
+    "Extra virgin olive oil",
+    "Lemon juice",
+    "Salt",
+    "Spring onion bulbs",
+    "Tomatoes",
+    "White pepper powder",
+    "Green garlic bulbs with stalks"
+  ],
+  "scraped_at": "2026-04-22T20:11:52.6737825+05:30"
+}

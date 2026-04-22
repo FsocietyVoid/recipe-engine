@@ -1,0 +1,59 @@
+{
+  "id": "jackfruit-basundi-10902781",
+  "title": "Jackfruit Basundi",
+  "url": "https://www.sanjeevkapoor.com/Recipe/jackfruit-basundi-10902781",
+  "description": "Basundi is a traditional Indian sweet dish that is made by reducing full fat milk to half and then flavoured variously. \nThis is Sanjeev Kapoor exclusive recipe.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "18 Dec 2025",
+  "cuisine": "Indian",
+  "course": "Mithai",
+  "prep_time": "2-3 hours",
+  "cook_time": "10-15 minutes",
+  "servings": "4",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Ripe jackfruit",
+    "Low fat milk",
+    "Pistachios"
+  ],
+  "ingredients": [
+    {
+      "raw": "½ cup ripe jackfruit puree",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup ripe jackfruit puree"
+    },
+    {
+      "raw": "4 tablespoons chopped ripe jackfruit + for garnish",
+      "quantity": "4",
+      "unit": "tablespoons",
+      "name": "chopped ripe jackfruit + for garnish"
+    },
+    {
+      "raw": "3½ cups low fat milk",
+      "quantity": "3½",
+      "unit": "cups",
+      "name": "low fat milk"
+    },
+    {
+      "raw": "Blanched, peeled and slivered pistachios for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Blanched, peeled and slivered pistachios for garnish"
+    }
+  ],
+  "steps": [
+    "Cook milk in a non-stick pan till it reduces to half in volume. Add half the jackfruit puree and half the chopped jackfruit and mix well.",
+    "Transfer into a bowl and allow to cool completely. Add remaining jackfruit puree and remaining chopped jackfruit and mix well. Refrigerate for 1-2 hours.",
+    "Transfer into individual earthenware bowls, garnish with chopped jackfruit and pistachios and serve."
+  ],
+  "tags": [
+    "Low fat milk",
+    "Pistachios",
+    "Ripe Jackfruit"
+  ],
+  "scraped_at": "2026-04-22T20:15:25.5321207+05:30"
+}

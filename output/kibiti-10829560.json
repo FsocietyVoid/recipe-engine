@@ -1,0 +1,159 @@
+{
+  "id": "kibiti-10829560",
+  "title": "Kibiti",
+  "url": "https://www.sanjeevkapoor.com/Recipe/kibiti-10829560",
+  "description": "Kibiti, tender boneless chicken marinated in an aromatic mix of spices, slow cooked in ghee to perfection and dressed with almond slivers, makes for a delicious starter.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "06 Dec 2025",
+  "cuisine": "Punjabi",
+  "course": "Starter",
+  "prep_time": "30-35 minutes",
+  "cook_time": "20-25 minutes",
+  "servings": "4",
+  "taste": "Spicy",
+  "cooking_level": "Easy",
+  "diet_type": "Non vegetarian",
+  "main_ingredients": [
+    "Boneless chicken leg",
+    "Green cardamoms",
+    "Cloves",
+    "Black peppercorns",
+    "Mace",
+    "Hung yogurt",
+    "Ginger-garlic-green chilli paste",
+    "Ghee",
+    "Onions",
+    "Kashmiri red chilli powder",
+    "Coriander powder",
+    "Saffron",
+    "Almonds",
+    "Fresh mint leaves",
+    "Lemon wedges"
+  ],
+  "ingredients": [
+    {
+      "raw": "400 grams boneless chicken leg, cut into 2 inch pieces",
+      "quantity": "400",
+      "unit": "grams",
+      "name": "boneless chicken leg, cut into 2 inch pieces"
+    },
+    {
+      "raw": "10-12 green cardamoms",
+      "quantity": "10",
+      "unit": "",
+      "name": "-12 green cardamoms"
+    },
+    {
+      "raw": "6-8 cloves",
+      "quantity": "6",
+      "unit": "",
+      "name": "-8 cloves"
+    },
+    {
+      "raw": "10-12 black peppercorns",
+      "quantity": "10",
+      "unit": "",
+      "name": "-12 black peppercorns"
+    },
+    {
+      "raw": "½ blade of mace",
+      "quantity": "",
+      "unit": "",
+      "name": "½ blade of mace"
+    },
+    {
+      "raw": "⅓ cup hung yogurt",
+      "quantity": "",
+      "unit": "",
+      "name": "⅓ cup hung yogurt"
+    },
+    {
+      "raw": "1½ tablespoons ginger-garlic-green chilli paste",
+      "quantity": "1½",
+      "unit": "tablespoons",
+      "name": "ginger-garlic-green chilli paste"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "4-5 tablespoons ghee",
+      "quantity": "4",
+      "unit": "",
+      "name": "-5 tablespoons ghee"
+    },
+    {
+      "raw": "2 medium onions, sliced",
+      "quantity": "2",
+      "unit": "",
+      "name": "medium onions, sliced"
+    },
+    {
+      "raw": "1 teaspoon Kashmiri red chilli powder",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "Kashmiri red chilli powder"
+    },
+    {
+      "raw": "2 teaspoons coriander powder",
+      "quantity": "2",
+      "unit": "teaspoons",
+      "name": "coriander powder"
+    },
+    {
+      "raw": "8-10 saffron strands",
+      "quantity": "8",
+      "unit": "",
+      "name": "-10 saffron strands"
+    },
+    {
+      "raw": "2-3 tablespoons slivered almonds + to sprinkle",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons slivered almonds + to sprinkle"
+    },
+    {
+      "raw": "Fresh mint leaves for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Fresh mint leaves for garnish"
+    },
+    {
+      "raw": "Lemon wedges for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Lemon wedges for garnish"
+    }
+  ],
+  "steps": [
+    "Heat a shallow non-stick pan, add green cardamoms, cloves, black peppercorns and mace, mix and dry roast till fragrant.",
+    "Transfer into a grinder jar and grind to fine powder.",
+    "Take chicken in a bowl, add hung yogurt, ginger-garlic-green chilli paste, 2 teaspoons of ground powder and salt and mix well. Set aside to marinate for 15-20 minutes.",
+    "Heat ghee in a non-stick pan, add onions and sauté till golden brown.",
+    "Add marinated chicken, mix and cook for 6-8 minutes on medium heat.",
+    "Add leftover marinade, Kashmiri red chilli powder coriander powder, saffron and almond slivers, mix well and cook for 5-6 minutes more.",
+    "Transfer into a serving platter, sprinkle almond slivers, garnish with mint leaves and lemon wedges and serve hot."
+  ],
+  "tags": [
+    "Almonds",
+    "Black peppercorns",
+    "Cloves",
+    "Coriander powder",
+    "Fresh mint leaves",
+    "Ghee",
+    "Ginger-garlic-green chilli paste",
+    "Green cardamoms",
+    "Hung yogurt",
+    "Kashmiri red chilli powder",
+    "Lemon wedges",
+    "Mace",
+    "Onions",
+    "Boneless chicken leg",
+    "Saffron"
+  ],
+  "scraped_at": "2026-04-22T20:13:27.7028813+05:30"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "cherry-compote-11004451",
+  "title": "Cherry Compote",
+  "url": "https://www.sanjeevkapoor.com/Recipe/cherry-compote-11004451",
+  "description": "Cherry season lasts only for a little while. So capture the sweet, juicy goodness of this fruit  and turn it into a delicious homemade 'Cherry Compote'.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "02 Feb 2026",
+  "cuisine": "Fusion",
+  "course": "Jam",
+  "prep_time": "35-40 minutes",
+  "cook_time": "15-20 minutes",
+  "servings": "",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Fresh cherries",
+    "Castor sugar",
+    "Salt",
+    "Lemon"
+  ],
+  "ingredients": [
+    {
+      "raw": "250 grams fresh cherries",
+      "quantity": "250",
+      "unit": "grams",
+      "name": "fresh cherries"
+    },
+    {
+      "raw": "¼ cup castor sugar",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ cup castor sugar"
+    },
+    {
+      "raw": "A pinch of salt",
+      "quantity": "",
+      "unit": "",
+      "name": "A pinch of salt"
+    },
+    {
+      "raw": "½ lemon",
+      "quantity": "",
+      "unit": "",
+      "name": "½ lemon"
+    },
+    {
+      "raw": "Sourdough cream cheese toast to serve",
+      "quantity": "",
+      "unit": "",
+      "name": "Sourdough cream cheese toast to serve"
+    }
+  ],
+  "steps": [
+    "Deseed and chop the cherries roughly.",
+    "Heat a pan, add cherries, castor sugar and salt, mix and cook on medium heat for 10-15 minutes or till cherries soften.",
+    "Squeeze the juice of lemon into the pan and mix well.",
+    "Take the pan off the heat and allow the mixture to cool completely.",
+    "Store in airtight container or apply on cream cheese toast and serve."
+  ],
+  "tags": [
+    "Fresh cherries",
+    "Lemon",
+    "Salt",
+    "Castor sugar"
+  ],
+  "scraped_at": "2026-04-22T20:09:05.5523743+05:30"
+}

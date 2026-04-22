@@ -1,0 +1,86 @@
+{
+  "id": "whisky-sour-9673307",
+  "title": "Whisky Sour",
+  "url": "https://www.sanjeevkapoor.com/Recipe/whisky-sour-9673307",
+  "description": "All whiskey lovers here’s something smooth, something sweet, something sour, and all of it in one glass! Treat yourself with this fabulous drink.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "26 Dec 2025",
+  "cuisine": "American",
+  "course": "Beverages",
+  "prep_time": "10-15 minutes",
+  "cook_time": "0 minute",
+  "servings": "1",
+  "taste": "Sweet and sour",
+  "cooking_level": "Easy",
+  "diet_type": "Non vegetarian",
+  "main_ingredients": [
+    "Whiskey",
+    "Ice block",
+    "Sugar syrup",
+    "Lemon juice",
+    "Egg",
+    "Ice cubes",
+    "Malta orange"
+  ],
+  "ingredients": [
+    {
+      "raw": "60 millilitre whisky",
+      "quantity": "60",
+      "unit": "millilitre",
+      "name": "whisky"
+    },
+    {
+      "raw": "1 ice block",
+      "quantity": "1",
+      "unit": "",
+      "name": "ice block"
+    },
+    {
+      "raw": "15 millilitre sugar syrup",
+      "quantity": "15",
+      "unit": "millilitre",
+      "name": "sugar syrup"
+    },
+    {
+      "raw": "20 millilitre lemon juice",
+      "quantity": "20",
+      "unit": "millilitre",
+      "name": "lemon juice"
+    },
+    {
+      "raw": "1 egg",
+      "quantity": "1",
+      "unit": "",
+      "name": "egg"
+    },
+    {
+      "raw": "Ice cubes as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Ice cubes as required"
+    },
+    {
+      "raw": "Malta orange slice for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Malta orange slice for garnish"
+    }
+  ],
+  "steps": [
+    "Carefully carve and cut the ice block into a cube that can be placed into the serving glass. Place the cube into the glass.",
+    "Pour whisky in a cocktail shaker, add sugar syrup and lemon juice.",
+    "Break the egg, separate egg white from the yolk and put into a small bowl. Put the yolk in another bowl to use in some other recipes. Add 15 millilitre of the egg whites to the shaker and shake it for a few seconds till the egg white begins to foam. Add some ice cubes and shake again.",
+    "Pour the mixture into the prepared glass. Pass a toothpick through the orange slice and place it over the glass. Serve immediately.",
+    "Note – To make simple syrup, dissolve 1 part of grain sugar or castor sugar in 1 part of water."
+  ],
+  "tags": [
+    "Egg",
+    "Ice cubes",
+    "Lemon juice",
+    "Sugar syrup",
+    "Whisky",
+    "Malta orange"
+  ],
+  "scraped_at": "2026-04-22T20:07:54.3586161+05:30"
+}

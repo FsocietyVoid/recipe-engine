@@ -1,0 +1,70 @@
+{
+  "id": "anjeer-aur-khajur-milkshake-10797376",
+  "title": "Anjeer Aur Khajur Milkshake",
+  "url": "https://www.sanjeevkapoor.com/Recipe/anjeer-aur-khajur-milkshake-10797376",
+  "description": "Healthy and delicious milkshake made with figs and dates is so very easy to make. A glass full of this milkshake gives an instant boost of energy especially during hot summer.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "25 Nov 2025",
+  "cuisine": "Fusion",
+  "course": "Beverages",
+  "prep_time": "6-8 hours",
+  "cook_time": "0 minute",
+  "servings": "4",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Pro V Select Figs (anjeer)",
+    "Pro V Zahidi Whole Natural Dates (khajur)",
+    "Milk",
+    "Honey",
+    "Pro V Fusion Omega Boost Trail Mix"
+  ],
+  "ingredients": [
+    {
+      "raw": "20-30 Pro V Select Figs (anjeer)",
+      "quantity": "20",
+      "unit": "",
+      "name": "-30 Pro V Select Figs"
+    },
+    {
+      "raw": "20-30 Pro V Zahidi Whole Natural Dates (khajur)",
+      "quantity": "20",
+      "unit": "",
+      "name": "-30 Pro V Zahidi Whole Natural Dates"
+    },
+    {
+      "raw": "4 cups milk",
+      "quantity": "4",
+      "unit": "cups",
+      "name": "milk"
+    },
+    {
+      "raw": "4-5 tablespoons honey",
+      "quantity": "4",
+      "unit": "",
+      "name": "-5 tablespoons honey"
+    },
+    {
+      "raw": "Pro V Fusion Omega Boost Trail Mix to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Pro V Fusion Omega Boost Trail Mix to sprinkle"
+    }
+  ],
+  "steps": [
+    "Take Pro V Zahidi Whole Natural Dates in a bowl and remove their seeds. Add sufficient water and soak for 6-8 hours.",
+    "Take Pro V Select Figs in another bowl, add sufficient water and soak for 6-8 hours.",
+    "Drain the water from dates and figs and transfer into a blender jar.",
+    "Add milk and honey and blend to fine mixture.",
+    "Transfer into 4 individual glasses and sprinkle Pro V Fusion Omega Boost Trail Mix on top. Serve."
+  ],
+  "tags": [
+    "Dates",
+    "Figs",
+    "Honey",
+    "Milk"
+  ],
+  "scraped_at": "2026-04-22T20:10:50.2667753+05:30"
+}

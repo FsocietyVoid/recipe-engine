@@ -1,0 +1,80 @@
+{
+  "id": "imli-chuski-10918477",
+  "title": "Imli Chuski",
+  "url": "https://www.sanjeevkapoor.com/Recipe/imli-chuski-10918477",
+  "description": "A tangy-sweet imli syrup spiced with roasted cumin and chilli, poured over crushed ice cones for a refreshing desi treat. This is Sanjeev Kapoor exclusive recipe.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "19 Jan 2026",
+  "cuisine": "Indian",
+  "course": "Dessert",
+  "prep_time": "1-1.5 hours",
+  "cook_time": "10-15 minutes",
+  "servings": "",
+  "taste": "Tangy",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Tamarind",
+    "Ice",
+    "Cumin seeds",
+    "Jaggery",
+    "Red chilli powder",
+    "Black salt"
+  ],
+  "ingredients": [
+    {
+      "raw": "100 grams tamarind (imli)",
+      "quantity": "100",
+      "unit": "grams",
+      "name": "tamarind"
+    },
+    {
+      "raw": "Ice as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Ice as required"
+    },
+    {
+      "raw": "2 tablespoons cumin seeds",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "cumin seeds"
+    },
+    {
+      "raw": "200 grams jaggery",
+      "quantity": "200",
+      "unit": "grams",
+      "name": "jaggery"
+    },
+    {
+      "raw": "1 teaspoon red chilli powder",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "red chilli powder"
+    },
+    {
+      "raw": "Black salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Black salt to taste"
+    }
+  ],
+  "steps": [
+    "Dry roast cumin seeds in a small non-stick pan till brown. Transfer into a mortar and crush coarsely with a pestle.",
+    "Chop jaggery. Soak tamarind in sufficient water in a bowl for 35-40 minutes and extract the pulp into another bowl.",
+    "Heat a non-stick pan, add tamarind pulp, ½ cup water, chopped jaggery, red chilli powder, 2 teaspoons crushed cumin seeds and black salt, mix well and cook till thick.",
+    "Strain through a fine sieve into a bowl and allow to cool.",
+    "Meanwhile crush ice through ice crushing machine. Transfer into conical moulds, insert a wooden stick and press well. Demould.",
+    "Drizzle the prepared syrup over these ice cones and serve chilled."
+  ],
+  "tags": [
+    "Crushed ice",
+    "Cumin seeds",
+    "Red chilli powder",
+    "Tamarind",
+    "Jaggery",
+    "Black salt"
+  ],
+  "scraped_at": "2026-04-22T20:07:35.2860606+05:30"
+}

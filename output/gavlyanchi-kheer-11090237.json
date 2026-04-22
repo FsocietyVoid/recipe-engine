@@ -1,0 +1,93 @@
+{
+  "id": "gavlyanchi-kheer-11090237",
+  "title": "Gavlyanchi Kheer",
+  "url": "https://www.sanjeevkapoor.com/Recipe/gavlyanchi-kheer-11090237",
+  "description": "Every festival has that one recipe that makes you feel truly at home.  Made with gavale sauteed in ghee, simmered in creamy milk, and sweetened with jaggery or sugar, this kheer blends love, nostalgia, and the essence of tradition in every spoonful.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "09 Mar 2026",
+  "cuisine": "Maharashtrian",
+  "course": "Mithai",
+  "prep_time": "0-5 minutes",
+  "cook_time": "20-25 minutes",
+  "servings": "4",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Gavale",
+    "Ghee",
+    "Milk",
+    "Sugar",
+    "Green cardamom powder",
+    "Nutmeg powder",
+    "Almonds",
+    "Saffron"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 cup gavale",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "gavale"
+    },
+    {
+      "raw": "4-6 tablespoons ghee",
+      "quantity": "4",
+      "unit": "",
+      "name": "-6 tablespoons ghee"
+    },
+    {
+      "raw": "3 cups milk",
+      "quantity": "3",
+      "unit": "cups",
+      "name": "milk"
+    },
+    {
+      "raw": "4-6 tablespoons sugar",
+      "quantity": "4",
+      "unit": "",
+      "name": "-6 tablespoons sugar"
+    },
+    {
+      "raw": "1 teaspoon green cardamom powder",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "green cardamom powder"
+    },
+    {
+      "raw": "½ teaspoon nutmeg powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon nutmeg powder"
+    },
+    {
+      "raw": "16-20 almonds, slivered + for garnish",
+      "quantity": "16",
+      "unit": "",
+      "name": "-20 almonds, slivered + for garnish"
+    },
+    {
+      "raw": "10-12 saffron strands",
+      "quantity": "10",
+      "unit": "",
+      "name": "-12 saffron strands"
+    }
+  ],
+  "steps": [
+    "Heat ghee in a non-stick pan, add gavale and sauté for 3-4 minutes.",
+    "Add 1 cup milk and cook for 2-3 minutes. Add 2 more cups milk and cook for 4-5 minutes.",
+    "Add sugar, green cardamom powder, nutmeg powder and almonds and mix well and cook for 2-3 minutes. Add saffron and mix well.",
+    "Transfer into a serving bowl, sprinkle slivered almonds and serve."
+  ],
+  "tags": [
+    "Almonds",
+    "Ghee",
+    "Green cardamom powder",
+    "Milk",
+    "Nutmeg powder",
+    "Sugar",
+    "Saffron"
+  ],
+  "scraped_at": "2026-04-22T20:12:07.9445532+05:30"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "melon-sorbet-10899686",
+  "title": "Melon Sorbet",
+  "url": "https://www.sanjeevkapoor.com/Recipe/melon-sorbet-10899686",
+  "description": "During the hot summer days one needs something that is light and refreshing to soothe the palate. Here is a non-dairy frozen dessert made from pureed muskmelon, maple syrup and lemon juice to enhance the flavour.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "19 Dec 2025",
+  "cuisine": "Fusion",
+  "course": "Beverage",
+  "prep_time": "10-13 hours",
+  "cook_time": "0 minute",
+  "servings": "4",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Muskmelon",
+    "Salt",
+    "Lemon",
+    "Vanilla essence",
+    "Maple syrup",
+    "Fresh mint sprig"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 medium muskmelon",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium muskmelon"
+    },
+    {
+      "raw": "A pinch of salt",
+      "quantity": "",
+      "unit": "",
+      "name": "A pinch of salt"
+    },
+    {
+      "raw": "½ lemon",
+      "quantity": "",
+      "unit": "",
+      "name": "½ lemon"
+    },
+    {
+      "raw": "½ teaspoon vanilla essence",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon vanilla essence"
+    },
+    {
+      "raw": "2-3 tablespoons maple syrup",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons maple syrup"
+    },
+    {
+      "raw": "Fresh mint sprigs for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Fresh mint sprigs for garnish"
+    }
+  ],
+  "steps": [
+    "Peel, remove the seeds and cut muskmelon into ½ inch pieces. Transfer them into a zip lock bag and freeze for 6-8 hours.",
+    "Transfer the frozen melon into a grinder jar, add salt and squeeze the juice of lemon.",
+    "Add vanilla essence, maple syrup and ½ cup water and grind coarsely.",
+    "Transfer into an airtight container, cover and freeze for 3-4 hours.",
+    "Scoop out into serving bowls, garnish with mint sprigs and serve chilled."
+  ],
+  "tags": [
+    "Lemon",
+    "Maple syrup",
+    "Ripe musk melon",
+    "Salt",
+    "Vanilla essence",
+    "Fresh mint sprig"
+  ],
+  "scraped_at": "2026-04-22T20:16:20.7053469+05:30"
+}

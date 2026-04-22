@@ -1,0 +1,69 @@
+{
+  "id": "bihari-style-sarson-ki-chutney-10912883",
+  "title": "Bihari Style Sarson Ki Chutney",
+  "url": "https://www.sanjeevkapoor.com/Recipe/bihari-style-sarson-ki-chutney-10912883",
+  "description": "Enjoy the zesty flavours of sarson or mustard seeds and yogurt  ki chutney, a gem from Bihari cuisine.\nThis is Sanjeev Kapoor exclusive recipe.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "17 Dec 2025",
+  "cuisine": "Bihari",
+  "course": "Chutney",
+  "prep_time": "5-10 minutes",
+  "cook_time": "0 minute",
+  "servings": "",
+  "taste": "Tangy",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Mustard seeds",
+    "Yogurt",
+    "Garlic",
+    "Green chillies",
+    "Salt"
+  ],
+  "ingredients": [
+    {
+      "raw": "3 tablespoons mustard seeds",
+      "quantity": "3",
+      "unit": "tablespoons",
+      "name": "mustard seeds"
+    },
+    {
+      "raw": "3-4 tablespoons yogurt",
+      "quantity": "3",
+      "unit": "",
+      "name": "-4 tablespoons yogurt"
+    },
+    {
+      "raw": "3-4 garlic cloves",
+      "quantity": "3",
+      "unit": "",
+      "name": "-4 garlic cloves"
+    },
+    {
+      "raw": "3-4 green chillies, broken",
+      "quantity": "3",
+      "unit": "",
+      "name": "-4 green chillies, broken"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    }
+  ],
+  "steps": [
+    "Put the mustard seeds in a grinder jar, add yogurt, garlic, green chillies and salt and grind to coarse paste.",
+    "Add ¼ cup water and grind to fine paste.",
+    "Transfer into a serving bowl and use as required."
+  ],
+  "tags": [
+    "Garlic",
+    "Green chillies",
+    "Mustard seeds",
+    "Salt",
+    "Yogurt"
+  ],
+  "scraped_at": "2026-04-22T20:08:27.4814412+05:30"
+}

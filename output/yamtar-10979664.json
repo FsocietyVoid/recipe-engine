@@ -1,0 +1,99 @@
+{
+  "id": "yamtar-10979664",
+  "title": "Yamtar",
+  "url": "https://www.sanjeevkapoor.com/Recipe/yamtar-10979664",
+  "description": "Experience the rich flavours of 'Yamtar,' a popular dish from Arunachal Pradesh t  hat brings together local ingredients and aromatic spices to offer an earthy taste. Bamboo shoots add a gentle tanginess that perfectly balances the flavours.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "18 Jan 2026",
+  "cuisine": "Arunachal Pradesh",
+  "course": "Snacks and starters",
+  "prep_time": "25-30 minutes",
+  "cook_time": "40-45 minutes",
+  "servings": "",
+  "taste": "Spicy",
+  "cooking_level": "Easy",
+  "diet_type": "Non vegetarian",
+  "main_ingredients": [
+    "Chicken on the bone",
+    "Salt",
+    "Black peppercorns",
+    "Bay leaf",
+    "Mustard oil",
+    "Dried red chillies",
+    "Dried bamboo shoots",
+    "Garlic"
+  ],
+  "ingredients": [
+    {
+      "raw": "750 grams chicken on the bone with skin, cut into 4 pieces",
+      "quantity": "750",
+      "unit": "grams",
+      "name": "chicken on the bone with skin, cut into 4 pieces"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "8-10 black peppercorns",
+      "quantity": "8",
+      "unit": "",
+      "name": "-10 black peppercorns"
+    },
+    {
+      "raw": "1 bay leaf",
+      "quantity": "1",
+      "unit": "",
+      "name": "bay leaf"
+    },
+    {
+      "raw": "7 tablespoons mustard oil",
+      "quantity": "7",
+      "unit": "tablespoons",
+      "name": "mustard oil"
+    },
+    {
+      "raw": "20-25 dried red chillies",
+      "quantity": "20",
+      "unit": "",
+      "name": "-25 dried red chillies"
+    },
+    {
+      "raw": "20 grams dried bamboo shoots",
+      "quantity": "20",
+      "unit": "grams",
+      "name": "dried bamboo shoots"
+    },
+    {
+      "raw": "15-20 garlic cloves, sliced",
+      "quantity": "15",
+      "unit": "",
+      "name": "-20 garlic cloves, sliced"
+    }
+  ],
+  "steps": [
+    "Roast the chicken pieces on direct heat till charred.",
+    "Boil 4-5 cups water in a non-stick pan, add salt, black peppercorns and bay leaf. Add roasted chicken pieces and cook on medium heat 15-20 minutes.",
+    "Meanwhile, heat 3 tablespoons mustard oil in a kadai till it begins to smoke. Cool slightly and add dried red chillies and sauté for 3-4 minutes.",
+    "Add dried bamboo shoots, mix and sauté for 1 minute. Drain and place on a plate.",
+    "Transfer this mixture into a grinder jar and grind coarsely.",
+    "Drain the chicken pieces, place them on a plate, cool slightly and shred the meat and put into a vessel.",
+    "Heat 4 tablespoons mustard oil in the kadai, add shredded chicken and sauté till crisp.",
+    "Add ground mixture, salt and garlic, mix well and sauté for 5-6 minutes.",
+    "Allow to cool and transfer into a serving bowl. Or store in airtight container to serve whenever required."
+  ],
+  "tags": [
+    "Bamboo shoots",
+    "Bay leaf",
+    "Black peppercorns",
+    "Chicken on the bone",
+    "Dried red chillies",
+    "Garlic",
+    "Mustard oil",
+    "Salt"
+  ],
+  "scraped_at": "2026-04-22T20:15:23.3946612+05:30"
+}

@@ -1,0 +1,154 @@
+{
+  "id": "lemon-rasam-11004257",
+  "title": "Lemon Rasam",
+  "url": "https://www.sanjeevkapoor.com/Recipe/lemon-rasam-11004257",
+  "description": "Bring the tangy, spicy goodness of Lemon Rasam to your table! This classic South Indian soup is easy to make, comforting and perfect as a starter or with steamed rice. Tangy, zesty and utterly delicious it boosts digestion and immunity.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "02 Feb 2026",
+  "cuisine": "Tamil Nadu",
+  "course": "Dals and kadhis",
+  "prep_time": "25-30 minutes",
+  "cook_time": "20-25 minutes",
+  "servings": "4",
+  "taste": "Tangy",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Lemons",
+    "Split pigeon peas (toovar dal)",
+    "Ghee",
+    "Asafoetida",
+    "Mustard seeds",
+    "Ginger",
+    "Garlic",
+    "Green chillies",
+    "Curry leaves",
+    "Turmeric powder",
+    "Tomato",
+    "Pepper-Cumin seed powder",
+    "Fresh coriander leaves"
+  ],
+  "ingredients": [
+    {
+      "raw": "1½ lemons",
+      "quantity": "1½",
+      "unit": "",
+      "name": "lemons"
+    },
+    {
+      "raw": "Lemon slices as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Lemon slices as required"
+    },
+    {
+      "raw": "2-3 tablespoons cooked split pigeon peas (toovar dal)",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons cooked split pigeon peas"
+    },
+    {
+      "raw": "2½ cups dal water",
+      "quantity": "2½",
+      "unit": "cups",
+      "name": "dal water"
+    },
+    {
+      "raw": "2 tablespoons ghee",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "ghee"
+    },
+    {
+      "raw": "¼ teaspoon asafoetida (hing)",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon asafoetida"
+    },
+    {
+      "raw": "1 teaspoon mustard seeds",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "mustard seeds"
+    },
+    {
+      "raw": "1 inch ginger, chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "inch ginger, chopped"
+    },
+    {
+      "raw": "1 tablespoon chopped garlic",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "chopped garlic"
+    },
+    {
+      "raw": "2 green chillies, chopped",
+      "quantity": "2",
+      "unit": "",
+      "name": "green chillies, chopped"
+    },
+    {
+      "raw": "8-10 curry leaves",
+      "quantity": "8",
+      "unit": "",
+      "name": "-10 curry leaves"
+    },
+    {
+      "raw": "½ teaspoon turmeric powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon turmeric powder"
+    },
+    {
+      "raw": "1 medium tomato, chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium tomato, chopped"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "1½ teaspoons pepper-cumin seeds powder",
+      "quantity": "1½",
+      "unit": "teaspoons",
+      "name": "pepper-cumin seeds powder"
+    },
+    {
+      "raw": "2-3 tablespoons chopped fresh coriander leaves",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons chopped fresh coriander leaves"
+    }
+  ],
+  "steps": [
+    "Heat ghee in a non-stick kadai, add asafoetida and mustard seeds. Once the mustard seeds start to splutter, add ginger and garlic, mix and sauté till golden brown.",
+    "Add green chillies and curry leaves and sauté for a few seconds.",
+    "Add turmeric powder and tomato, mix well and sauté for 1 minute.",
+    "Add salt and pepper-cumin seeds powder and mix well.",
+    "Add cooked pigeon peas and the dal water, mix well and cook for 5-6 minutes. Remove the scum that will rise to the top.",
+    "Switch off the heat and squeeze lemon juice into the kadai. Add coriander leaves and mix well.",
+    "Put lemon slices in transparent cups and pour the rasam over. Serve hot."
+  ],
+  "tags": [
+    "Asafoetida",
+    "Curry leaves",
+    "Fresh coriander leaves",
+    "Garlic",
+    "Ghee",
+    "Ginger",
+    "Green chillies",
+    "Lemons",
+    "Mustard seeds",
+    "Tomato",
+    "Turmeric powder",
+    "Split pigeon peas (toovar dal)"
+  ],
+  "scraped_at": "2026-04-22T20:12:14.5073015+05:30"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "undyo-10873438",
+  "title": "Undyo",
+  "url": "https://www.sanjeevkapoor.com/Recipe/undyo-10873438",
+  "description": "Experience the authentic flavours of Karnataka cuisine with 'Undyo' - a delightful breakfast snack. With its irresistible taste and enticing aroma, this dish is bound to become everyone's favourite.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "05 Dec 2025",
+  "cuisine": "Karnataka",
+  "course": "Snack",
+  "prep_time": "15-20 minutes",
+  "cook_time": "25-30 minutes",
+  "servings": "4",
+  "taste": "Savoury",
+  "cooking_level": "Moderate",
+  "diet_type": "Vegetarian",
+  "main_ingredients": null,
+  "ingredients": [
+    {
+      "raw": "¾ cup scraped fresh coconut",
+      "quantity": "",
+      "unit": "",
+      "name": "¾ cup scraped fresh coconut"
+    },
+    {
+      "raw": "1 cup rice rava",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "rice rava"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "Coconut chutney to serve",
+      "quantity": "",
+      "unit": "",
+      "name": "Coconut chutney to serve"
+    },
+    {
+      "raw": "Tempering",
+      "quantity": "",
+      "unit": "",
+      "name": "Tempering"
+    },
+    {
+      "raw": "1 tablespoon oil + for greasing",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "oil + for greasing"
+    },
+    {
+      "raw": "1 teaspoon split skinless black gram (dhuli urad dal)",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "split skinless black gram"
+    },
+    {
+      "raw": "½ teaspoon mustard seeds",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon mustard seeds"
+    },
+    {
+      "raw": "¼ teaspoon asafoetida (hing)",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon asafoetida"
+    },
+    {
+      "raw": "2-3 dried red chillies, broken",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 dried red chillies, broken"
+    },
+    {
+      "raw": "8-10 curry leaves",
+      "quantity": "8",
+      "unit": "",
+      "name": "-10 curry leaves"
+    }
+  ],
+  "steps": [
+    "Put coconut into a grinder jar, add 2 cups water and grind to coarse mixture.",
+    "Heat a non-stick pan, add the ground mixture, rice rava and salt, mix well and cook till the mixture is thick. Transfer it onto a plate and spread to cool down.",
+    "Heat sufficient water in a steamer.",
+    "Divide the coconut- rice mixture into equal portions and roll into balls. Flatten each ball and make a dent in the centre.",
+    "Grease steamer plate with some oil and arrange prepared undyo on it, place the plate in the steamer and steam for 10-15 minutes.",
+    "Heat 1 tablespoon oil in a shallow non-stick pan, add split skinless black gram and sauté till golden. Add mustard seeds and once they start to splutter, add asafoetida, dried red chillies and curry leaves and mix well.",
+    "Add half the steamed undyo and sauté for 2-3 minutes.",
+    "Arrange remaining steamed undyo and the tempered undyo in separate serving bowls and serve with coconut chutney."
+  ],
+  "tags": [
+    "Asafoetida",
+    "Curry leaves",
+    "Dried red chillies",
+    "Mustard seeds",
+    "Oil",
+    "Rice rawa (idli rawa)",
+    "Salt",
+    "Scraped fresh coconut",
+    "Split skinless black gram (dhuli urad dal)",
+    "Coconut chutney"
+  ],
+  "scraped_at": "2026-04-22T20:16:49.5580152+05:30"
+}

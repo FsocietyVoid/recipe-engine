@@ -1,0 +1,87 @@
+{
+  "id": "garlic-croutons-10921743",
+  "title": "Garlic Croutons",
+  "url": "https://www.sanjeevkapoor.com/Recipe/garlic-croutons-10921743",
+  "description": "Have a couple of leftover bread slices from yesterday’s loaf? Simply transform them into these crunchy 'Garlic Croutons' that add delicious flavor and texture to your soups and salads!",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "22 Dec 2025",
+  "cuisine": "French",
+  "course": "Salad",
+  "prep_time": "5-10 minutes",
+  "cook_time": "5-10 minutes",
+  "servings": "",
+  "taste": "Mild",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "White bread slices",
+    "Garlic",
+    "Fresh parsley sprigs",
+    "Olive oil",
+    "Butter",
+    "Parmesan cheese powder",
+    "Salad"
+  ],
+  "ingredients": [
+    {
+      "raw": "4 leftover white bread slices",
+      "quantity": "4",
+      "unit": "",
+      "name": "leftover white bread slices"
+    },
+    {
+      "raw": "8-10 garlic cloves",
+      "quantity": "8",
+      "unit": "",
+      "name": "-10 garlic cloves"
+    },
+    {
+      "raw": "4-5 fresh parsley sprigs",
+      "quantity": "4",
+      "unit": "",
+      "name": "-5 fresh parsley sprigs"
+    },
+    {
+      "raw": "1 tablespoon olive oil",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "olive oil"
+    },
+    {
+      "raw": "2 tablespoons butter",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "butter"
+    },
+    {
+      "raw": "1 tablespoon parmesan cheese powder",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "parmesan cheese powder"
+    },
+    {
+      "raw": "Salad as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Salad as required"
+    }
+  ],
+  "steps": [
+    "Cut the leftover bread slices into 1 cm cubes. Chop garlic cloves and parsley.",
+    "Heat olive oil and butter in a shallow non-stick pan, add the bread cubes and saute on medium heat for 2-3 minutes.",
+    "Add garlic and saute till crisp.",
+    "Add parmesan cheese powder and parsley and toss well. Allow to cool.",
+    "Add on top of salad and serve or transfer into a serving plate and serve."
+  ],
+  "tags": [
+    "Butter",
+    "Fresh parsley",
+    "Garlic",
+    "Olive oil",
+    "Parmesan cheese powder",
+    "Salad",
+    "White bread slices"
+  ],
+  "scraped_at": "2026-04-22T20:11:30.0760999+05:30"
+}

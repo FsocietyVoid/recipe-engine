@@ -1,0 +1,113 @@
+{
+  "id": "mawa-jalebi-10882380",
+  "title": "Mawa Jalebi",
+  "url": "https://www.sanjeevkapoor.com/Recipe/mawa-jalebi-10882380",
+  "description": "Looking for a warm and comforting monsoon dessert? 'Mawa Jalebi' is the answer! Join us as we show you how to make this sweet, crispy treat that’s sure to warm your heart and satisfy all your sweet cravings!",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "22 Dec 2025",
+  "cuisine": "Madhya Pradesh",
+  "course": "Mithais",
+  "prep_time": "15-20 minutes",
+  "cook_time": "30-35 minutes",
+  "servings": "",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Hariyali mawa",
+    "Sugar",
+    "Lemon",
+    "Green cardamoms",
+    "Green cardamom powder",
+    "Milk",
+    "Cornflour Waterchestnut flour",
+    "Ghee",
+    "Silver warq"
+  ],
+  "ingredients": [
+    {
+      "raw": "200 grams hariyalimawa",
+      "quantity": "200",
+      "unit": "grams",
+      "name": "hariyalimawa"
+    },
+    {
+      "raw": "2 cups sugar",
+      "quantity": "2",
+      "unit": "cups",
+      "name": "sugar"
+    },
+    {
+      "raw": "1 lemon wedge",
+      "quantity": "1",
+      "unit": "",
+      "name": "lemon wedge"
+    },
+    {
+      "raw": "3-4 green cardamoms",
+      "quantity": "3",
+      "unit": "",
+      "name": "-4 green cardamoms"
+    },
+    {
+      "raw": "½ teaspoon green cardamom powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon green cardamom powder"
+    },
+    {
+      "raw": "1½ cups milk",
+      "quantity": "1½",
+      "unit": "cups",
+      "name": "milk"
+    },
+    {
+      "raw": "½ cup cornflour",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup cornflour"
+    },
+    {
+      "raw": "2 tablespoons water chestnut flour (singhade ka atta)",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "water chestnut flour"
+    },
+    {
+      "raw": "Ghee for deep frying",
+      "quantity": "",
+      "unit": "",
+      "name": "Ghee for deep frying"
+    },
+    {
+      "raw": "Silver varq for decoration",
+      "quantity": "",
+      "unit": "",
+      "name": "Silver varq for decoration"
+    }
+  ],
+  "steps": [
+    "Heat a pan, add sugar, 2 cups water and lemon wedge. Slit open green cardamoms and add to the pan along with green cardamom powder, mix and cook till syrup reaches 1 string consistency.",
+    "Strain into a bowl and let the syrup cool slightly.",
+    "Heat a non-stick pan, add hariyalimawa and 1 cup milk, mix well and cook, stirring continuously, for 5-6 minutes on medium heat.",
+    "Add cornflour and water chestnut flour, mix well and cook for 4-5 minutes or till thick.",
+    "Add ½ cup milk and mix well till there are no lumps. Strain into another bowl and allow to cool.",
+    "Heat sufficient ghee in a kadai. Fill the mawa mixture in a piping bag and pipe thick spirals directly into hot ghee and deep-fry till brown.",
+    "Drain and dip in the sugar syrup for 3-4 minutes.",
+    "Transfer into a serving plate, decorate with silver varq and serve."
+  ],
+  "tags": [
+    "Ghee",
+    "Green cardamom powder",
+    "Green cardamoms",
+    "Hariyali khoya/mawa",
+    "Lemon",
+    "Milk",
+    "Silver warq",
+    "Sugar",
+    "Water chestnut flour (shingare ka atta)",
+    "Cornflour"
+  ],
+  "scraped_at": "2026-04-22T20:11:22.0449491+05:30"
+}

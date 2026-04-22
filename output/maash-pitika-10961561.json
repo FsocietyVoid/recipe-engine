@@ -1,0 +1,76 @@
+{
+  "id": "maash-pitika-10961561",
+  "title": "Maash Pitika",
+  "url": "https://www.sanjeevkapoor.com/Recipe/maash-pitika-10961561",
+  "description": "If you love simple yet bold flavours, the delicious 'Maash Pitika' is a dish you won’t want to miss. This delicacy is pure comfort on a plate, offering you an authentic taste 0f Assam.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "05 Jan 2026",
+  "cuisine": "Assam",
+  "course": "Main course seafood",
+  "prep_time": "5-10 minutes",
+  "cook_time": "10-15 minutes",
+  "servings": "4",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Non vegetarian",
+  "main_ingredients": [
+    "Rohu fish",
+    "Mustard oil",
+    "Onion",
+    "Green chillies",
+    "Salt"
+  ],
+  "ingredients": [
+    {
+      "raw": "250 grams rohu fish pieces",
+      "quantity": "250",
+      "unit": "grams",
+      "name": "rohu fish pieces"
+    },
+    {
+      "raw": "4 tablespoons mustard oil",
+      "quantity": "4",
+      "unit": "tablespoons",
+      "name": "mustard oil"
+    },
+    {
+      "raw": "1 medium onion, chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium onion, chopped"
+    },
+    {
+      "raw": "2 green chillies, chopped",
+      "quantity": "2",
+      "unit": "",
+      "name": "green chillies, chopped"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "Slit green chilli for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Slit green chilli for garnish"
+    }
+  ],
+  "steps": [
+    "Heat 3 tablespoons mustard oil in a non-stick pan till it begins to smoke. Cool slightly, heat the oil again, slide in the rohu fish pieces and shallow-fry on medium heat, turning sides, for 4-5 minutes and drain on absorbent paper.",
+    "Discard the skin and bones and crumble the flesh.",
+    "Transfer the fish flesh into a bowl, add onion, green chillies, salt and 1 tablespoon mustard oil and mix well.",
+    "Transfer into a serving bowl, garnish with slit green chilli and serve."
+  ],
+  "tags": [
+    "Green chillies",
+    "Mustard oil",
+    "Onion",
+    "Rohu fish",
+    "Salt"
+  ],
+  "scraped_at": "2026-04-22T20:09:08.8110553+05:30"
+}

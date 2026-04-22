@@ -1,0 +1,244 @@
+{
+  "id": "badami-paneer-kadai-10799644",
+  "title": "Badami Paneer Kadai",
+  "url": "https://www.sanjeevkapoor.com/Recipe/badami-paneer-kadai-10799644",
+  "description": "Paneer Kadai just got richer with the addition of almonds. This time around, make such yummy restaurant style Badami Paneer Kadai garnished with coriander sprigs and serve hot with paranthas for a fun-filled meal!",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "24 Nov 2025",
+  "cuisine": "Indian",
+  "course": "Main course vegetarian",
+  "prep_time": "15-20 minutes",
+  "cook_time": "30-35 minutes",
+  "servings": "4",
+  "taste": "Spicy",
+  "cooking_level": "Moderate",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Pro V California Whole Natural Almonds",
+    "Cottage cheese (paneer)",
+    "Ghee",
+    "Onions",
+    "Ginger",
+    "Garlic",
+    "Melon seeds",
+    "Fried onions",
+    "Yogurt",
+    "Coriander seeds",
+    "Black peppercorns",
+    "Green cardamoms",
+    "Black cardamom",
+    "Cumin seeds",
+    "Dried red chillies",
+    "Dried fenugreek leaves powder",
+    "Garam masala powder",
+    "Fresh crream",
+    "Fresh corainder leaves"
+  ],
+  "ingredients": [
+    {
+      "raw": "10-15 Pro V California Whole Natural Almonds (badam)",
+      "quantity": "10",
+      "unit": "",
+      "name": "-15 Pro V California Whole Natural Almonds"
+    },
+    {
+      "raw": "300 grams cottage cheese (paneer), cut into 1-inch pieces",
+      "quantity": "300",
+      "unit": "grams",
+      "name": "cottage cheese , cut into 1-inch pieces"
+    },
+    {
+      "raw": "2-3 tablespoons ghee",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons ghee"
+    },
+    {
+      "raw": "2 medium onions, sliced",
+      "quantity": "2",
+      "unit": "",
+      "name": "medium onions, sliced"
+    },
+    {
+      "raw": "1 inch ginger, roughly chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "inch ginger, roughly chopped"
+    },
+    {
+      "raw": "10-15 garlic cloves",
+      "quantity": "10",
+      "unit": "",
+      "name": "-15 garlic cloves"
+    },
+    {
+      "raw": "2-3 tablespoons melon seeds",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons melon seeds"
+    },
+    {
+      "raw": "½ cup fried onions",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup fried onions"
+    },
+    {
+      "raw": "½ cup yogurt",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup yogurt"
+    },
+    {
+      "raw": "1 teaspoon red chilli powder",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "red chilli powder"
+    },
+    {
+      "raw": "½ teaspoon turmeric powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon turmeric powder"
+    },
+    {
+      "raw": "1 teaspoon coriander powder",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "coriander powder"
+    },
+    {
+      "raw": "½ teaspoon cumin powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon cumin powder"
+    },
+    {
+      "raw": "2-3 tablespoons coriander seeds",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons coriander seeds"
+    },
+    {
+      "raw": "15-20 black peppercorns",
+      "quantity": "15",
+      "unit": "",
+      "name": "-20 black peppercorns"
+    },
+    {
+      "raw": "6-8 green cardamoms",
+      "quantity": "6",
+      "unit": "",
+      "name": "-8 green cardamoms"
+    },
+    {
+      "raw": "1 black cardamom",
+      "quantity": "1",
+      "unit": "",
+      "name": "black cardamom"
+    },
+    {
+      "raw": "2 teaspoons cumin seeds",
+      "quantity": "2",
+      "unit": "teaspoons",
+      "name": "cumin seeds"
+    },
+    {
+      "raw": "2 dried red chillies, broken",
+      "quantity": "2",
+      "unit": "",
+      "name": "dried red chillies, broken"
+    },
+    {
+      "raw": "2-3 tablespoons oil",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons oil"
+    },
+    {
+      "raw": "1½ tablespoons chopped garlic",
+      "quantity": "1½",
+      "unit": "tablespoons",
+      "name": "chopped garlic"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "½ teaspoon dried fenugreek leaves (kasurimethi) powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon dried fenugreek leaves  powder"
+    },
+    {
+      "raw": "½ teaspoon garam masala powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon garam masala powder"
+    },
+    {
+      "raw": "2-3 tablespoons fresh cream",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons fresh cream"
+    },
+    {
+      "raw": "2-3 tablespoons chopped fresh coriander leaves",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons chopped fresh coriander leaves"
+    },
+    {
+      "raw": "Fresh coriander sprig for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Fresh coriander sprig for garnish"
+    },
+    {
+      "raw": "Paranthas for serving",
+      "quantity": "",
+      "unit": "",
+      "name": "Paranthas for serving"
+    }
+  ],
+  "steps": [
+    "Heat ghee in a pressure cooker, add onions, ginger and garlic cloves, mix and sauté till onions are translucent.",
+    "Add Pro V California Whole Natural Almonds, melon seeds, fried onions and yogurt, mix and sauté for 3-4 minutes.",
+    "Add red chilli powder, turmeric powder, coriander powder and cumin powder and mix well.",
+    "Add 2 cups water and mix well. Once the mixture comes to a boil, cover with lid and cook under pressure till 3-4 whistles are released.",
+    "Meanwhile heat a small non-stick pan, add coriander seeds, black peppercorns, green cardamoms, black cardamom, cumin seeds and dried red chillies. mix and dry roast for 4-5 minutes or till fragrant. Allow to cool completely.",
+    "Transfer the roasted spices into a grinder jar and grind coarsely.",
+    "Open the pressure cooker once the pressure settles completely.",
+    "Transfer the mixture in a grinder jar and grind to fine paste.",
+    "Heat oil in a non-stick kadai, add chopped garlic and sauté till golden brown. Strain the ground mixture directly into the pan, mix and cook for 2-3 minutes. Add salt, 1 cup water and mix well.",
+    "Add cottage cheese pieces, dried fenugreek leaves powder, garam masala powder, fresh cream and 3 teaspoons ground spices and mix well.",
+    "Cover and cook on medium heat for 4-5 minutes. Add coriander leaves and mix well.",
+    "Transfer into a serving bowl, garnish with coriander sprig and serve hot with paranthas."
+  ],
+  "tags": [
+    "Almonds",
+    "Black cardamom",
+    "Black peppercorns",
+    "Coriander seeds",
+    "Cumin seeds",
+    "Dried red chillies",
+    "Fresh coriander leaves",
+    "Fresh cream",
+    "Fried onions",
+    "Garam masala powder",
+    "Garlic",
+    "Ghee",
+    "Ginger",
+    "Green cardamoms",
+    "Onions",
+    "Yogurt",
+    "Dried fenugreek leaves (kasuri methi) powder",
+    "Cottage cheese (paneer)",
+    "Melon seeds"
+  ],
+  "scraped_at": "2026-04-22T20:13:17.0009029+05:30"
+}

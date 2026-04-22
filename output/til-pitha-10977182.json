@@ -1,0 +1,73 @@
+{
+  "id": "til-pitha-10977182",
+  "title": "Til Pitha",
+  "url": "https://www.sanjeevkapoor.com/Recipe/til-pitha-10977182",
+  "description": "This traditional dessert is made with soft rice flour crepes filled with a warm, nutty mixture of black sesame seeds and jaggery. It offers the perfect balance of sweetness and crunch, making every bite truly delightful.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "18 Jan 2026",
+  "cuisine": "Assam",
+  "course": "Mithai",
+  "prep_time": "3-4 hours",
+  "cook_time": "15-20 minutes",
+  "servings": "",
+  "taste": "Sweet",
+  "cooking_level": "Moderate",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Black sesame seeds (kale til)",
+    "Bora soul rice",
+    "Fennel seeds",
+    "Dried coconut",
+    "Jaggery"
+  ],
+  "ingredients": [
+    {
+      "raw": "⅓ cup Assamese black sesame seeds (kale til)",
+      "quantity": "",
+      "unit": "",
+      "name": "⅓ cup Assamese black sesame seeds"
+    },
+    {
+      "raw": "1 cup bora soul rice",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "bora soul rice"
+    },
+    {
+      "raw": "1 tablespoon fennel seeds (saunf)",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "fennel seeds"
+    },
+    {
+      "raw": "¼ cup grated dried coconut",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ cup grated dried coconut"
+    },
+    {
+      "raw": "¼ cup chopped jaggery",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ cup chopped jaggery"
+    }
+  ],
+  "steps": [
+    "Take rice in a bowl and wash it thoroughly. Add water and soak for 3-4 hours.",
+    "Put the sesame seeds into a grinder jar, add fennel seeds and grind to coarse powder.",
+    "Transfer the ground mixture into another bowl, add dried coconut and jaggery and mix well.",
+    "Drain the soaked rice and spread it on a kitchen towel and let it dry completely.",
+    "Transfer it into a grinder jar and grind to fine powder. Transfer into a bowl Sprinkle 1 tablespoon water and mix well. When pressed tightly between the fingers, the powder should form stiff dough.",
+    "Heat a tawa. Sprinkle a portion of rice mixture through a sieve and cook for 2-3 minutes.",
+    "Spread a portion of the sesame seeds mixture and fold tightly.",
+    "Keep them on a serving plate and allow to cool and serve."
+  ],
+  "tags": [
+    "Fennel seeds (saunf)",
+    "Jaggery",
+    "Dried coconut",
+    "Black sesame seeds"
+  ],
+  "scraped_at": "2026-04-22T20:09:37.7891034+05:30"
+}

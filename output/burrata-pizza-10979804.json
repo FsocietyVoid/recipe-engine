@@ -1,0 +1,98 @@
+{
+  "id": "burrata-pizza-10979804",
+  "title": "Burrata Pizza",
+  "url": "https://www.sanjeevkapoor.com/Recipe/burrata-pizza-10979804",
+  "description": "This burrata pizza is everything you’ve dreamt of… thanks to its crackly crust, rich cheese, and drool-worthy bite in every slice. This is Sanjeev Kapoor exclusive recipe.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "18 Jan 2026",
+  "cuisine": "Italian",
+  "course": "Snack",
+  "prep_time": "2-3 hours",
+  "cook_time": "5-10 minutes",
+  "servings": "4",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Bread flour",
+    "Instant dry yeast",
+    "Salt",
+    "Pizza sauce",
+    "Parmesan cheese",
+    "Burrata cheese",
+    "Arugula leaves",
+    "Extra virgin olive oil"
+  ],
+  "ingredients": [
+    {
+      "raw": "250 grams bread flour + for dusting",
+      "quantity": "250",
+      "unit": "grams",
+      "name": "bread flour + for dusting"
+    },
+    {
+      "raw": "2 grams instant dry yeast",
+      "quantity": "2",
+      "unit": "grams",
+      "name": "instant dry yeast"
+    },
+    {
+      "raw": "6 grams salt",
+      "quantity": "6",
+      "unit": "grams",
+      "name": "salt"
+    },
+    {
+      "raw": "Pizza sauce as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Pizza sauce as required"
+    },
+    {
+      "raw": "Parmesan cheese as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Parmesan cheese as required"
+    },
+    {
+      "raw": "2 burrata cheese roundels",
+      "quantity": "2",
+      "unit": "",
+      "name": "burrata cheese roundels"
+    },
+    {
+      "raw": "Arugula leaves as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Arugula leaves as required"
+    },
+    {
+      "raw": "Extra virgin olive oil to drizzle",
+      "quantity": "",
+      "unit": "",
+      "name": "Extra virgin olive oil to drizzle"
+    }
+  ],
+  "steps": [
+    "Take bread flour in a bowl, add instant dry yeast and salt and mix well.",
+    "Add 185 mililitres water and mix till well combined. Cover with a moist muslin cloth and set aside for 30 minutes.",
+    "Stretch the dough from all sides and set aside to prove for 30 minutes.",
+    "Repeat the same process one more time.",
+    "Divide the dough into 2 equal portions and sprinkle some bread flour in a container and place the dough balls and set aside for 1 hour.",
+    "Preheat oven with stone at 220º C.",
+    "Sprinkle some bread flour on worktop and place a portion of dough. Stretch from all the sides to make base.",
+    "Spread pizza sauce evenly. Grate parmesan cheese on top.",
+    "Transfer the pizza on stone and bake for 5 minutes.",
+    "Remove from the oven, place burrata cheese in the centre, sprinkle arugula leaves around burrata.",
+    "Drizzle extra virgin olive oil on crust and on arugula leaves. Slice and serve."
+  ],
+  "tags": [
+    "Dry yeast",
+    "Extra virgin olive oil",
+    "Parmesan cheese",
+    "Pizza sauce",
+    "Salt"
+  ],
+  "scraped_at": "2026-04-22T20:11:15.116305+05:30"
+}

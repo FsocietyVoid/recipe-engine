@@ -1,0 +1,64 @@
+{
+  "id": "peri-peri-air-fried-makhana-11123764",
+  "title": "Peri Peri Air Fried Makhana",
+  "url": "https://www.sanjeevkapoor.com/Recipe/peri-peri-air-fried-makhana-11123764",
+  "description": "Puffed lotus seeds popularly known as makhana is a versatile ingredient that can be used to make sweet as well as savoury dishes. Here is a recipe that is quick, easy and very tasty. So don’t waste any time and try it out.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "07 Mar 2026",
+  "cuisine": "Fusion",
+  "course": "Snacks and starters",
+  "prep_time": "0 minute",
+  "cook_time": "20-25 minutes",
+  "servings": "",
+  "taste": "Spiocy",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Puffed lotus seeds (makhana)",
+    "Melted butter",
+    "Salt",
+    "Peri peri spice mix"
+  ],
+  "ingredients": [
+    {
+      "raw": "100 grams puffed lotus seeds (makhana)",
+      "quantity": "100",
+      "unit": "grams",
+      "name": "puffed lotus seeds"
+    },
+    {
+      "raw": "3 tablespoons melted butter",
+      "quantity": "3",
+      "unit": "tablespoons",
+      "name": "melted butter"
+    },
+    {
+      "raw": "¾ teaspoon salt",
+      "quantity": "",
+      "unit": "",
+      "name": "¾ teaspoon salt"
+    },
+    {
+      "raw": "2 tablespoons peri peri spice mix",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "peri peri spice mix"
+    }
+  ],
+  "steps": [
+    "Preheat the air fryer to 150° C for 2-3 minutes.",
+    "Take puffed lotus seeds in a bowl, add melted butter and mix well.",
+    "Add salt and peri peri spice mix and mix well.",
+    "Spread half the lotus seeds in a single layer in air fryer basket and fit it into the fryer. Air fry for 7-8 minutes.",
+    "Similarly, air fry the remaining ones.",
+    "Allow to cool, transfer into a serving bowl and serve."
+  ],
+  "tags": [
+    "Melted butter",
+    "Salt",
+    "Puffed lotus seeds (makhana)",
+    "Peri peri spice mix"
+  ],
+  "scraped_at": "2026-04-22T20:16:28.4109913+05:30"
+}

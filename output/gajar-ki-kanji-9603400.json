@@ -1,0 +1,85 @@
+{
+  "id": "gajar-ki-kanji-9603400",
+  "title": "Gajar Ki Kanji",
+  "url": "https://www.sanjeevkapoor.com/Recipe/gajar-ki-kanji-9603400",
+  "description": "Gajar Kanji is a traditional fermented probiotic drink that is very good for digestion. It is loaded with fiber and all types of good-for-health ingredients, and most importantly it tastes awesome.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "03 Dec 2025",
+  "cuisine": "North Indian",
+  "course": "Beverage",
+  "prep_time": "4-5 days",
+  "cook_time": "0 minute",
+  "servings": "",
+  "taste": "Sour",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Carrots",
+    "Mustard seeds",
+    "Asafoetida",
+    "Roasted cumin powder",
+    "Black salt",
+    "Turmeric powder",
+    "Red chilli powder"
+  ],
+  "ingredients": [
+    {
+      "raw": "400 grams red carrots, peeled and cut into 3 inch pieces",
+      "quantity": "400",
+      "unit": "grams",
+      "name": "red carrots, peeled and cut into 3 inch pieces"
+    },
+    {
+      "raw": "¼ cup mustard seeds",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ cup mustard seeds"
+    },
+    {
+      "raw": "½ teaspoon asafoetida (hing)",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon asafoetida"
+    },
+    {
+      "raw": "1 teaspoon roasted cumin powder",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "roasted cumin powder"
+    },
+    {
+      "raw": "Black salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Black salt to taste"
+    },
+    {
+      "raw": "¼ teaspoon turmeric powder",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon turmeric powder"
+    },
+    {
+      "raw": "½ teaspoon red chilli powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon red chilli powder"
+    }
+  ],
+  "steps": [
+    "Put the mustard seeds in a grinder jar and grind to a coarse powder.",
+    "Pour 2 litres water in a deep earthen pot, add asafoetida, roasted cumin powder, black salt, turmeric powder, red chilli powder, 2 tablespoons ground mustard powder and carrot and mix well. Cover with a muslin cloth, place a lid over it and set aside for 4-5 days.",
+    "Pour into individual glasses and serve."
+  ],
+  "tags": [
+    "Asafoetida",
+    "Carrots",
+    "Mustard seeds",
+    "Red chilli powder",
+    "Roasted cumin powder",
+    "Turmeric powder",
+    "Black salt"
+  ],
+  "scraped_at": "2026-04-22T20:09:30.520949+05:30"
+}

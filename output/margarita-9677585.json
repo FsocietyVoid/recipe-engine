@@ -1,0 +1,88 @@
+{
+  "id": "margarita-9677585",
+  "title": "Margarita",
+  "url": "https://www.sanjeevkapoor.com/Recipe/margarita-9677585",
+  "description": "Relaxed summer afternoons and a tall glass of  classic fruity Margarita, surely is a double dose of heavenly experience.\nThis is Sanjeev Kapoor exclusive recipe.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "25 Dec 2025",
+  "cuisine": "Mexican",
+  "course": "Beverages",
+  "prep_time": "5-10 minutes",
+  "cook_time": "0 minutes",
+  "servings": "4",
+  "taste": "Piquant",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Sea salt",
+    "Lemons",
+    "Tequila",
+    "Sugar syrup",
+    "Orange liqueur",
+    "Ice cubes"
+  ],
+  "ingredients": [
+    {
+      "raw": "Sea salt for rimming",
+      "quantity": "",
+      "unit": "",
+      "name": "Sea salt for rimming"
+    },
+    {
+      "raw": "1-2 lemon wedges",
+      "quantity": "1",
+      "unit": "",
+      "name": "-2 lemon wedges"
+    },
+    {
+      "raw": "100 millilitre tequila",
+      "quantity": "100",
+      "unit": "millilitre",
+      "name": "tequila"
+    },
+    {
+      "raw": "40 millilitre lemon juice",
+      "quantity": "40",
+      "unit": "millilitre",
+      "name": "lemon juice"
+    },
+    {
+      "raw": "60 millilitre sugar syrup",
+      "quantity": "60",
+      "unit": "millilitre",
+      "name": "sugar syrup"
+    },
+    {
+      "raw": "60 millilitre orange liqueur",
+      "quantity": "60",
+      "unit": "millilitre",
+      "name": "orange liqueur"
+    },
+    {
+      "raw": "Ice cubes as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Ice cubes as required"
+    },
+    {
+      "raw": "Lemon slices for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Lemon slices for garnish"
+    }
+  ],
+  "steps": [
+    "Coarsely crush the salt and spread on a plate. Rub the rim of each glass with a lemon wedge and press it over the crushed salt.",
+    "For two portions, pour 50 millilitre tequila into a glass, add 20 millilitre lemon juice, 20 millilitre sugar syrup, 30 millilitre orange liqueur and a few ice cubes and shake it well for a few seconds.",
+    "Strain the mixture into two prepared glasses, garnish with lemon slices and serve immediately."
+  ],
+  "tags": [
+    "Ice cubes",
+    "Lemons",
+    "Orange liqueur",
+    "Sea salt",
+    "Sugar syrup"
+  ],
+  "scraped_at": "2026-04-22T20:12:07.4278846+05:30"
+}

@@ -1,0 +1,103 @@
+{
+  "id": "thenga-therattipal-10821135",
+  "title": "Thenga Therattipal",
+  "url": "https://www.sanjeevkapoor.com/Recipe/thenga-therattipal-10821135",
+  "description": "Enjoy the rich tapestry of South Indian cuisine from Tamil Nadu: 'Thenga Therattipal'. This popular dessert has a creamy texture and is crafted from coconut and jaggery.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "07 Dec 2025",
+  "cuisine": "Tamil Nadu",
+  "course": "Mithai",
+  "prep_time": "5-10 minutes",
+  "cook_time": "10-15 minutes",
+  "servings": "4",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Scraped fresh coconut",
+    "Ghee",
+    "Cashewnuts",
+    "Fresh coconut slices",
+    "Jaggery",
+    "Rice flour",
+    "Milk",
+    "Green cardamom powder",
+    "Nutmeg powder"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 cup scraped fresh coconut",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "scraped fresh coconut"
+    },
+    {
+      "raw": "1 tablespoon ghee",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "ghee"
+    },
+    {
+      "raw": "5-6 cashewnuts, halved",
+      "quantity": "5",
+      "unit": "",
+      "name": "-6 cashewnuts, halved"
+    },
+    {
+      "raw": "⅛ cup fresh coconut slices",
+      "quantity": "",
+      "unit": "",
+      "name": "⅛ cup fresh coconut slices"
+    },
+    {
+      "raw": "½ cup chopped jaggery",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup chopped jaggery"
+    },
+    {
+      "raw": "2 tablespoons rice flour",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "rice flour"
+    },
+    {
+      "raw": "¾ cup milk",
+      "quantity": "",
+      "unit": "",
+      "name": "¾ cup milk"
+    },
+    {
+      "raw": "½ teaspoon green cardamom powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon green cardamom powder"
+    },
+    {
+      "raw": "¼ teaspoon nutmeg powder",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon nutmeg powder"
+    }
+  ],
+  "steps": [
+    "Heat ghee in a non-stick pan, add cashewnuts and sauté till golden. Drain and set aside on a plate.",
+    "Add coconut pieces to the ghee left in the pan and sauté till golden. Drain and set aside.",
+    "Add coconut, jaggery and rice flour to the same pan and cook till jaggery melts.",
+    "Add milk, green cardamom powder and nutmeg powder and cook till mixture leaves the sides of the pan.",
+    "Add fried cashewnuts and coconut pieces and mix well.",
+    "Transfer into a serving bowl and serve warm."
+  ],
+  "tags": [
+    "Cashewnuts",
+    "Ghee",
+    "Green cardamom powder",
+    "Milk",
+    "Nutmeg powder",
+    "Rice flour",
+    "Jaggery",
+    "Scraped fresh coconut"
+  ],
+  "scraped_at": "2026-04-22T20:11:33.592067+05:30"
+}

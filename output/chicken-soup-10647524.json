@@ -1,0 +1,127 @@
+{
+  "id": "chicken-soup-10647524",
+  "title": "Chicken Soup",
+  "url": "https://www.sanjeevkapoor.com/Recipe/chicken-soup-10647524",
+  "description": "Chicken Soup with some vegetables is all you need to comfort yourself on a chaotic day! It provides the necessary nourishment when you are a little under the weather. This soup is totally fuss-free, hearty and rustic, making it a must try.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "23 Dec 2025",
+  "cuisine": "Fusion",
+  "course": "Soup",
+  "prep_time": "15-20 miunutes",
+  "cook_time": "15-20 minutes",
+  "servings": "4",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Non vegetarian",
+  "main_ingredients": [
+    "Chicken legs",
+    "Cooked rice",
+    "Lemongrass stalk",
+    "Garlic",
+    "Ginger",
+    "Black peppercorns",
+    "Carrots",
+    "Button mushrooms",
+    "Broccoli",
+    "Baby spinach"
+  ],
+  "ingredients": [
+    {
+      "raw": "2 chicken legs",
+      "quantity": "2",
+      "unit": "",
+      "name": "chicken legs"
+    },
+    {
+      "raw": "3 cups cooked rice",
+      "quantity": "3",
+      "unit": "cups",
+      "name": "cooked rice"
+    },
+    {
+      "raw": "4 inches lemongrass stalk",
+      "quantity": "4",
+      "unit": "",
+      "name": "inches lemongrass stalk"
+    },
+    {
+      "raw": "8-10 garlic cloves",
+      "quantity": "8",
+      "unit": "",
+      "name": "-10 garlic cloves"
+    },
+    {
+      "raw": "2 inches ginger",
+      "quantity": "2",
+      "unit": "",
+      "name": "inches ginger"
+    },
+    {
+      "raw": "20-30 black peppercorns",
+      "quantity": "20",
+      "unit": "",
+      "name": "-30 black peppercorns"
+    },
+    {
+      "raw": "2 medium carrots",
+      "quantity": "2",
+      "unit": "",
+      "name": "medium carrots"
+    },
+    {
+      "raw": "6-8 button mushrooms",
+      "quantity": "6",
+      "unit": "",
+      "name": "-8 button mushrooms"
+    },
+    {
+      "raw": "½ medium broccoli",
+      "quantity": "",
+      "unit": "",
+      "name": "½ medium broccoli"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "20-30 baby spinach leaves",
+      "quantity": "20",
+      "unit": "",
+      "name": "-30 baby spinach leaves"
+    },
+    {
+      "raw": "Crushed black peppercorns to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Crushed black peppercorns to taste"
+    }
+  ],
+  "steps": [
+    "Take a pressure cooker and put chicken thighs into it. Crush lemongrass stalk lightly and put into a mortar. Add garlic cloves. Roughly chop ginger and add along with black peppercorns and crush everything coarsely.",
+    "Add this crushed mixture to the pressure cooker. Add 2 cups water, close the lid and cook on medium heat till the pressure is released 2-3 times.",
+    "Peel carrot and cut into ½ inch pieces. Quarter mushrooms. Cut broccoli into small florets.",
+    "Open the cooker once the pressure is settled completely. Remove the crushed spices and discard. Remove the chicken legs and keep on a plate. Add carrot to the stock and cook for 2-3 minutes.",
+    "Shred the chicken legs into small pieces.",
+    "Add broccoli and mushrooms to the cooker and cook for 2-3 minutes",
+    "Put equal portions of rice into 4 individual bowls and place some chicken on top.",
+    "Add salt to the chicken soup. Also sprinkle some salt on chicken too.",
+    "Add baby spinach leaves to the bowl. Pour prepared soup on top and sprinkle some crushed black peppercorns. Serve hot."
+  ],
+  "tags": [
+    "Baby spinach leaves",
+    "Black peppercorns",
+    "Broccoli",
+    "Button mushrooms",
+    "Carrots",
+    "Chicken legs",
+    "Cooked rice",
+    "Garlic",
+    "Ginger",
+    "Lemon grass stalk"
+  ],
+  "scraped_at": "2026-04-22T20:14:57.4298552+05:30"
+}

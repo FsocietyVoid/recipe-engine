@@ -1,0 +1,64 @@
+{
+  "id": "paneer-khurma-10829764",
+  "title": "Paneer Khurma",
+  "url": "https://www.sanjeevkapoor.com/Recipe/paneer-khurma-10829764",
+  "description": "Here we introduce to a delightful traditional sweet from Bihar made with paneer, so get ready to enjoy this easy dessert! \nThis is Sanjeev Kapoor exclusive recipe.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "06 Dec 2025",
+  "cuisine": "Bihar",
+  "course": "Mithais",
+  "prep_time": "20-25 minutes",
+  "cook_time": "1-1.5 hours",
+  "servings": "",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Cottage cheese (paneer)",
+    "Sugar",
+    "Green cardamoms",
+    "Saffron"
+  ],
+  "ingredients": [
+    {
+      "raw": "200 grams cottage cheese (paneer), cut into 1 inch pieces",
+      "quantity": "200",
+      "unit": "grams",
+      "name": "cottage cheese , cut into 1 inch pieces"
+    },
+    {
+      "raw": "1 cup sugar",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "sugar"
+    },
+    {
+      "raw": "4-5 green cardamoms",
+      "quantity": "4",
+      "unit": "",
+      "name": "-5 green cardamoms"
+    },
+    {
+      "raw": "8-10 saffron strands",
+      "quantity": "8",
+      "unit": "",
+      "name": "-10 saffron strands"
+    }
+  ],
+  "steps": [
+    "Heat a pressure cooker, add sugar, 2½ cups water and green cardamoms, mix and let the mixture come to a boil.",
+    "Add cottage cheese, close the cooker and cook under pressure, on medium heat, till 1 whistle is released. Lower the heat and cook for 1 hour.",
+    "Open the cooker once the pressure settles completely.",
+    "Heat a shallow non-stick pan. Drain the liquid directly into the pan, add saffron and cook.",
+    "Add cottage cheese pieces, mix well and cook till thick. Allow to cool completely.",
+    "Arrange the cottage cheese pieces on a serving platter and serve."
+  ],
+  "tags": [
+    "Green cardamoms",
+    "Sugar",
+    "Cottage cheese (paneer)",
+    "Saffron"
+  ],
+  "scraped_at": "2026-04-22T20:10:09.3308846+05:30"
+}

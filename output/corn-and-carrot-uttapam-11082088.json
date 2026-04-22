@@ -1,0 +1,86 @@
+{
+  "id": "corn-and-carrot-uttapam-11082088",
+  "title": "Corn And Carrot Uttapam",
+  "url": "https://www.sanjeevkapoor.com/Recipe/corn-and-carrot-uttapam-11082088",
+  "description": "Uttapam, a thicker and softer version of dosa, gets a make over with topping of corn and carrot along with a sprinkle of gun powder and mozzarella cheese. A wholesome snack eaten often in most south Indian homes.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "08 Mar 2026",
+  "cuisine": "South Indian fusion",
+  "course": "Snack",
+  "prep_time": "10-15 minutes",
+  "cook_time": "25-30 minutes",
+  "servings": "4",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Corn kernels",
+    "Carrot",
+    "Readymade dosa batter",
+    "Oil",
+    "Gun powder",
+    "Ghee",
+    "Mozzarella cheese"
+  ],
+  "ingredients": [
+    {
+      "raw": "Boiled corn kernels as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Boiled corn kernels as required"
+    },
+    {
+      "raw": "Blanched carrot cubes as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Blanched carrot cubes as required"
+    },
+    {
+      "raw": "2 cups readymade dosa/uttapam batter",
+      "quantity": "2",
+      "unit": "cups",
+      "name": "readymade dosa/uttapam batter"
+    },
+    {
+      "raw": "Oil for greasing",
+      "quantity": "",
+      "unit": "",
+      "name": "Oil for greasing"
+    },
+    {
+      "raw": "Gun powder (molagapodi) to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Gun powder  to sprinkle"
+    },
+    {
+      "raw": "Ghee to drizzle",
+      "quantity": "",
+      "unit": "",
+      "name": "Ghee to drizzle"
+    },
+    {
+      "raw": "Grated mozzarella cheese as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Grated mozzarella cheese as required"
+    }
+  ],
+  "steps": [
+    "Heat a cast iron tawa and grease it with some oil. Spread small ladleful of batter into a thick disc.",
+    "Sprinkle gun powder, corn kernels and carrot cubes on top and drizzle some ghee around. Cover and cook for 2-3 minutes. Flip and cook for 2 minutes more.",
+    "Flip again, sprinkle mozzarella cheese, gunpowder and drizzle some more ghee. Cover again and cook till cheese melts. Make more uttapams similarly.",
+    "Transfer the uttapams onto individual serving plates and serve hot."
+  ],
+  "tags": [
+    "Carrot",
+    "Corn kernels",
+    "Dosa Batter",
+    "Ghee",
+    "Molagapodi (gun powder)",
+    "Mozzarella cheese",
+    "Oil"
+  ],
+  "scraped_at": "2026-04-22T20:13:45.6513178+05:30"
+}

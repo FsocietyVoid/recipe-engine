@@ -1,0 +1,306 @@
+{
+  "id": "champaran-mutton-10881666",
+  "title": "Champaran Mutton",
+  "url": "https://www.sanjeevkapoor.com/Recipe/champaran-mutton-10881666",
+  "description": "Kick off your weekend with a burst of flavour with our 'Champaran Mutton' recipe, also known as Ahuna or Handi Meat. This rich and spicy dish from Bihar is perfect for a family get together, adding a delightful touch to your weekend feast!",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "22 Dec 2025",
+  "cuisine": "Bihari",
+  "course": "Main course mutton",
+  "prep_time": "8-9 hours",
+  "cook_time": "1-1.5 hours",
+  "servings": "4",
+  "taste": "Spicy",
+  "cooking_level": "Moderate",
+  "diet_type": "Non vegetarian",
+  "main_ingredients": [
+    "Mutton on the bone",
+    "Coriander seeds",
+    "Cumin seeds",
+    "Black peppercorns",
+    "Cloves",
+    "Green cardamoms",
+    "Black cardamoms",
+    "Fennel seeds",
+    "Mace",
+    "Stone flower",
+    "Lotus seeds",
+    "Dried red chillies",
+    "Star anise",
+    "Poppy seeds",
+    "Nutmeg",
+    "Mustard oil",
+    "Onions",
+    "Bay leaves",
+    "Cinnamon",
+    "Kashmiri red chilli powder",
+    "Ginger-garlic paste",
+    "Green chillies",
+    "Garlic pods"
+  ],
+  "ingredients": [
+    {
+      "raw": "Spice mix",
+      "quantity": "",
+      "unit": "",
+      "name": "Spice mix"
+    },
+    {
+      "raw": "1½ tablespoons coriander seeds",
+      "quantity": "1½",
+      "unit": "tablespoons",
+      "name": "coriander seeds"
+    },
+    {
+      "raw": "1 tablespoon cumin seeds",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "cumin seeds"
+    },
+    {
+      "raw": "18-20 black peppercorns",
+      "quantity": "18",
+      "unit": "",
+      "name": "-20 black peppercorns"
+    },
+    {
+      "raw": "10 cloves",
+      "quantity": "10",
+      "unit": "",
+      "name": "cloves"
+    },
+    {
+      "raw": "20-25 green cardamoms",
+      "quantity": "20",
+      "unit": "",
+      "name": "-25 green cardamoms"
+    },
+    {
+      "raw": "4-5 black cardamoms",
+      "quantity": "4",
+      "unit": "",
+      "name": "-5 black cardamoms"
+    },
+    {
+      "raw": "½ tablespoon fennel seeds",
+      "quantity": "",
+      "unit": "",
+      "name": "½ tablespoon fennel seeds"
+    },
+    {
+      "raw": "1 blade of mace",
+      "quantity": "1",
+      "unit": "",
+      "name": "blade of mace"
+    },
+    {
+      "raw": "2 pieces of stone flower",
+      "quantity": "2",
+      "unit": "pieces",
+      "name": "of stone flower"
+    },
+    {
+      "raw": "¼ cup puffed lotus seeds",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ cup puffed lotus seeds"
+    },
+    {
+      "raw": "6-7 dried red chillies, stemmed",
+      "quantity": "6",
+      "unit": "",
+      "name": "-7 dried red chillies, stemmed"
+    },
+    {
+      "raw": "2 star anise",
+      "quantity": "2",
+      "unit": "",
+      "name": "star anise"
+    },
+    {
+      "raw": "½ teaspoon poppy seeds",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon poppy seeds"
+    },
+    {
+      "raw": "A small piece of nutmeg",
+      "quantity": "",
+      "unit": "",
+      "name": "A small piece of nutmeg"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "Mutton",
+      "quantity": "",
+      "unit": "",
+      "name": "Mutton"
+    },
+    {
+      "raw": "750 grams mutton, cut into 2-inch pieces on the bone",
+      "quantity": "750",
+      "unit": "grams",
+      "name": "mutton, cut into 2-inch pieces on the bone"
+    },
+    {
+      "raw": "1 cup mustard oil",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "mustard oil"
+    },
+    {
+      "raw": "4 large onions, sliced",
+      "quantity": "4",
+      "unit": "",
+      "name": "large onions, sliced"
+    },
+    {
+      "raw": "3-4 green cardamoms",
+      "quantity": "3",
+      "unit": "",
+      "name": "-4 green cardamoms"
+    },
+    {
+      "raw": "3-4 cloves",
+      "quantity": "3",
+      "unit": "",
+      "name": "-4 cloves"
+    },
+    {
+      "raw": "2 bay leaves",
+      "quantity": "2",
+      "unit": "",
+      "name": "bay leaves"
+    },
+    {
+      "raw": "1 inch cinnamon",
+      "quantity": "1",
+      "unit": "",
+      "name": "inch cinnamon"
+    },
+    {
+      "raw": "2 black cardamoms",
+      "quantity": "2",
+      "unit": "",
+      "name": "black cardamoms"
+    },
+    {
+      "raw": "1 star anise",
+      "quantity": "1",
+      "unit": "",
+      "name": "star anise"
+    },
+    {
+      "raw": "2 tablespoons Kashmiri red chilli powder",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "Kashmiri red chilli powder"
+    },
+    {
+      "raw": "1 tablespoon coriander powder",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "coriander powder"
+    },
+    {
+      "raw": "1 teaspoon cumin powder",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "cumin powder"
+    },
+    {
+      "raw": "¼ teaspoon turmeric powder",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon turmeric powder"
+    },
+    {
+      "raw": "2 tablespoons ginger-garlic paste",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "ginger-garlic paste"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "2-3 green chillies, slit",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 green chillies, slit"
+    },
+    {
+      "raw": "6-7 dried red chillies",
+      "quantity": "6",
+      "unit": "",
+      "name": "-7 dried red chillies"
+    },
+    {
+      "raw": "2 whole garlic pods",
+      "quantity": "2",
+      "unit": "",
+      "name": "whole garlic pods"
+    },
+    {
+      "raw": "Refined flour dough as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Refined flour dough as required"
+    },
+    {
+      "raw": "Fresh coriander sprigs for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Fresh coriander sprigs for garnish"
+    }
+  ],
+  "steps": [
+    "Heat a non-stick pan, add coriander seeds and cumin seeds, mix and dry roast for 30 seconds.",
+    "Add black peppercorns, cloves, green cardamoms, black cardamoms, fennel seeds, mace, stone flower, lotus seeds, dried red chillies and star anise, mix and sauté for 3-4 minutes or till fragrant.",
+    "Add poppy seeds and nutmeg, mix and sauté for 30 seconds. Transfer the mixture onto a plate and allow to cool.",
+    "Heat mustard oil in a small pan till it smokes. Set aside to cool down.",
+    "Transfer the roasted mixture into a grinder jar, add salt and grind to fine powder.",
+    "Take mutton in a bowl, add onions, green cardamoms, cloves, bay leaves, cinnamon, black cardamoms, star anise, Kashmiri red chilli powder, coriander powder, cumin powder, turmeric powder, 2 tablespoons roasted spice powder and ginger-garlic paste and mix well.",
+    "Add salt and ½ cup mustard oil and mix well. Set aside in a refrigerator to marinate for 6-8 hours.",
+    "Preheat the oven at 160⁰ C.",
+    "Add green chillies, dried red chillies and garlic pods and mix well.",
+    "Put ¼ cup mustard oil in an earthenware pot and rotate the pot so that the oil spreads all over the sides of the pot. add marinated mutton on top. Drizzle ¼ cup mustard oil on top.",
+    "Cover the pot with its lid and seal with refined flour dough, make a hole on one side for the steam to escape and place in the preheated oven.",
+    "Cook for 1 hour 15 minutes. Hold the pot with a cloth duster from both the sides and shake after every 10-15 minutes. Bring the pot out of the oven and let it rest for 10-15 minutes.",
+    "Garnish with coriander sprigs and serve hot in the pot itself."
+  ],
+  "tags": [
+    "Bay leaves",
+    "Black cardamoms",
+    "Black peppercorns",
+    "Cinnamon",
+    "Cloves",
+    "Coriander seeds",
+    "Cumin seeds",
+    "Dried red chillies",
+    "Ginger-garlic paste",
+    "Green cardamoms",
+    "Green chillies",
+    "Kashmiri red chilli powder",
+    "Lotus seeds",
+    "Mace",
+    "Mustard oil",
+    "Nutmeg",
+    "Onions",
+    "Star anise",
+    "Stone flower (dagad phool)",
+    "Mutton on the bone",
+    "Fennel seeds",
+    "Poppy seeds (khuskhus)"
+  ],
+  "scraped_at": "2026-04-22T20:10:05.3765551+05:30"
+}

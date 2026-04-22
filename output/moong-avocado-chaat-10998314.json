@@ -1,0 +1,123 @@
+{
+  "id": "moong-avocado-chaat-10998314",
+  "title": "Moong Avocado Chaat",
+  "url": "https://www.sanjeevkapoor.com/Recipe/moong-avocado-chaat-10998314",
+  "description": "A refreshing, protein-rich salad of blanched sprouted moong tossed with avocado, sweet potato, crunchy peanuts, and chana jor garam, finished with lemon and fresh coriander.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "15 Jan 2026",
+  "cuisine": "Indian",
+  "course": "Snack",
+  "prep_time": "20-25 minutes",
+  "cook_time": "5-10 minutes",
+  "servings": "4",
+  "taste": "Tangy",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Sprouted green gram (ankurit moong)",
+    "Avocado",
+    "Turmeric powder",
+    "Sweet potato",
+    "Onion",
+    "Tomato",
+    "Lemon juice",
+    "Roasted peanuts",
+    "Chana jor garam",
+    "Fresh coriander leaves"
+  ],
+  "ingredients": [
+    {
+      "raw": "1½ cups sprouted green gram (ankurit moong)",
+      "quantity": "1½",
+      "unit": "cups",
+      "name": "sprouted green gram"
+    },
+    {
+      "raw": "1 medium avocado",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium avocado"
+    },
+    {
+      "raw": "¼ teaspoon turmeric powder",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon turmeric powder"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "1 medium sweet potato, boiled and peeled",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium sweet potato, boiled and peeled"
+    },
+    {
+      "raw": "1 medium onion, chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium onion, chopped"
+    },
+    {
+      "raw": "1 small tomato, chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "small tomato, chopped"
+    },
+    {
+      "raw": "1 tablespoon lemon juice",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "lemon juice"
+    },
+    {
+      "raw": "¼ cup roasted peanuts",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ cup roasted peanuts"
+    },
+    {
+      "raw": "½ cup chana jor garam",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup chana jor garam"
+    },
+    {
+      "raw": "2 tablespoons chopped fresh coriander leaves",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "chopped fresh coriander leaves"
+    },
+    {
+      "raw": "Fresh coriander sprig for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Fresh coriander sprig for garnish"
+    }
+  ],
+  "steps": [
+    "Boil sufficient water in a deep non-stick pan, add turmeric powder and salt and mix well.",
+    "Add sprouted green gram and blanch for 4-5 minutes. Drain the water and allow to cool.",
+    "Cut sweet potato into 1 centimetre pieces. Halve avocado, remove the seed, scoop out the pulp and cut into 1 centimetre pieces.",
+    "Transfer blanched sprouted green gram into a bowl. Add avocado, sweet potato, onion, tomato, lemon juice, salt, roasted peanuts, chana jor garam and coriander leaves and mix well.",
+    "Transfer into a serving bowl, garnish with coriander sprig and serve."
+  ],
+  "tags": [
+    "Avocado",
+    "Fresh coriander leaves",
+    "Lemon juice",
+    "Onion",
+    "Roasted peanuts",
+    "Sprouted Green gram",
+    "Sweet potato",
+    "Tomato",
+    "Turmeric powder",
+    "Chana jor garam"
+  ],
+  "scraped_at": "2026-04-22T20:11:28.9554153+05:30"
+}

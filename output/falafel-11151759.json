@@ -1,0 +1,135 @@
+{
+  "id": "falafel-11151759",
+  "title": "Falafel",
+  "url": "https://www.sanjeevkapoor.com/Recipe/falafel-11151759",
+  "description": "Each bite into a falafel combines chickpeas, fresh herbs, and aromatic spices, creating the perfect balance of crunch on the outside and soft, fluffy goodness inside. Serve them in a wrap, pair them with creamy hummus, or enjoy them just as they are.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "05 Mar 2026",
+  "cuisine": "Middle Eastern",
+  "course": "Snack",
+  "prep_time": "8-10 hours",
+  "cook_time": "25-30 minutes",
+  "servings": "4",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Chickpeas",
+    "Black pepper powder",
+    "Cumin powder",
+    "Paprika powder",
+    "Lemon juice",
+    "Onion",
+    "Garlic",
+    "Fresh coriander leaves",
+    "Fresh parsley",
+    "White sesame seeds",
+    "Oil",
+    "Hummus"
+  ],
+  "ingredients": [
+    {
+      "raw": "250 grams soaked chickpeas",
+      "quantity": "250",
+      "unit": "grams",
+      "name": "soaked chickpeas"
+    },
+    {
+      "raw": "1 teaspoon salt",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "salt"
+    },
+    {
+      "raw": "1 teaspoon black pepper powder",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "black pepper powder"
+    },
+    {
+      "raw": "1 teaspoon cumin powder",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "cumin powder"
+    },
+    {
+      "raw": "¼ teaspoon paprika powder",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon paprika powder"
+    },
+    {
+      "raw": "½ tablespoon lemon juice",
+      "quantity": "",
+      "unit": "",
+      "name": "½ tablespoon lemon juice"
+    },
+    {
+      "raw": "1 small onion, roughly chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "small onion, roughly chopped"
+    },
+    {
+      "raw": "4-5 garlic cloves",
+      "quantity": "4",
+      "unit": "",
+      "name": "-5 garlic cloves"
+    },
+    {
+      "raw": "¼ cup roughly chopped fresh coriander leaves",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ cup roughly chopped fresh coriander leaves"
+    },
+    {
+      "raw": "¼ cup roughly chopped fresh parsley leaves",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ cup roughly chopped fresh parsley leaves"
+    },
+    {
+      "raw": "2 tablespoons white sesame seeds",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "white sesame seeds"
+    },
+    {
+      "raw": "Oil to spray",
+      "quantity": "",
+      "unit": "",
+      "name": "Oil to spray"
+    },
+    {
+      "raw": "Hummus / your choice of dip to serve",
+      "quantity": "",
+      "unit": "",
+      "name": "Hummus / your choice of dip to serve"
+    }
+  ],
+  "steps": [
+    "Transfer chickpeas into a food processor jar, add salt, black pepper powder, cumin powder, paprika powder, lemon juice, onion, garlic, coriander leaves and parsley and process into coarse mixture.",
+    "Transfer the mixture into a bowl, add sesame seeds and mix well. Cover and refrigerate for 30-40 minutes.",
+    "Preheat the air fryer to 180° C for 2-3 minutes.",
+    "Divide the mixture into equal portions and roll each portion into a ball. Flatten each ball slightly to make a falafel.",
+    "Spray some oil on air fryer basket and arrange the falafels in a single layer in it.",
+    "Spray some oil on top, fit the basket into the air fryer and air fry for 25 minutes.",
+    "Bring the fryer out, arrange the falafels in a serving bowl and serve with hummus or your choice of dip."
+  ],
+  "tags": [
+    "Black pepper powder",
+    "Cumin powder",
+    "Fresh coriander leaves",
+    "Fresh parsley",
+    "Garlic",
+    "Hummus",
+    "Lemon juice",
+    "Oil",
+    "Onion",
+    "Paprika powder",
+    "White sesame seeds",
+    "Chickpeas"
+  ],
+  "scraped_at": "2026-04-22T20:07:32.4712794+05:30"
+}

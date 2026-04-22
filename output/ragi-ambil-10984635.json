@@ -1,0 +1,89 @@
+{
+  "id": "ragi-ambil-10984635",
+  "title": "Ragi Ambil",
+  "url": "https://www.sanjeevkapoor.com/Recipe/ragi-ambil-10984635",
+  "description": "Not every summer drink has to be fancy, and ‘Ragi Ambil’ is here to prove it! A traditional thirst quencher from Karnataka, it is a traditional summer drink from Karnataka.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "12 Jan 2026",
+  "cuisine": "Karnataka",
+  "course": "Beverages",
+  "prep_time": "8-10 hours",
+  "cook_time": "5-10 minutes",
+  "servings": "2",
+  "taste": "Spicy",
+  "cooking_level": "",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Finger millet (ragi) flour",
+    "Yogurt",
+    "Salt",
+    "Green chillies",
+    "Ginger",
+    "Onion",
+    "Fresh coriander leaves"
+  ],
+  "ingredients": [
+    {
+      "raw": "½ cup finger millet (ragi) flour",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup finger millet  flour"
+    },
+    {
+      "raw": "¼ cup yogurt",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ cup yogurt"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "2 green chillies, finely chopped",
+      "quantity": "2",
+      "unit": "",
+      "name": "green chillies, finely chopped"
+    },
+    {
+      "raw": "1 inch ginger, finely chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "inch ginger, finely chopped"
+    },
+    {
+      "raw": "1 medium onion, finely chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium onion, finely chopped"
+    },
+    {
+      "raw": "2-3 tablespoons finely chopped fresh coriander leaves",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons finely chopped fresh coriander leaves"
+    }
+  ],
+  "steps": [
+    "Take finger millet flour in a pan, add 2 cups water and mix well.",
+    "Cook the mixture on low heat for 4-5 minutes or till the mixture is thick. Transfer the cooked mixture onto a plate, spread it and allow to cool.",
+    "Pour 3 cups water in an earthen pot.",
+    "Dip your fingers in a bowl of water and divide the ragi mixture into equal portions. Roll into balls and add to the earthen pot. Cover and set aside to ferment overnight or for 8-10 hours.",
+    "Discard the scum from the fermented mixture and churn it thoroughly.",
+    "Add yogurt, salt, green chillies, ginger, onion and coriander leaves and mix well.",
+    "Pour into individual serving glasses and serve."
+  ],
+  "tags": [
+    "Fresh coriander leaves",
+    "Ginger",
+    "Green chillies",
+    "Onion",
+    "Salt",
+    "Yogurt",
+    "Finger millet (ragi) flour"
+  ],
+  "scraped_at": "2026-04-22T20:14:29.3074632+05:30"
+}

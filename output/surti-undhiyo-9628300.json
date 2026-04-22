@@ -1,0 +1,282 @@
+{
+  "id": "surti-undhiyo-9628300",
+  "title": "Surti Undhiyo",
+  "url": "https://www.sanjeevkapoor.com/Recipe/surti-undhiyo-9628300",
+  "description": "A very special and most-awaited winter delicacy made with the season’s best produce. A wholesome, vegetarian main course dish, is literally the identity of Gujarat.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "05 Dec 2025",
+  "cuisine": "Gujarati",
+  "course": "Main course vegetarian",
+  "prep_time": "35-40 minutes",
+  "cook_time": "45-50 minutes",
+  "servings": "",
+  "taste": "Spicy",
+  "cooking_level": "Moderate",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Small brinjals",
+    "Raw bananas",
+    "Sweet potatoes",
+    "Potato",
+    "Purple yam",
+    "Surti paadi",
+    "Ivy gourd (tindora)",
+    "Fresh pigeon peas (toovar dana)",
+    "Green garlic with stalks",
+    "Scraped fresh coconut",
+    "Ginger-green chilli paste",
+    "Turmeric powder",
+    "Gram flour",
+    "Whole wheat flour",
+    "Fresh fenugreek leaves",
+    "Coriander powder",
+    "Red chilli powder",
+    "Baking soda",
+    "Asafoetida",
+    "Jaggery",
+    "Yogurt",
+    "White sesame seeds",
+    "Oil"
+  ],
+  "ingredients": [
+    {
+      "raw": "4-5 small brinjals",
+      "quantity": "4",
+      "unit": "",
+      "name": "-5 small brinjals"
+    },
+    {
+      "raw": "2 raw bananas",
+      "quantity": "2",
+      "unit": "",
+      "name": "raw bananas"
+    },
+    {
+      "raw": "1 large sweet potato, washed and cleaned",
+      "quantity": "1",
+      "unit": "",
+      "name": "large sweet potato, washed and cleaned"
+    },
+    {
+      "raw": "2 medium potatoes, peeled",
+      "quantity": "2",
+      "unit": "",
+      "name": "medium potatoes, peeled"
+    },
+    {
+      "raw": "350 grams purple yam, peeled",
+      "quantity": "350",
+      "unit": "grams",
+      "name": "purple yam, peeled"
+    },
+    {
+      "raw": "150 grams surti papdi, stringed and halved vertically",
+      "quantity": "150",
+      "unit": "grams",
+      "name": "surti papdi, stringed and halved vertically"
+    },
+    {
+      "raw": "150 grams ivy gourd (tendli), quartered vertically",
+      "quantity": "150",
+      "unit": "grams",
+      "name": "ivy gourd , quartered vertically"
+    },
+    {
+      "raw": "½ cup shelled fresh pigeon peas (toovar dana)",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup shelled fresh pigeon peas"
+    },
+    {
+      "raw": "½ cup oil",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup oil"
+    },
+    {
+      "raw": "Masala",
+      "quantity": "",
+      "unit": "",
+      "name": "Masala"
+    },
+    {
+      "raw": "2 cups finely chopped green garlic with the stalks",
+      "quantity": "2",
+      "unit": "cups",
+      "name": "finely chopped green garlic with the stalks"
+    },
+    {
+      "raw": "1½ cups scraped fresh coconut",
+      "quantity": "1½",
+      "unit": "cups",
+      "name": "scraped fresh coconut"
+    },
+    {
+      "raw": "2½ tablespoons ginger-green chilli paste",
+      "quantity": "2½",
+      "unit": "tablespoons",
+      "name": "ginger-green chilli paste"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "½ teaspoon turmeric powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon turmeric powder"
+    },
+    {
+      "raw": "Muthia",
+      "quantity": "",
+      "unit": "",
+      "name": "Muthia"
+    },
+    {
+      "raw": "1 cup gram flour",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "gram flour"
+    },
+    {
+      "raw": "½ cup whole wheat flour",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup whole wheat flour"
+    },
+    {
+      "raw": "1½ cups chopped fresh fenugreek leaves",
+      "quantity": "1½",
+      "unit": "cups",
+      "name": "chopped fresh fenugreek leaves"
+    },
+    {
+      "raw": "1 teaspoon coriander powder",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "coriander powder"
+    },
+    {
+      "raw": "1 teaspoon red chilli powder",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "red chilli powder"
+    },
+    {
+      "raw": "¼ teaspoon turmeric powder",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon turmeric powder"
+    },
+    {
+      "raw": "A pinch of baking soda",
+      "quantity": "",
+      "unit": "",
+      "name": "A pinch of baking soda"
+    },
+    {
+      "raw": "¼ teaspoon asafoetida (hing)",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon asafoetida"
+    },
+    {
+      "raw": "1 tablespoon ginger-green chilli paste",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "ginger-green chilli paste"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "1 tablespoon chopped jaggery",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "chopped jaggery"
+    },
+    {
+      "raw": "3 tablespoons yogurt",
+      "quantity": "3",
+      "unit": "tablespoons",
+      "name": "yogurt"
+    },
+    {
+      "raw": "1½ tablespoons oil + for deep frying",
+      "quantity": "1½",
+      "unit": "tablespoons",
+      "name": "oil + for deep frying"
+    },
+    {
+      "raw": "2 teaspoons white sesame seeds",
+      "quantity": "2",
+      "unit": "teaspoons",
+      "name": "white sesame seeds"
+    },
+    {
+      "raw": "To serve",
+      "quantity": "",
+      "unit": "",
+      "name": "To serve"
+    },
+    {
+      "raw": "Shrikhand as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Shrikhand as required"
+    },
+    {
+      "raw": "Puris as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Puris as required"
+    }
+  ],
+  "steps": [
+    "To make muthias, take gram flour in a large bowl, add whole wheat flour, fenugreek leaves, coriander powder, red chilli powder, turmeric powder, baking soda, asafoetida, ginger-green chilli paste, salt, jaggery, yogurt, oil, white sesame seeds and ⅓ cup water and knead into a stiff dough. Cover with a damp muslin cloth and set aside for 5-10 minutes.",
+    "Divide the dough into small equal portions and shape each portion into oval shaped muthias.",
+    "Heat sufficient oil in a kadai. Gently slide in the muthias in the hot oil and deep-fry on medium heat till golden brown and crisp. Drain on an absorbent paper.",
+    "Trim top of the brinjals, make crisscross slits without cutting through. Trim two ends of the raw bananas and cut into 1 inch pieces. And make crisscross slits on each piece without cutting through.",
+    "Trim two ends of sweet potato, cut into thick roundels and halve each of them. Prick each half with a fork.",
+    "Halve potatoes and prick each half with a fork.",
+    "Cut purple yam and cut into 1 inch pieces and prick each piece all over with a fork.",
+    "To make the masala, take green garlic in a parat, add coconut, ginger-green chilli paste and salt and mix well. Add turmeric powder and mix well.",
+    "Stuff this masala into the brinjal slits and raw banana slits. Add potatoes, purple yam, sweet potatoes, surti papdis and ivy gourds and mix. Add fresh pigeon peas and mix till everything well.",
+    "Heat ½ cup of the hot oil into a wide and deep non-stick pan. Add the vegetables and mix well. Adjust salt and mix. Cover and cook on medium heat for 20-25 minutes, stirring every few minutes.",
+    "Add the muthias and mix well. Cover again and continue to cook on medium heat for 10-15 minutes.",
+    "Transfer the undhiyo into a serving bowl, serve hot with shrikhand and puris kept on a plate."
+  ],
+  "tags": [
+    "Asafoetida",
+    "Baking soda",
+    "Coriander powder",
+    "Ginger-green chilli paste",
+    "Jaggery (gur)",
+    "Oil",
+    "Potatoes",
+    "Purple Yam (kand)",
+    "Raw bananas",
+    "Red chilli powder",
+    "Small brinjals",
+    "Surti papdi",
+    "Sweet potato",
+    "Turmeric powder",
+    "Yogurt",
+    "Gram flour",
+    "Whole wheat flour",
+    "Scraped fresh coconut",
+    "Fresh fenugreek leaves",
+    "Ivy gourd (tendli)",
+    "Fresh pigeon peas (taza toovar dana)",
+    "Green garlic pods with stalks",
+    "White sesame seeds (til)"
+  ],
+  "scraped_at": "2026-04-22T20:15:13.8854958+05:30"
+}

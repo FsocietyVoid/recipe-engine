@@ -1,0 +1,95 @@
+{
+  "id": "kaddu-halwa-10912091",
+  "title": "Kaddu Halwa",
+  "url": "https://www.sanjeevkapoor.com/Recipe/kaddu-halwa-10912091",
+  "description": "Let the rich flavours of kaddu ka halwa be your go to mithai. You can have it guilt free as it has jaggery adding its sweetness and low fat milk giving it a lovely texture.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "15 Dec 2025",
+  "cuisine": "Indian",
+  "course": "Mithai",
+  "prep_time": "10-15 minutes",
+  "cook_time": "15-20 minutes",
+  "servings": "4",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Red pumpkin",
+    "Ghee",
+    "Low fat milk",
+    "Green cardamom powder",
+    "Jaggery",
+    "Cashewnuts",
+    "Almonds",
+    "Pistachios"
+  ],
+  "ingredients": [
+    {
+      "raw": "2 cups grated red pumpkin (kaddu)",
+      "quantity": "2",
+      "unit": "cups",
+      "name": "grated red pumpkin"
+    },
+    {
+      "raw": "2 tablespoons ghee",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "ghee"
+    },
+    {
+      "raw": "1½ cups low fat milk",
+      "quantity": "1½",
+      "unit": "cups",
+      "name": "low fat milk"
+    },
+    {
+      "raw": "½ teaspoon green cardamom powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon green cardamom powder"
+    },
+    {
+      "raw": "½ cup chopped jaggery",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup chopped jaggery"
+    },
+    {
+      "raw": "2-3 tablespoons chopped cashewnuts + to garnish",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons chopped cashewnuts + to garnish"
+    },
+    {
+      "raw": "2-3 tablespoons slivered almonds",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons slivered almonds"
+    },
+    {
+      "raw": "2-3 tablespoons blanched, peeled and slivered pistachios + to garnish",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons blanched, peeled and slivered pistachios + to garnish"
+    }
+  ],
+  "steps": [
+    "Heat ghee in a non-stick kadai, add pumpkin and saute for 8-10 minutes on medium heat.",
+    "Add milk, mix well, cover and cook for 5-6 minutes more.",
+    "Add green cardamom powder and jaggery and mix well till jaggery dissolves.",
+    "Add cashewnuts, almonds and pistachios and mix well.",
+    "Transfer into individual small bowls, garnish with cashewnuts, pistachios and serve."
+  ],
+  "tags": [
+    "Almonds",
+    "Cashewnuts",
+    "Ghee",
+    "Green cardamom powder",
+    "Low fat milk",
+    "Pistachios",
+    "Jaggery",
+    "Red pumpkin"
+  ],
+  "scraped_at": "2026-04-22T20:08:59.8120258+05:30"
+}

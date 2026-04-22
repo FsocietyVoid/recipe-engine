@@ -1,0 +1,307 @@
+{
+  "id": "sodyachi-khichadi-10915108",
+  "title": "Sodyachi Khichadi",
+  "url": "https://www.sanjeevkapoor.com/Recipe/sodyachi-khichadi-10915108",
+  "description": "Discover the magic of Sodyachi Khichadi, a classic dish from the CKP community of Maharashtra. A powerhouse of flavour the taste will linger on and on.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "17 Dec 2025",
+  "cuisine": "Maharashtrian",
+  "course": "Rice",
+  "prep_time": "45-50 minutes",
+  "cook_time": "50-55 minutes",
+  "servings": "4",
+  "taste": "Sspicy",
+  "cooking_level": "Easy",
+  "diet_type": "Non vegetarian",
+  "main_ingredients": [
+    "Dried prawns (sodya)",
+    "Ambe mohor rice",
+    "Coriander seeds",
+    "Fennel seeds",
+    "Ginger",
+    "Green chilli",
+    "Fresh coriander leaves",
+    "Onion",
+    "Garlic",
+    "Cinnamon",
+    "Cloves",
+    "Black peppercorns",
+    "Red chilli powder",
+    "Turmeric powder",
+    "Tamarind pulp",
+    "Bay leaf",
+    "Green cardamom",
+    "Coconut milk",
+    "Jaggery",
+    "Ghee"
+  ],
+  "ingredients": [
+    {
+      "raw": "¾ cup dried jumbo prawns (sode)",
+      "quantity": "",
+      "unit": "",
+      "name": "¾ cup dried jumbo prawns"
+    },
+    {
+      "raw": "1½ cups ambemohor rice, soaked for 30 minutes and drained",
+      "quantity": "1½",
+      "unit": "cups",
+      "name": "ambemohor rice, soaked for 30 minutes and drained"
+    },
+    {
+      "raw": "1 tablespoon oil",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "oil"
+    },
+    {
+      "raw": "Masala Paste",
+      "quantity": "",
+      "unit": "",
+      "name": "Masala Paste"
+    },
+    {
+      "raw": "1 tablespoon coriander seeds",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "coriander seeds"
+    },
+    {
+      "raw": "¼ tablespoon fennel seeds (saunf)",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ tablespoon fennel seeds"
+    },
+    {
+      "raw": "1 inch ginger, roughly chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "inch ginger, roughly chopped"
+    },
+    {
+      "raw": "1 green chilli, broken",
+      "quantity": "1",
+      "unit": "",
+      "name": "green chilli, broken"
+    },
+    {
+      "raw": "8-10 fresh coriander sprigs",
+      "quantity": "8",
+      "unit": "",
+      "name": "-10 fresh coriander sprigs"
+    },
+    {
+      "raw": "½ medium onion, roughly chopped",
+      "quantity": "",
+      "unit": "",
+      "name": "½ medium onion, roughly chopped"
+    },
+    {
+      "raw": "10-12 garlic cloves",
+      "quantity": "10",
+      "unit": "",
+      "name": "-12 garlic cloves"
+    },
+    {
+      "raw": "1 inch cinnamon",
+      "quantity": "1",
+      "unit": "",
+      "name": "inch cinnamon"
+    },
+    {
+      "raw": "2-3 cloves",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 cloves"
+    },
+    {
+      "raw": "2-3 black peppercorns",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 black peppercorns"
+    },
+    {
+      "raw": "Sode marination",
+      "quantity": "",
+      "unit": "",
+      "name": "Sode marination"
+    },
+    {
+      "raw": "½ teaspoon red chilli powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon red chilli powder"
+    },
+    {
+      "raw": "¼ teaspoon turmeric powder",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon turmeric powder"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "1½ tablespoons tamarind pulp",
+      "quantity": "1½",
+      "unit": "tablespoons",
+      "name": "tamarind pulp"
+    },
+    {
+      "raw": "Sode tempering",
+      "quantity": "",
+      "unit": "",
+      "name": "Sode tempering"
+    },
+    {
+      "raw": "2-3 tablespoons oil",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons oil"
+    },
+    {
+      "raw": "4-5 garlic cloves, crushed",
+      "quantity": "4",
+      "unit": "",
+      "name": "-5 garlic cloves, crushed"
+    },
+    {
+      "raw": "Rice tempering",
+      "quantity": "",
+      "unit": "",
+      "name": "Rice tempering"
+    },
+    {
+      "raw": "2-3 tablespoons oil",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons oil"
+    },
+    {
+      "raw": "1 bay leaf",
+      "quantity": "1",
+      "unit": "",
+      "name": "bay leaf"
+    },
+    {
+      "raw": "2-3 cloves",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 cloves"
+    },
+    {
+      "raw": "1 inch cinnamon",
+      "quantity": "1",
+      "unit": "",
+      "name": "inch cinnamon"
+    },
+    {
+      "raw": "2-3 black peppercorns",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 black peppercorns"
+    },
+    {
+      "raw": "1 green cardamom",
+      "quantity": "1",
+      "unit": "",
+      "name": "green cardamom"
+    },
+    {
+      "raw": "1 medium onion, chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium onion, chopped"
+    },
+    {
+      "raw": "½ teaspoon turmeric powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon turmeric powder"
+    },
+    {
+      "raw": "1 teaspoon red chilli powder",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "red chilli powder"
+    },
+    {
+      "raw": "3 cups thin coconut milk",
+      "quantity": "3",
+      "unit": "cups",
+      "name": "thin coconut milk"
+    },
+    {
+      "raw": "½ tablespoon chopped jaggery",
+      "quantity": "",
+      "unit": "",
+      "name": "½ tablespoon chopped jaggery"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "3 tablespoons ghee + to drizzle",
+      "quantity": "3",
+      "unit": "tablespoons",
+      "name": "ghee + to drizzle"
+    },
+    {
+      "raw": "2-3 tablespoons chopped fresh coriander leaves",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons chopped fresh coriander leaves"
+    },
+    {
+      "raw": "1 fresh coriander sprig to garnish",
+      "quantity": "1",
+      "unit": "",
+      "name": "fresh coriander sprig to garnish"
+    }
+  ],
+  "steps": [
+    "Reserve ¼ cup dried jumbo prawns in a bowl. Take the remaining prawns in another bowl, wash them well, add sufficient water and soak for 10-15 minutes.",
+    "To prepare the masala paste, put coriander seeds in a grinder jar, add fennel seeds, ginger, green chilli, coriander sprigs, onion, garlic, cinnamon, cloves, black peppercorns and ½ cup water and grind to fine paste.",
+    "Drain water from dried prawns and transfer into yet another bowl. Add turmeric powder, red chilli powder salt and tamarind pulp and mix well.",
+    "Heat 1 tablespoon oil in a non-stick pan, add reserved dried prawns and sauté for 5-6 minutes or till crisp. Allow to cool and transfer in a grinder jar. Grind to fine powder",
+    "To temper the soaked prawns, heat 2-3 tablespoons oil in a non-stick pan. Add garlic and sauté till golden brown. Add marinated prawns, ¼ cup water and cook on medium heat for 6-8 minutes.",
+    "To make the tempering of rice, heat 2-3 tablespoons oil in a deep non-stick pan. Add bay leaf, cloves, cinnamon, black peppercorns and green cardamom and sauté till fragrant. Add onion and sauté till golden brown.",
+    "Add the ground masala paste and sauté for 5-6 minutes or till oil separates.",
+    "Add turmeric powder and red chilli powder and mix well. Add drained rice and sauté for 2-3 minutes.",
+    "Add coconut milk and mix well. Once the mixture comes to a boil, add jaggery, salt and dried prawn powder and mix well.",
+    "Once the moisture dries up, switch off the heat for 5 minutes.",
+    "Switch on the heat, add the cooked dried prawns and mix well.",
+    "Drizzle 2 tablespoons ghee, cover and cook for 5-6 minutes on medium heat.",
+    "Sprinkle coriander leaves, drizzle 1 tablespoon ghee, cover and cook for 5-6 minutes more.",
+    "Transfer into a serving plate, drizzle some more ghee, garnish with a coriander sprig and serve hot."
+  ],
+  "tags": [
+    "Bay leaf",
+    "Black peppercorns",
+    "Cinnamon",
+    "Cloves",
+    "Coriander seeds",
+    "Fresh coriander leaves",
+    "Garlic",
+    "Ghee",
+    "Ginger",
+    "Green cardamom",
+    "Green chilli",
+    "Onion",
+    "Red chilli powder",
+    "Tamarind pulp",
+    "Thin coconut milk",
+    "Turmeric powder",
+    "Fennel seeds",
+    "Jaggery",
+    "Ambe mohor rice"
+  ],
+  "scraped_at": "2026-04-22T20:15:27.3785795+05:30"
+}

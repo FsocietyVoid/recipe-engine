@@ -1,0 +1,103 @@
+{
+  "id": "chicken-with-bamboo-shoot-10962218",
+  "title": "Chicken With Bamboo Shoot",
+  "url": "https://www.sanjeevkapoor.com/Recipe/chicken-with-bamboo-shoot-10962218",
+  "description": "This dish beautifully features tender chicken pieces, slow-cooked with tinned bamboo shoots that infuse the curry with an earthy, slightly tangy flavour.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "05 Jan 2026",
+  "cuisine": "Assam",
+  "course": "Main course chicken",
+  "prep_time": "10-15 minutes",
+  "cook_time": "25-30 minutes",
+  "servings": "4",
+  "taste": "Spicy",
+  "cooking_level": "Easy",
+  "diet_type": "Non vegetarian",
+  "main_ingredients": [
+    "Chicken on the bone",
+    "Tinned bamboo shoots",
+    "Mustard oil",
+    "Onion",
+    "Dried red chilli",
+    "Garlic",
+    "Tomato",
+    "Bhoot jolokia chilli",
+    "Fresh coriander sprig"
+  ],
+  "ingredients": [
+    {
+      "raw": "750 grams chicken, cut into 2 inch pieces on the bone",
+      "quantity": "750",
+      "unit": "grams",
+      "name": "chicken, cut into 2 inch pieces on the bone"
+    },
+    {
+      "raw": "100 grams tinned bamboo shoots",
+      "quantity": "100",
+      "unit": "grams",
+      "name": "tinned bamboo shoots"
+    },
+    {
+      "raw": "2-3 tablespoons mustard oil",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons mustard oil"
+    },
+    {
+      "raw": "1 large onion, sliced",
+      "quantity": "1",
+      "unit": "",
+      "name": "large onion, sliced"
+    },
+    {
+      "raw": "1 tablespoon crushed dried red chilli-garlic",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "crushed dried red chilli-garlic"
+    },
+    {
+      "raw": "1 medium tomato, chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium tomato, chopped"
+    },
+    {
+      "raw": "1 dried bhoot jolokia chilli, broken into pieces",
+      "quantity": "1",
+      "unit": "",
+      "name": "dried bhoot jolokia chilli, broken into pieces"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "Fresh coriander sprig for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Fresh coriander sprig for garnish"
+    }
+  ],
+  "steps": [
+    "Thickly slice the bamboo shoots.",
+    "Heat mustard oil in a deep-pan till it begins to smoke. Cool slightly, add onion and sauté till onion turns golden brown.",
+    "Add crushed red chilli-garlic mixture, mix and sauté for 1 minute. Add tomato, mix and cook till pulpy.",
+    "Add chicken, mix and sear on high heat for 4-5 minutes.",
+    "Add 1½ cups water, bhoot jolokia chilli, salt and bamboo shoots and mix well. Cover and cook on medium heat for 8-10 minutes",
+    "Transfer into a serving vessel, garnish with coriander sprig and serve hot."
+  ],
+  "tags": [
+    "Bamboo shoots",
+    "Chicken on the bone",
+    "Dried red chilli",
+    "Fresh coriander sprigs",
+    "Garlic",
+    "Mustard oil",
+    "Onion",
+    "Tomato"
+  ],
+  "scraped_at": "2026-04-22T20:11:11.7261588+05:30"
+}

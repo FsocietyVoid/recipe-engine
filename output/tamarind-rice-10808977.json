@@ -1,0 +1,145 @@
+{
+  "id": "tamarind-rice-10808977",
+  "title": "Tamarind Rice",
+  "url": "https://www.sanjeevkapoor.com/Recipe/tamarind-rice-10808977",
+  "description": "Tamarind rice, also known by various names such as Puliyogare, Pulihora, or Puliyodharai, is a classic rice dish from South India. Its tangy and spicy and highly flavoured.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "08 Dec 2025",
+  "cuisine": "South Indian",
+  "course": "Rice",
+  "prep_time": "30-35 minutes",
+  "cook_time": "30-35 minutes",
+  "servings": "4",
+  "taste": "Tangy",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Cooked rice",
+    "Tamarind pulp",
+    "Sesame oil",
+    "Mustard seeds",
+    "Asafoetida",
+    "Raw peanut",
+    "Dried red chillies",
+    "Split Bengal gram",
+    "Curry leaves",
+    "Turmeric powder",
+    "Jaggery"
+  ],
+  "ingredients": [
+    {
+      "raw": "3 cups cooked rice",
+      "quantity": "3",
+      "unit": "cups",
+      "name": "cooked rice"
+    },
+    {
+      "raw": "¼ cup tamarind pulp",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ cup tamarind pulp"
+    },
+    {
+      "raw": "100 millilitres sesame oil",
+      "quantity": "100",
+      "unit": "",
+      "name": "millilitres sesame oil"
+    },
+    {
+      "raw": "1 teaspoon mustard seeds",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "mustard seeds"
+    },
+    {
+      "raw": "½ teaspoon asafoetida (hing)",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon asafoetida"
+    },
+    {
+      "raw": "¼ cup raw peanuts",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ cup raw peanuts"
+    },
+    {
+      "raw": "8 dried red chillies",
+      "quantity": "8",
+      "unit": "",
+      "name": "dried red chillies"
+    },
+    {
+      "raw": "3 tablespoons split Bengal gram (chana dal)",
+      "quantity": "3",
+      "unit": "tablespoons",
+      "name": "split Bengal gram"
+    },
+    {
+      "raw": "10-15 curry leaves",
+      "quantity": "10",
+      "unit": "",
+      "name": "-15 curry leaves"
+    },
+    {
+      "raw": "½ teaspoon turmeric powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon turmeric powder"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "1 teaspoon chopped jaggery",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "chopped jaggery"
+    },
+    {
+      "raw": "Oil for deep frying",
+      "quantity": "",
+      "unit": "",
+      "name": "Oil for deep frying"
+    },
+    {
+      "raw": "4-6 appalams",
+      "quantity": "4",
+      "unit": "",
+      "name": "-6 appalams"
+    },
+    {
+      "raw": "Fried curry leaves for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Fried curry leaves for garnish"
+    }
+  ],
+  "steps": [
+    "Heat sesame oil in a non-stick pan, add mustard seeds and once they start to splutter, add asafoetida and raw peanuts and sauté for 2-3 minutes.",
+    "Break red chillies and add to the pan. Add split Bengal gram, mix and sauté on low heat for 2-3 minutes.",
+    "Add curry leaves and turmeric powder and mix well. Add tamarind pulp and 1¼ cups water and mix well.",
+    "Add salt and jaggery and mix well. Reduce the heat and cook till the mixture is thick and oil surfaces.",
+    "Take a little rice in a bowl, add some tamarind mixture and mix well with a light hand. Add some more rice and some more tamarind mixture and mix well.",
+    "Heat sufficient oil in a kadai. Deep-fry the appalams and drain on absorbent paper.",
+    "Transfer the rice into a serving plate, garnish with fried curry leaves and serve with fried appalams."
+  ],
+  "tags": [
+    "Asafoetida",
+    "Cooked rice",
+    "Curry leaves",
+    "Dried red chillies",
+    "Mustard seeds",
+    "Raw peanuts",
+    "Sesame oil (til oil)",
+    "Split Bengal gram (chana dal)",
+    "Tamarind pulp",
+    "Turmeric powder",
+    "Jaggery"
+  ],
+  "scraped_at": "2026-04-22T20:10:26.611653+05:30"
+}

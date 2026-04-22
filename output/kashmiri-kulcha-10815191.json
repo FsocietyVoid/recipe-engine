@@ -1,0 +1,116 @@
+{
+  "id": "kashmiri-kulcha-10815191",
+  "title": "Kashmiri Kulcha",
+  "url": "https://www.sanjeevkapoor.com/Recipe/kashmiri-kulcha-10815191",
+  "description": "Unlike the usual soft kulcha that we eat at restaurant along with some sabzi, this Kashmiri Kulcha topped with sesame seeds is crisp, hard with flaky biscuit like texture and often served at tea-time with Noon chai or pink tea.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "27 Nov 2025",
+  "cuisine": "Kashmiri",
+  "course": "Breads",
+  "prep_time": "1-2 hours",
+  "cook_time": "10-15 minutes",
+  "servings": "4",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Non vegetarian",
+  "main_ingredients": [
+    "Refined flour",
+    "Eggs",
+    "Castor sugar",
+    "Melted ghee",
+    "Green cardamom poweder",
+    "Salt",
+    "Baking powder",
+    "Instant dried yeast",
+    "White sesame seeds"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 cup refined flour (maida)",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "refined flour"
+    },
+    {
+      "raw": "1 egg",
+      "quantity": "1",
+      "unit": "",
+      "name": "egg"
+    },
+    {
+      "raw": "¼ cup castor sugar",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ cup castor sugar"
+    },
+    {
+      "raw": "½ cup melted ghee",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup melted ghee"
+    },
+    {
+      "raw": "½ teaspoon green cardamom powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon green cardamom powder"
+    },
+    {
+      "raw": "¼ teaspoon salt",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon salt"
+    },
+    {
+      "raw": "¼ teaspoon baking powder",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon baking powder"
+    },
+    {
+      "raw": "½ teaspoon instant dried yeast",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon instant dried yeast"
+    },
+    {
+      "raw": "Egg yolk for brushing",
+      "quantity": "",
+      "unit": "",
+      "name": "Egg yolk for brushing"
+    },
+    {
+      "raw": "White sesame seeds to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "White sesame seeds to sprinkle"
+    },
+    {
+      "raw": "Tea for serving",
+      "quantity": "",
+      "unit": "",
+      "name": "Tea for serving"
+    }
+  ],
+  "steps": [
+    "Break egg into a bowl, add castor sugar and mix well till sugar dissolves. Add ghee and mix well.",
+    "Sift refined flour, cardamom powder, salt, baking powder and yeast together into the egg mixture. Knead to form soft dough. Cover and set aside to prove for 1 hour or till it doubles in volume.",
+    "Preheat oven to 220⁰ C.",
+    "Divide the dough in 8 equal portions and flatten them slightly. Arrange them on a baking tray, brush egg yolk and sprinkle sesame seeds on top.",
+    "Keep the tray in the preheated oven and bake for 10-15 minutes. Allow to cool completely.",
+    "Arrange them in a serving basket and serve with tea."
+  ],
+  "tags": [
+    "Baking powder",
+    "Eggs",
+    "Green cardamom powder",
+    "Salt",
+    "White sesame seeds",
+    "Refined flour",
+    "Castor sugar",
+    "Melted ghee",
+    "Instant yeast"
+  ],
+  "scraped_at": "2026-04-22T20:15:52.3514348+05:30"
+}

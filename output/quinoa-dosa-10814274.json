@@ -1,0 +1,99 @@
+{
+  "id": "quinoa-dosa-10814274",
+  "title": "Quinoa Dosa",
+  "url": "https://www.sanjeevkapoor.com/Recipe/quinoa-dosa-10814274",
+  "description": "Here we bring you a healthy twist to dosa with 'Quinoa'. Experience the crispy goodness packed with the wholesome benefits of quinoa that everyone will surely love! Serve it with coconut chutney and tomato chutney to get a wholesome breakfast snack.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "27 Nov 2025",
+  "cuisine": "Indian",
+  "course": "Snack",
+  "prep_time": "10-12 hours",
+  "cook_time": "35-40 minutes",
+  "servings": "4",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Quinoa",
+    "Split skinless black gram (dhuli urad dal)",
+    "Split pigeon peas (tuvar dal)",
+    "Split Bengal gram (chana dal)",
+    "Fenugreek seeds (methi dana)",
+    "Salt",
+    "Oil"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 cup quinoa, soaked for 3-4 hours and drained",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "quinoa, soaked for 3-4 hours and drained"
+    },
+    {
+      "raw": "½ cup split skinless black gram (dhuli urad dal), soaked for 3-4 hours and drained",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup split skinless black gram , soaked for 3-4 hours and drained"
+    },
+    {
+      "raw": "1 tablespoon split pigeon peas (toovar dal), soaked for 3-4 hours and drained",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "split pigeon peas , soaked for 3-4 hours and drained"
+    },
+    {
+      "raw": "2 tablespoons split Bengal gram (chana dal), soaked for 3-4 hours and drained",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "split Bengal gram , soaked for 3-4 hours and drained"
+    },
+    {
+      "raw": "½ teaspoon fenugreek seeds, soaked for 3-4 hours and drained",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon fenugreek seeds, soaked for 3-4 hours and drained"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "Oil spray for cooking",
+      "quantity": "",
+      "unit": "",
+      "name": "Oil spray for cooking"
+    },
+    {
+      "raw": "Tomato chutney for serving",
+      "quantity": "",
+      "unit": "",
+      "name": "Tomato chutney for serving"
+    },
+    {
+      "raw": "Coconut chutney for serving",
+      "quantity": "",
+      "unit": "",
+      "name": "Coconut chutney for serving"
+    }
+  ],
+  "steps": [
+    "Put quinoa in a grinder jar, add 1½ cups water, split skinless black gram, split pigeon peas, split Bengal gram and fenugreek seeds and grind to a coarse paste.",
+    "Add ½ cup water and grind to smooth batter. Transfer into a bowl and set aside to ferment for 6-8 hours. Add salt, ½ cup water and mix well.",
+    "Heat a non-stick tawa. Dip a piece of muslin cloth in water and wipe the tawa. Spread a ladleful of batter evenly. Spray some oil and cook for 3-4 minutes on medium heat.",
+    "Flip and cook for 1 minute more. Make more dosa from the remaining batter.",
+    "Remove the dosa from the tawa and place on a serving plate and serve hot with tomato chutney and coconut chutney."
+  ],
+  "tags": [
+    "Fenugreek seeds (methi dana)",
+    "Oil",
+    "Quinoa",
+    "Salt",
+    "Split Bengal gram (chana dal)",
+    "Split pigeon peas (toovar dal)",
+    "Split skinless black grams (dhuli urad dal)"
+  ],
+  "scraped_at": "2026-04-22T20:14:51.3493734+05:30"
+}

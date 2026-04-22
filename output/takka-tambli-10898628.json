@@ -1,0 +1,75 @@
+{
+  "id": "takka-tambli-10898628",
+  "title": "Takka Tambli",
+  "url": "https://www.sanjeevkapoor.com/Recipe/takka-tambli-10898628",
+  "description": "Yogurt adds sourness to this unique dish that has fresh coconut ground with green chillies and garlic. Serve it with steamed rice and it is sure to satiate your palate.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "20 Dec 2025",
+  "cuisine": "Goan",
+  "course": "Dals and kadhis",
+  "prep_time": "10-15 minutes",
+  "cook_time": "0 minute",
+  "servings": "4",
+  "taste": "Spicy",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Yogurt",
+    "Scraped fresh coconut",
+    "Garlic",
+    "Green chillies",
+    "Salt"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 cup yogurt",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "yogurt"
+    },
+    {
+      "raw": "½ cup scraped fresh coconut",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup scraped fresh coconut"
+    },
+    {
+      "raw": "3-4 garlic cloves",
+      "quantity": "3",
+      "unit": "",
+      "name": "-4 garlic cloves"
+    },
+    {
+      "raw": "2-3 green chillies, broken",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 green chillies, broken"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "Steamed rice for serving",
+      "quantity": "",
+      "unit": "",
+      "name": "Steamed rice for serving"
+    }
+  ],
+  "steps": [
+    "Put coconut into a grinder jar, add garlic, green chillies and ¾ cup water and grind to a coarse paste.",
+    "Take yogurt in a bowl, add the ground paste and salt and mix well with a wooden churner. Add 2 cups water and mix well with the churner.",
+    "Transfer into a serving bowl and serve with steamed rice."
+  ],
+  "tags": [
+    "Garlic",
+    "Green chillies",
+    "Salt",
+    "Yogurt",
+    "Fresh scraped coconut"
+  ],
+  "scraped_at": "2026-04-22T20:08:15.7217976+05:30"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "banana-chips-11133616",
+  "title": "Banana Chips",
+  "url": "https://www.sanjeevkapoor.com/Recipe/banana-chips-11133616",
+  "description": "If you are someone who’s obsessed with banana chips but avoid them because they are deep- fried, then this recipe is just for you. For here the chips are air fried with minimum oil and can be devoured without feeling guilty.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "06 Mar 2026",
+  "cuisine": "South Indian",
+  "course": "Snacks and starters",
+  "prep_time": "35-40 minutes",
+  "cook_time": "35-40 minutes",
+  "servings": "",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Raw bananas",
+    "Turmeric powder",
+    "Coconut oil",
+    "Salt"
+  ],
+  "ingredients": [
+    {
+      "raw": "2 large raw bananas",
+      "quantity": "2",
+      "unit": "",
+      "name": "large raw bananas"
+    },
+    {
+      "raw": "1½ teaspoons turmeric powder",
+      "quantity": "1½",
+      "unit": "teaspoons",
+      "name": "turmeric powder"
+    },
+    {
+      "raw": "2 tablespoons coconut oil",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "coconut oil"
+    },
+    {
+      "raw": "½ teaspoon salt",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon salt"
+    }
+  ],
+  "steps": [
+    "Peel and thinly slice raw bananas using a slicer.",
+    "Take sufficient water in a bowl, add 1 teaspoon turmeric powder and mix well. Add sliced bananas and soak for 30 minutes.",
+    "Transfer the slices on a kitchen towel in a single layer, place another kitchen towel over them and pat dry.",
+    "Transfer into a bowl. Add coconut oil, ½ teaspoon turmeric powder and salt and mix well.",
+    "Preheat the air fryer at 150° C for 2-3 minutes.",
+    "Arrange the slices in a single layer in air fryer basket, fit it into the air fryer and air fry for 8-10 minutes.",
+    "Bring the basket out and allow to cool. Cook the remaining slices similarly.",
+    "Transfer the chips into a serving bowl and serve."
+  ],
+  "tags": [
+    "Coconut oil",
+    "Raw bananas",
+    "Salt",
+    "Turmeric powder"
+  ],
+  "scraped_at": "2026-04-22T20:08:23.6399967+05:30"
+}

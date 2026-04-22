@@ -1,0 +1,122 @@
+{
+  "id": "mug-dhokla-chaat-10992088",
+  "title": "Mug Dhokla Chaat",
+  "url": "https://www.sanjeevkapoor.com/Recipe/mug-dhokla-chaat-10992088",
+  "description": "Fluffy spongy dhokla cooked in a mug, topped with sweet and spicy chutneys, fresh pomegranate pears, masala peanuts, crunchy sev, and a sprinkle of fresh coriander leaves captures the heart of a Gujarati classic, and it will capture yours too.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "17 Jan 2026",
+  "cuisine": "Gujarati",
+  "course": "Snack",
+  "prep_time": "20-25 minutes",
+  "cook_time": "10-15 minutes",
+  "servings": "4",
+  "taste": "Tangy",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Gram flour",
+    "Yogurt",
+    "Ginger-green chilli paste",
+    "Fruit salt",
+    "Green chutney",
+    "Date and tamarind chutney",
+    "Fresh pomegranate pearls",
+    "Masala peanuts",
+    "Nylon sev",
+    "Fresh coriander leaves"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 cup gram flour",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "gram flour"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "½ cup yogurt",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup yogurt"
+    },
+    {
+      "raw": "1 tsp ginger-green chilli paste",
+      "quantity": "1",
+      "unit": "tsp",
+      "name": "ginger-green chilli paste"
+    },
+    {
+      "raw": "1 tsp fruit salt",
+      "quantity": "1",
+      "unit": "tsp",
+      "name": "fruit salt"
+    },
+    {
+      "raw": "Green chutney to drizzle",
+      "quantity": "",
+      "unit": "",
+      "name": "Green chutney to drizzle"
+    },
+    {
+      "raw": "Date and tamarind chutney to drizzle",
+      "quantity": "",
+      "unit": "",
+      "name": "Date and tamarind chutney to drizzle"
+    },
+    {
+      "raw": "Fresh pomegranate pearls to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Fresh pomegranate pearls to sprinkle"
+    },
+    {
+      "raw": "Masala peanuts to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Masala peanuts to sprinkle"
+    },
+    {
+      "raw": "Nylon sev to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Nylon sev to sprinkle"
+    },
+    {
+      "raw": "Chopped fresh coriander leaves to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Chopped fresh coriander leaves to sprinkle"
+    },
+    {
+      "raw": "Fresh coriander sprig for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Fresh coriander sprig for garnish"
+    }
+  ],
+  "steps": [
+    "To prepare the batter for each portion, take ½ cup gram flour in a bowl, add salt, ⅛ cup yogurt and ¼ teaspoon ginger-green chilli paste. Add ⅛ cup water and whisk well to make a smooth batter. Add fruit salt and whisk again.",
+    "Transfer the batter into a mug and cook in a microwave on HIGH heat for 2 minutes.",
+    "Cut into 4 pieces in the mug itself. Drizzle green chutney and date and tamarind chutney on top. Sprinkle fresh pomegranate pearls, masala peanuts, nylon sev and coriander leaves on top.",
+    "Garnish with a coriander sprig and serve."
+  ],
+  "tags": [
+    "Date and tamarind chutney",
+    "Fresh coriander leaves",
+    "Fresh pomegranate pearls",
+    "Fruit salt",
+    "Ginger-green chilli paste",
+    "Green chutney",
+    "Nylon sev",
+    "Yogurt",
+    "Gram flour",
+    "Masala peanuts"
+  ],
+  "scraped_at": "2026-04-22T20:13:38.4742631+05:30"
+}

@@ -1,0 +1,130 @@
+{
+  "id": "protein-salad-10982750",
+  "title": "Protein Salad",
+  "url": "https://www.sanjeevkapoor.com/Recipe/protein-salad-10982750",
+  "description": "This salad made with raw mango mixed with sprouted green gram, Bengal gram, cottage cheese and peanuts is a powerhouse of proteins. It is so delicious that you would want to make it often.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "17 Jan 2026",
+  "cuisine": "Indian",
+  "course": "Salad",
+  "prep_time": "10-15 minutes",
+  "cook_time": "0 minute",
+  "servings": "4",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Sprouted green gram (ankurit moong)",
+    "Sprouted brown Bengal gram (ankurit kala chana)",
+    "Cottage cheese (paneer)",
+    "Roasted peanuts",
+    "Onion",
+    "Raw mango",
+    "Lemon",
+    "Tomato",
+    "Green chillies",
+    "Fresh coriander leaves",
+    "Crushed black peppercorns",
+    "Black salt"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 cup sprouted green gram (ankurit moong)",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "sprouted green gram"
+    },
+    {
+      "raw": "½ cup sprouted brown Bengal gram (ankurit kala chana)",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup sprouted brown Bengal gram"
+    },
+    {
+      "raw": "100 grams cottage cheese (paneer), cut into 1 cm cubes",
+      "quantity": "100",
+      "unit": "grams",
+      "name": "cottage cheese , cut into 1 cm cubes"
+    },
+    {
+      "raw": "2-3 tablespoons roasted peanuts",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons roasted peanuts"
+    },
+    {
+      "raw": "1 medium onion, chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium onion, chopped"
+    },
+    {
+      "raw": "½ medium raw mango, seeded and chopped",
+      "quantity": "",
+      "unit": "",
+      "name": "½ medium raw mango, seeded and chopped"
+    },
+    {
+      "raw": "½ lemon",
+      "quantity": "",
+      "unit": "",
+      "name": "½ lemon"
+    },
+    {
+      "raw": "1 medium tomato",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium tomato"
+    },
+    {
+      "raw": "2 green chillies, chopped",
+      "quantity": "2",
+      "unit": "",
+      "name": "green chillies, chopped"
+    },
+    {
+      "raw": "2-3 tablespoons chopped fresh coriander leaves",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons chopped fresh coriander leaves"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "Crushed black peppercorns to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Crushed black peppercorns to taste"
+    },
+    {
+      "raw": "Black salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Black salt to taste"
+    }
+  ],
+  "steps": [
+    "Take sprouted green gram in a bowl, add sprouted brown Bengal gram, cottage cheese, raw mango, tomato, onion and green chillies.",
+    "Squeeze the juice of lemon. Add coriander leaves, salt, crushed black peppercorns, roasted peanuts and black salt and mix well.",
+    "Transfer into a serving bowl and serve"
+  ],
+  "tags": [
+    "Crushed black peppercorns",
+    "Fresh coriander leaves",
+    "Green chillies",
+    "Onion",
+    "Raw mango",
+    "Roasted peanuts",
+    "Sprouted Green gram",
+    "Tomato",
+    "Brown Bengal gram (Kalachana / Kadala)",
+    "Cottage cheese (paneer)",
+    "Black salt"
+  ],
+  "scraped_at": "2026-04-22T20:08:38.0335535+05:30"
+}

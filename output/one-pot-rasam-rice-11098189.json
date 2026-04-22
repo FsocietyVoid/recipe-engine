@@ -1,0 +1,157 @@
+{
+  "id": "one-pot-rasam-rice-11098189",
+  "title": "One Pot Rasam Rice",
+  "url": "https://www.sanjeevkapoor.com/Recipe/one-pot-rasam-rice-11098189",
+  "description": "Now you can enjoy this classic that features tangy rasam blending perfectly with fluffy rice, creating a meal that is wholesome, hearty, and oh-so-satisfying. It all comes together in a simple one pot dish, giving you maximum taste with minimum effort.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "16 Feb 2026",
+  "cuisine": "South Indian",
+  "course": "Rice",
+  "prep_time": "35-40 minutes",
+  "cook_time": "25-30 minutes",
+  "servings": "4",
+  "taste": "Spicy",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Rasam powder",
+    "Split pigeon peas (toovar dal)",
+    "Ambe Mohor rice",
+    "Ghee",
+    "Mustard seeds",
+    "Asafoetida",
+    "Dried red chillies",
+    "Curry leaves",
+    "Garlic",
+    "Tomato puree",
+    "Turmeric powder",
+    "Tamarind pulp",
+    "Fresh coriander leaves",
+    "Fried papads"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 tablespoon rasam powder",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "rasam powder"
+    },
+    {
+      "raw": "2-3 tablespoons split pigeon peas (toovar dal), soaked for 30 minutes and drained",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons split pigeon peas , soaked for 30 minutes and drained"
+    },
+    {
+      "raw": "1½ cups ambe mohor rice, soaked for 30 minutes and drained",
+      "quantity": "1½",
+      "unit": "cups",
+      "name": "ambe mohor rice, soaked for 30 minutes and drained"
+    },
+    {
+      "raw": "2 tablespoons ghee",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "ghee"
+    },
+    {
+      "raw": "1 teaspoon mustard seeds",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "mustard seeds"
+    },
+    {
+      "raw": "½ teaspoon asafoetida (hing)",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon asafoetida"
+    },
+    {
+      "raw": "2 dried red chillies, broken",
+      "quantity": "2",
+      "unit": "",
+      "name": "dried red chillies, broken"
+    },
+    {
+      "raw": "10-15 curry leaves",
+      "quantity": "10",
+      "unit": "",
+      "name": "-15 curry leaves"
+    },
+    {
+      "raw": "1 tablespoon chopped garlic",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "chopped garlic"
+    },
+    {
+      "raw": "1 cup boiled tomato puree",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "boiled tomato puree"
+    },
+    {
+      "raw": "½ teaspoon turmeric powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon turmeric powder"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "1½ tablespoons tamarind pulp",
+      "quantity": "1½",
+      "unit": "tablespoons",
+      "name": "tamarind pulp"
+    },
+    {
+      "raw": "2-3 tablespoons chopped fresh coriander leaves",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons chopped fresh coriander leaves"
+    },
+    {
+      "raw": "Fresh coriander sprig for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Fresh coriander sprig for garnish"
+    },
+    {
+      "raw": "Fried papads to serve",
+      "quantity": "",
+      "unit": "",
+      "name": "Fried papads to serve"
+    }
+  ],
+  "steps": [
+    "Heat ghee in a pressure cooker, add mustard seeds and once they start to splutter, add asafoetida, dried red chillies and curry leaves and mix well.",
+    "Add garlic, mix and sauté till golden brown.",
+    "Add tomato puree, turmeric powder and rasam powder, mix and cook till ghee separates.",
+    "Add rice, split pigeon peas and salt and mix well. Add 4 cups water, mix well and let the mixture come to a boil. Cover with lid and cook on medium heat till the pressure is released 4 times.",
+    "Open the lid once the pressure settles completely and mix well.",
+    "Add 1 cup water, tamarind pulp and coriander leaves, mix well and cook for 2-3 minutes.",
+    "Transfer into a serving bowl, garnish with coriander sprig and serve hot with fried papads."
+  ],
+  "tags": [
+    "Asafoetida",
+    "Curry leaves",
+    "Dried red chillies",
+    "Fresh coriander leaves",
+    "Fried papads",
+    "Garlic",
+    "Ghee",
+    "Mustard seeds",
+    "Rasam powder",
+    "Tamarind pulp",
+    "Tomato puree",
+    "Turmeric powder",
+    "Split pigeon peas (toovar dal)",
+    "Ambe mohor rice"
+  ],
+  "scraped_at": "2026-04-22T20:09:37.0344974+05:30"
+}

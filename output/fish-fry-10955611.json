@@ -1,0 +1,141 @@
+{
+  "id": "fish-fry-10955611",
+  "title": "Fish Fry",
+  "url": "https://www.sanjeevkapoor.com/Recipe/fish-fry-10955611",
+  "description": "Almost all fish lovers enjoy crispy masala fish fry. Get hooked on this sizzling golden perfection of our 'Fish Fry'—you’ll be craving more!",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "30 Dec 2025",
+  "cuisine": "Maharashtrian",
+  "course": "Main course seafood",
+  "prep_time": "25-30 minutes",
+  "cook_time": "10-15 minutes",
+  "servings": "2",
+  "taste": "Spicy",
+  "cooking_level": "Easy",
+  "diet_type": "Non vegetarian",
+  "main_ingredients": [
+    "Surmai (king fish)",
+    "Garlic",
+    "Green chillies",
+    "Fresh coriander sprigs",
+    "Turmeric powder",
+    "Malvani masala",
+    "Red chilli powder",
+    "Lemon",
+    "Fine semolina",
+    "Oil",
+    "Green chutney",
+    "Onion"
+  ],
+  "ingredients": [
+    {
+      "raw": "2 king fish (surmai)darnes",
+      "quantity": "2",
+      "unit": "",
+      "name": "king fish darnes"
+    },
+    {
+      "raw": "8-10 garlic cloves",
+      "quantity": "8",
+      "unit": "",
+      "name": "-10 garlic cloves"
+    },
+    {
+      "raw": "2 green chillies",
+      "quantity": "2",
+      "unit": "",
+      "name": "green chillies"
+    },
+    {
+      "raw": "8-10 fresh coriander sprigs",
+      "quantity": "8",
+      "unit": "",
+      "name": "-10 fresh coriander sprigs"
+    },
+    {
+      "raw": "½ teaspoon turmeric powder",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon turmeric powder"
+    },
+    {
+      "raw": "1 teaspoon Malvani masala",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "Malvani masala"
+    },
+    {
+      "raw": "1¼ teaspoons red chilli powder",
+      "quantity": "1¼",
+      "unit": "teaspoons",
+      "name": "red chilli powder"
+    },
+    {
+      "raw": "½ lemon",
+      "quantity": "",
+      "unit": "",
+      "name": "½ lemon"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "½ cup fine semolina (suji)",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup fine semolina"
+    },
+    {
+      "raw": "Oil for shallow frying",
+      "quantity": "",
+      "unit": "",
+      "name": "Oil for shallow frying"
+    },
+    {
+      "raw": "Green chutney for serving",
+      "quantity": "",
+      "unit": "",
+      "name": "Green chutney for serving"
+    },
+    {
+      "raw": "Onion roundels for serving",
+      "quantity": "",
+      "unit": "",
+      "name": "Onion roundels for serving"
+    },
+    {
+      "raw": "Lemon wedges for serving",
+      "quantity": "",
+      "unit": "",
+      "name": "Lemon wedges for serving"
+    }
+  ],
+  "steps": [
+    "Put garlic in a grinder jar, add green chillies, coriander stems and ¼ cup water and grind to a fine paste.",
+    "Transfer the ground paste on a plate, add turmeric powder, Malvani masala and 1 teaspoon red chilli powder.",
+    "Squeeze lemon into the above mixture, add salt and mix well. Apply this marinade over fish darnes evenly and set aside for 10-15 minutes.",
+    "Spread semolina on a plate, add remaining red chilli powder and salt and mix well.",
+    "Roll the marinated fish darnes evenly in semolina mixture.",
+    "Heat sufficient oil on an iron tawa, place the fish darnes on it and shallow-fry on medium heat for 3-4 minutes on each side or till crisp. Drain on absorbent paper.",
+    "Arrange them on a serving plate and serve hot with green chutney, onion roundels and lemon wedges."
+  ],
+  "tags": [
+    "Fresh coriander sprigs",
+    "Garlic",
+    "Green chillies",
+    "Green chutney",
+    "King fish (surmai)",
+    "Lemon",
+    "Malvani masala",
+    "Oil",
+    "Onion",
+    "Red chilli powder",
+    "Turmeric powder",
+    "Fine Semolina"
+  ],
+  "scraped_at": "2026-04-22T20:09:27.4422033+05:30"
+}

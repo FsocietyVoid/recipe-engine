@@ -1,0 +1,104 @@
+{
+  "id": "anda-curry-10644740",
+  "title": "Anda Curry",
+  "url": "https://www.sanjeevkapoor.com/Recipe/anda-curry-10644740",
+  "description": "Get ready for a flavour explosion with this lip-smacking 'Anda Curry'! It's a recipe bursting with aromatic spices. And if you have onion-tomato masala ready this delicacy will get done in a jiffy.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "23 Dec 2025",
+  "cuisine": "Indian",
+  "course": "Main course eggs",
+  "prep_time": "5-10 minutes",
+  "cook_time": "20-25 minutes",
+  "servings": "2",
+  "taste": "Spicy",
+  "cooking_level": "Easy",
+  "diet_type": "Non vegetarian",
+  "main_ingredients": [
+    "Eggs",
+    "Cucumber",
+    "Onion",
+    "Tomato",
+    "Onion-tomato masala",
+    "Tomato ketchup",
+    "Fresh coriander sprigs",
+    "Frozen paranthas"
+  ],
+  "ingredients": [
+    {
+      "raw": "3 eggs",
+      "quantity": "3",
+      "unit": "",
+      "name": "eggs"
+    },
+    {
+      "raw": "½ medium cucumber",
+      "quantity": "",
+      "unit": "",
+      "name": "½ medium cucumber"
+    },
+    {
+      "raw": "1 medium onion",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium onion"
+    },
+    {
+      "raw": "1 medium tomato",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium tomato"
+    },
+    {
+      "raw": "1¼ cups onion tomato masala",
+      "quantity": "1¼",
+      "unit": "cups",
+      "name": "onion tomato masala"
+    },
+    {
+      "raw": "2 tablespoons tomato ketchup",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "tomato ketchup"
+    },
+    {
+      "raw": "4-5 fresh coriander sprigs",
+      "quantity": "4",
+      "unit": "",
+      "name": "-5 fresh coriander sprigs"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "4 frozen paranthas",
+      "quantity": "4",
+      "unit": "",
+      "name": "frozen paranthas"
+    }
+  ],
+  "steps": [
+    "Heat a pressure cooker, add sufficient water and eggs and close the lid. Cook on medium heat till the pressure is released once.",
+    "Slice cucumber, onion and tomato into roundels for salad and keep them on a plate.",
+    "Heat a non-stick pan, add onion tomato masala and cook till it is heated through.",
+    "Add sufficient water to get the correct consistency, mix well and cook for 4-5 minutes.",
+    "Open the cooker once the pressure settles completely. Add water and allow the eggs to cool down. Drain and peel the eggs.",
+    "Add ketchup to the curry in the pan. Chop coriander sprigs and add to the curry.",
+    "Halve the eggs and add to the curry. Add salt and mix well. Cook for 2-3 minutes.",
+    "Heat a non-stick tawa and cook the frozen paranthas till done.",
+    "Transfer the curry into a serving bowl and serve hot with paranthas."
+  ],
+  "tags": [
+    "Cucumber",
+    "Eggs",
+    "Fresh coriander sprigs",
+    "Onion",
+    "Onion tomato masala",
+    "Tomato",
+    "Tomato ketchup"
+  ],
+  "scraped_at": "2026-04-22T20:09:49.003363+05:30"
+}

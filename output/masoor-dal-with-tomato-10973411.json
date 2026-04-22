@@ -1,0 +1,101 @@
+{
+  "id": "masoor-dal-with-tomato-10973411",
+  "title": "Masoor Dal With Tomato",
+  "url": "https://www.sanjeevkapoor.com/Recipe/masoor-dal-with-tomato-10973411",
+  "description": "Assamese-style 'Masoor Dal with Tomato' is a perfect blend of nutrition and flavour, making it the ultimate comfort food! The lentil are simmered with tomato and a mix of subtle spices, creating a rich, velvety texture with a mild tang in every bite.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "19 Jan 2026",
+  "cuisine": "Assam",
+  "course": "Dals and kadhis",
+  "prep_time": "20-25 minutes",
+  "cook_time": "15-20 minutes",
+  "servings": "4",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Split red lintils (masoor dal)",
+    "Tomato",
+    "Salt",
+    "Turmeric powder",
+    "Mustard oil",
+    "Cumin seeds",
+    "Dried red chillies",
+    "Fresh coriander leaves"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 cup split red lentils (masoor dal), soaked for 20 minutes and drained",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "split red lentils , soaked for 20 minutes and drained"
+    },
+    {
+      "raw": "1 medium tomato, chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium tomato, chopped"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "¼ teaspoon turmeric powder",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ teaspoon turmeric powder"
+    },
+    {
+      "raw": "2 tablespoons mustard oil",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "mustard oil"
+    },
+    {
+      "raw": "½ teaspoon cumin seeds",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon cumin seeds"
+    },
+    {
+      "raw": "3 dried red chillies",
+      "quantity": "3",
+      "unit": "",
+      "name": "dried red chillies"
+    },
+    {
+      "raw": "2 tablespoons chopped fresh coriander leaves",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "chopped fresh coriander leaves"
+    },
+    {
+      "raw": "Steamed rice for serving",
+      "quantity": "",
+      "unit": "",
+      "name": "Steamed rice for serving"
+    }
+  ],
+  "steps": [
+    "Put split red lentils into a pressure cooker, add 3 cups of water, salt, turmeric powder and tomato, cover the cooker with its lid and cook under pressure for 2 whistles. Open the lid once the pressure settles completely.",
+    "Heat mustard oil in a deep pan till it begins to smoke. Cool slightly, add cumin seeds and once they change colour, add dried red chillies and sauté for a few seconds.",
+    "Add cooked dal, mix well and cook for 2-3 minutes",
+    "Add coriander leaves and mix well.",
+    "Transfer into a serving bowl and serve hot with steamed rice."
+  ],
+  "tags": [
+    "Cumin seeds",
+    "Dried red chillies",
+    "Fresh coriander leaves",
+    "Mustard oil",
+    "Salt",
+    "Tomato",
+    "Turmeric powder",
+    "Split red lentils (masoor dal)"
+  ],
+  "scraped_at": "2026-04-22T20:11:45.2672151+05:30"
+}

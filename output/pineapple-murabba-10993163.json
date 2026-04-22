@@ -1,0 +1,64 @@
+{
+  "id": "pineapple-murabba-10993163",
+  "title": "Pineapple Murabba",
+  "url": "https://www.sanjeevkapoor.com/Recipe/pineapple-murabba-10993163",
+  "description": "This recipe blends traditional slow-cooking technique with a refreshing tropical ingredient, making it perfect for those who love their sweet with a little zing. We’re sure this murabba will make your meal extra special.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "16 Jan 2026",
+  "cuisine": "Indian",
+  "course": "Jam",
+  "prep_time": "45-50 minutes",
+  "cook_time": "15-20 minutes",
+  "servings": "",
+  "taste": "Sweet",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Over ripe pineapple",
+    "Sugar",
+    "Cloves",
+    "Saffron"
+  ],
+  "ingredients": [
+    {
+      "raw": "500 grams over ripe pineapple slices",
+      "quantity": "500",
+      "unit": "grams",
+      "name": "over ripe pineapple slices"
+    },
+    {
+      "raw": "500 grams sugar",
+      "quantity": "500",
+      "unit": "grams",
+      "name": "sugar"
+    },
+    {
+      "raw": "4-5 cloves",
+      "quantity": "4",
+      "unit": "",
+      "name": "-5 cloves"
+    },
+    {
+      "raw": "A generous pinch of saffron",
+      "quantity": "",
+      "unit": "",
+      "name": "A generous pinch of saffron"
+    }
+  ],
+  "steps": [
+    "Take pineapple in a bowl, add sugar, mix well and set aside for 10-15 minutes.",
+    "Heat a pan, add pineapple mixture and cloves, mix well and cook on medium heat for 8-10 minutes.",
+    "Keep removing scum at regular intervals.",
+    "Add saffron and continue to cook till the mixture reaches 1 string consistency.",
+    "Transfer into a serving bowl and allow to cool completely. Serve.",
+    "Or store in an airtight container and serve when required."
+  ],
+  "tags": [
+    "Cloves",
+    "Pineapple",
+    "Sugar",
+    "Saffron"
+  ],
+  "scraped_at": "2026-04-22T20:15:48.7313163+05:30"
+}

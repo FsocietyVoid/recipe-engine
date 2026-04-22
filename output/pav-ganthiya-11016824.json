@@ -1,0 +1,126 @@
+{
+  "id": "pav-ganthiya-11016824",
+  "title": "Pav Ganthiya",
+  "url": "https://www.sanjeevkapoor.com/Recipe/pav-ganthiya-11016824",
+  "description": "A true comfort combo from the streets of Gujarat! Pav Ganthiya is that perfect blend of soft pav, crispy ganthiya, and spicy and sour chutneys,  a snack that hits all the right notes of taste and nostalgia.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "21 Jan 2026",
+  "cuisine": "Gujarati",
+  "course": "Snack",
+  "prep_time": "15-20 minutes",
+  "cook_time": "0 minute",
+  "servings": "4",
+  "taste": "Tangy",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Pavs",
+    "Spicy ganthiya",
+    "Tamarind",
+    "Jaggery",
+    "Kashmiri red chilli powder",
+    "Cumin powder",
+    "Coriander powder",
+    "Garlic",
+    "Black salt",
+    "Green chillies",
+    "Fresh coriander leaves",
+    "Onion"
+  ],
+  "ingredients": [
+    {
+      "raw": "8 pavs",
+      "quantity": "8",
+      "unit": "",
+      "name": "pavs"
+    },
+    {
+      "raw": "Spicy ganthiya as required",
+      "quantity": "",
+      "unit": "",
+      "name": "Spicy ganthiya as required"
+    },
+    {
+      "raw": "½ cup tamarind",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup tamarind"
+    },
+    {
+      "raw": "¼ cup chopped jaggery",
+      "quantity": "",
+      "unit": "",
+      "name": "¼ cup chopped jaggery"
+    },
+    {
+      "raw": "1 teaspoon Kashmiri red chilli powder",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "Kashmiri red chilli powder"
+    },
+    {
+      "raw": "1 teaspoon cumin powder",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "cumin powder"
+    },
+    {
+      "raw": "1 teaspoon coriander powder",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "coriander powder"
+    },
+    {
+      "raw": "8-10 garlic cloves",
+      "quantity": "8",
+      "unit": "",
+      "name": "-10 garlic cloves"
+    },
+    {
+      "raw": "Black salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Black salt to taste"
+    },
+    {
+      "raw": "2 green chillies, chopped",
+      "quantity": "2",
+      "unit": "",
+      "name": "green chillies, chopped"
+    },
+    {
+      "raw": "2-3 tablespoons chopped fresh coriander leaves",
+      "quantity": "2",
+      "unit": "",
+      "name": "-3 tablespoons chopped fresh coriander leaves"
+    },
+    {
+      "raw": "1 small onion, chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "small onion, chopped"
+    }
+  ],
+  "steps": [
+    "Take tamarind in a bowl, add jaggery and 1½ cups warm water and mix well. Set aside till jaggery dissolves.",
+    "Take Kashmiri red chilli powder in a mortar, add cumin powder, coriander powder and garlic cloves and crush coarsely with the pestle. Add ¼ cup water and mix well.",
+    "Strain the tamarind water into another bowl and squeeze the tamarind pulp. Add crushed chilli-garlic mixture, black salt, green chillies, coriander leaves and onion and mix well.",
+    "Break pav into pieces and arrange in serving bowls. Sprinkle spicy ganthiya over them. Pour the tamarind mixture over and serve."
+  ],
+  "tags": [
+    "Coriander powder",
+    "Cumin powder",
+    "Fresh coriander leaves",
+    "Ganthia",
+    "Garlic",
+    "Green chillies",
+    "Kashmiri red chilli powder",
+    "Onion",
+    "Pavs",
+    "Tamarind",
+    "Jaggery",
+    "Black salt"
+  ],
+  "scraped_at": "2026-04-22T20:08:17.2597818+05:30"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "jawas-chutney-10912947",
+  "title": "Jawas Chutney",
+  "url": "https://www.sanjeevkapoor.com/Recipe/jawas-chutney-10912947",
+  "description": "This is a healthy chutney made with flax seeds and white sesame seeds– a classic recipe from Maharashtrian cuisine.\nThis is Sanjeev Kapoor exclusive recipe.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "18 Dec 2025",
+  "cuisine": "Maharashtrian",
+  "course": "Chutney",
+  "prep_time": "10-15 minutes",
+  "cook_time": "5-10 minutes",
+  "servings": "",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Flax seeds (jawas)",
+    "White sesame seeds",
+    "Oil",
+    "Garlic",
+    "Curry leaves",
+    "Cumin seeds",
+    "Salt",
+    "Red chilli powder"
+  ],
+  "ingredients": [
+    {
+      "raw": "1 cup flax seeds (jawas)",
+      "quantity": "1",
+      "unit": "cup",
+      "name": "flax seeds"
+    },
+    {
+      "raw": "2 tablespoons white sesame seeds",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "white sesame seeds"
+    },
+    {
+      "raw": "1 tablespoon oil",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "oil"
+    },
+    {
+      "raw": "8-10 garlic cloves",
+      "quantity": "8",
+      "unit": "",
+      "name": "-10 garlic cloves"
+    },
+    {
+      "raw": "1 sprig of curry leaves",
+      "quantity": "1",
+      "unit": "",
+      "name": "sprig of curry leaves"
+    },
+    {
+      "raw": "2 teaspoons cumin seeds",
+      "quantity": "2",
+      "unit": "teaspoons",
+      "name": "cumin seeds"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "2 teaspoons red chilli powder",
+      "quantity": "2",
+      "unit": "teaspoons",
+      "name": "red chilli powder"
+    }
+  ],
+  "steps": [
+    "Heat a non-stick pan, add flax seeds and dry roast for 4-5 minutes. Transfer into a bowl and allow to cool completely.",
+    "Dry roast white sesame seeds in the same for 2-3 minutes. Transfer into the same bowl and allow to cool.",
+    "Heat oil in same non-stick pan, add garlic cloves and sauté till golden brown. Add curry leaves and sauté for 30 seconds.",
+    "Transfer the roasted flax seeds, sesame seeds, garlic and curry leaves into a grinder jar. Add cumin seeds, salt and red chilli powder and grind to coarse powder.",
+    "Cool completely, transfer into a bowl or store in an airtight jar and use as required."
+  ],
+  "tags": [
+    "Cumin seeds",
+    "Curry leaves",
+    "Flax seeds",
+    "Garlic",
+    "Oil",
+    "Red chilli powder",
+    "Salt",
+    "White sesame seeds"
+  ],
+  "scraped_at": "2026-04-22T20:15:55.7732003+05:30"
+}

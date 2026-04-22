@@ -1,0 +1,155 @@
+{
+  "id": "mixed-dal-10961712",
+  "title": "Mixed Dal",
+  "url": "https://www.sanjeevkapoor.com/Recipe/mixed-dal-10961712",
+  "description": "There’s beauty in simplicity, and Northeastern cuisine captures that perfectly. One such comforting example is 'Mixed Dal'. This humble yet hearty dish is a delicious way to experience comfort.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "05 Jan 2026",
+  "cuisine": "Assam",
+  "course": "Dals and kadhis",
+  "prep_time": "30-35 minutes",
+  "cook_time": "30-35 minutes",
+  "servings": "",
+  "taste": "Savoury",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Split red lentils (masoor dal)",
+    "Split black gram with skin (chilkewali urad dal)",
+    "Split skinless green gram (dhuli moong dal)",
+    "Split pigeon peas (toovar dal)",
+    "Split Bengal gram (chana dal)",
+    "Turmeric powder",
+    "Mustard oil",
+    "Bay leaf",
+    "Garlic",
+    "Ginger",
+    "Onion",
+    "Tomato",
+    "Green chillies",
+    "Dried red chilli"
+  ],
+  "ingredients": [
+    {
+      "raw": "½ cup split red lentils (masoor dal), soaked for 30 minutes and drained",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup split red lentils , soaked for 30 minutes and drained"
+    },
+    {
+      "raw": "½ cup split black gram with skin (chilkewali urad dal), soaked for 30 minutes and drained",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup split black gram with skin , soaked for 30 minutes and drained"
+    },
+    {
+      "raw": "½ cup split skinless green gram (dhuli moong dal), soaked for 30 minutes and drained",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup split skinless green gram , soaked for 30 minutes and drained"
+    },
+    {
+      "raw": "½ cup split pigeon peas (toovar dal), soaked for 30 minutes and drained",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup split pigeon peas , soaked for 30 minutes and drained"
+    },
+    {
+      "raw": "½ cup split Bengal gram (chana dal), soaked for 30 minutes and drained",
+      "quantity": "",
+      "unit": "",
+      "name": "½ cup split Bengal gram , soaked for 30 minutes and drained"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "¾ teaspoon turmeric powder",
+      "quantity": "",
+      "unit": "",
+      "name": "¾ teaspoon turmeric powder"
+    },
+    {
+      "raw": "4 tablespoons mustard oil",
+      "quantity": "4",
+      "unit": "tablespoons",
+      "name": "mustard oil"
+    },
+    {
+      "raw": "1 bay leaf",
+      "quantity": "1",
+      "unit": "",
+      "name": "bay leaf"
+    },
+    {
+      "raw": "1 tablespoon chopped garlic",
+      "quantity": "1",
+      "unit": "tablespoon",
+      "name": "chopped garlic"
+    },
+    {
+      "raw": "½ tablespoon chopped ginger",
+      "quantity": "",
+      "unit": "",
+      "name": "½ tablespoon chopped ginger"
+    },
+    {
+      "raw": "1 medium onion, finely chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium onion, finely chopped"
+    },
+    {
+      "raw": "1 medium tomato, finely chopped",
+      "quantity": "1",
+      "unit": "",
+      "name": "medium tomato, finely chopped"
+    },
+    {
+      "raw": "2 green chillies, slit",
+      "quantity": "2",
+      "unit": "",
+      "name": "green chillies, slit"
+    },
+    {
+      "raw": "Fried dried red chilli for garnish",
+      "quantity": "",
+      "unit": "",
+      "name": "Fried dried red chilli for garnish"
+    },
+    {
+      "raw": "Steamed rice to serve",
+      "quantity": "",
+      "unit": "",
+      "name": "Steamed rice to serve"
+    }
+  ],
+  "steps": [
+    "Transfer all the drained dals into a pressure cooker, add salt, turmeric powder, 1 tablespoon mustard oil, bay leaf and 4 cups water. Cover the cooker with its lid and cook under pressure on medium heat till the pressure is released 4-5 times.",
+    "Open the lid once the pressure settles completely.",
+    "Heat 3 tablespoons mustard oil in a deep pan, add garlic and ginger, mix and sauté for 30 seconds.",
+    "Add onion, mix and sauté on medium heat till onion turns golden brown. Add tomato and green chillies, mix and sauté till tomatoes turn pulpy. Add boiled dal, salt and 1½ cups water and mix well. Cook for 5 minutes on medium heat.",
+    "Transfer into a serving bowl, garnish with fried red chilli and serve hot with steamed rice."
+  ],
+  "tags": [
+    "Bay leaf",
+    "Dried red chilli",
+    "Garlic",
+    "Ginger",
+    "Green chillies",
+    "Mustard oil",
+    "Onion",
+    "Split Bengal gram (chana dal)",
+    "Split black gram with skin (chilkewali urad dal)",
+    "Tomato",
+    "Turmeric powder",
+    "Split red lentils (masoor dal)",
+    "Split skinless green gram (dhuli moong dal)",
+    "Split pigeon peas (toovar dal)"
+  ],
+  "scraped_at": "2026-04-22T20:07:50.5768163+05:30"
+}

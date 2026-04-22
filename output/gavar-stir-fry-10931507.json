@@ -1,0 +1,117 @@
+{
+  "id": "gavar-stir-fry-10931507",
+  "title": "Gavar Stir Fry",
+  "url": "https://www.sanjeevkapoor.com/Recipe/gavar-stir-fry-10931507",
+  "description": "We’ve taken the challenge of transforming boring gavar into a crispy, flavourful 'Gavar Stir Fry' that’s impossible to resist. We’re sure this recipe will completely change how you feel about gavar.",
+  "image_url": "/static/images/svg%20icons/user-avatar.svg",
+  "author": "Sanjeev Kapoor",
+  "published_at": "31 Dec 2025",
+  "cuisine": "Fusion",
+  "course": "Main course vegetarian",
+  "prep_time": "15-20 minutes",
+  "cook_time": "15-20 minutes",
+  "servings": "4",
+  "taste": "Spicy",
+  "cooking_level": "Easy",
+  "diet_type": "Vegetarian",
+  "main_ingredients": [
+    "Cluster beans (gavar)",
+    "Oil",
+    "Garlic",
+    "Spring onion bulbs",
+    "Crushed black peppercorns",
+    "Light soy sauce",
+    "Vinegar",
+    "Toasted sesame oil",
+    "Red chilli flakes",
+    "Toasted sesame seeds"
+  ],
+  "ingredients": [
+    {
+      "raw": "250 grams cluster beans (gavar), stringed and ends trimmed",
+      "quantity": "250",
+      "unit": "grams",
+      "name": "cluster beans , stringed and ends trimmed"
+    },
+    {
+      "raw": "Salt to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Salt to taste"
+    },
+    {
+      "raw": "2 tablespoons oil",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "name": "oil"
+    },
+    {
+      "raw": "5-6 garlic cloves, sliced",
+      "quantity": "5",
+      "unit": "",
+      "name": "-6 garlic cloves, sliced"
+    },
+    {
+      "raw": "3-4 spring onion bulbs, sliced",
+      "quantity": "3",
+      "unit": "",
+      "name": "-4 spring onion bulbs, sliced"
+    },
+    {
+      "raw": "Crushed black peppercorns to taste",
+      "quantity": "",
+      "unit": "",
+      "name": "Crushed black peppercorns to taste"
+    },
+    {
+      "raw": "½ teaspoon light soy sauce",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon light soy sauce"
+    },
+    {
+      "raw": "½ teaspoon vinegar",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon vinegar"
+    },
+    {
+      "raw": "1 teaspoon toasted sesame oil",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "name": "toasted sesame oil"
+    },
+    {
+      "raw": "½ teaspoon red chilli flakes + to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "½ teaspoon red chilli flakes + to sprinkle"
+    },
+    {
+      "raw": "Toasted white sesame seeds to sprinkle",
+      "quantity": "",
+      "unit": "",
+      "name": "Toasted white sesame seeds to sprinkle"
+    }
+  ],
+  "steps": [
+    "Heat sufficient water in a deep non-stick pan, add salt and cluster beans and blanch for 4-5 minutes. Drain and transfer in chilled water.",
+    "Heat oil in a non-stick pan, add garlic and sauté till light brown.",
+    "Add spring onion bulbs, mix and sauté for 1 minute.",
+    "Add blanched beans, salt and crushed black peppercorns and mix well.",
+    "Add light soy sauce, vinegar, toasted sesame oil and red chilli flakes and toss well.",
+    "Transfer into a serving bowl, sprinkle red chilli flakes and toasted sesame seeds and serve."
+  ],
+  "tags": [
+    "Cluster beans (gawar)",
+    "Garlic",
+    "Light soy sauce",
+    "Oil",
+    "Red chilli flakes",
+    "Spring onion bulbs",
+    "Toasted white sesame seeds",
+    "Vinegar",
+    "Crushed black pepercorns"
+  ],
+  "scraped_at": "2026-04-22T20:16:13.6775058+05:30"
+}
